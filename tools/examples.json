@@ -1,0 +1,850 @@
+{
+ "high-cut": {
+  "label": "High cut",
+  "audio": "assets/audio/examples/high-cut.mp3",
+  "caption": "Hi-hats and cymbals fade out as the knob turns down.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 24,
+    "type": "fx",
+    "label": "High cut"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "high-boost": {
+  "label": "High boost",
+  "audio": "assets/audio/examples/high-boost.mp3",
+  "caption": "Everything gets brighter and sharper as the knob turns up.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 24,
+    "type": "fx",
+    "label": "High boost"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "mid-cut": {
+  "label": "Mid cut",
+  "audio": "assets/audio/examples/mid-cut.mp3",
+  "caption": "The vocals and synths step back and the sound gets hollow.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 24,
+    "type": "fx",
+    "label": "Mid cut"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "mid-boost": {
+  "label": "Mid boost",
+  "audio": "assets/audio/examples/mid-boost.mp3",
+  "caption": "Vocals and synths push forward.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 24,
+    "type": "fx",
+    "label": "Mid boost"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "bass-cut": {
+  "label": "Bass cut",
+  "audio": "assets/audio/examples/bass-cut.mp3",
+  "caption": "The kick and bassline drop out and the sound gets thin.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 24,
+    "type": "fx",
+    "label": "Bass cut"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "bass-boost": {
+  "label": "Bass boost",
+  "audio": "assets/audio/examples/bass-boost.mp3",
+  "caption": "The kick and bassline get bigger and heavier.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 24,
+    "type": "fx",
+    "label": "Bass boost"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "filter-left": {
+  "label": "Sweep left",
+  "audio": "assets/audio/examples/filter-left.mp3",
+  "caption": "High sounds fade away and the song sounds muffled.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 20,
+    "type": "fx",
+    "label": "Filter left"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "filter-right": {
+  "label": "Sweep right",
+  "audio": "assets/audio/examples/filter-right.mp3",
+  "caption": "Bass fades away and only thin, high sounds remain.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 20,
+    "type": "fx",
+    "label": "Filter right"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "stems-drums": {
+  "label": "Drums only",
+  "audio": "assets/audio/examples/stems-drums.mp3",
+  "caption": "Only the drum layer plays, then everything comes back.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 20,
+    "type": "fx",
+    "label": "Drums only"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "stems-vocals-out": {
+  "label": "Vocals out",
+  "audio": "assets/audio/examples/stems-vocals-out.mp3",
+  "caption": "Everything plays except the vocals, so you can sing over it.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 24,
+    "type": "fx",
+    "label": "Vocal stem off"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "crossfade-blend": {
+  "label": "Blend A to B",
+  "audio": "assets/audio/examples/crossfade-blend.mp3",
+  "caption": "Deck A (key 8A) fades out while deck B (key 9A) fades in. Both are at 108 BPM.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 24,
+    "type": "fx",
+    "label": "Crossfader A to B"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "crossfade-cuts": {
+  "label": "Quick cuts",
+  "audio": "assets/audio/examples/crossfade-cuts.mp3",
+  "caption": "Fast crossfader taps chop between the two songs in short bursts.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 4,
+    "end": 12,
+    "type": "fx",
+    "label": "Crossfader cuts"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "fader-fade-in": {
+  "label": "Fade in a song",
+  "audio": "assets/audio/examples/fader-fade-in.mp3",
+  "caption": "The next song comes up slowly under the first.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 24,
+    "type": "fx",
+    "label": "Channel fader up"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "cue-release": {
+  "label": "Cue and release",
+  "audio": "assets/audio/examples/cue-release.mp3",
+  "caption": "Hold to listen, let go to snap back. The last press plays on.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 0,
+    "type": "cue",
+    "label": "Cue"
+   },
+   {
+    "beat": 3,
+    "type": "cue",
+    "label": "Cue"
+   },
+   {
+    "beat": 6,
+    "type": "cue",
+    "label": "Cue"
+   },
+   {
+    "beat": 9,
+    "type": "cue",
+    "label": "Play"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "hot-cue-jumps": {
+  "label": "Hot cue jumps",
+  "audio": "assets/audio/examples/hot-cue-jumps.mp3",
+  "caption": "Pads jump to saved spots in the song. The melody climbs, so you can hear each jump.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 0,
+    "type": "cue",
+    "label": "1"
+   },
+   {
+    "beat": 4,
+    "type": "cue",
+    "label": "3"
+   },
+   {
+    "beat": 8,
+    "type": "cue",
+    "label": "2"
+   },
+   {
+    "beat": 12,
+    "type": "cue",
+    "label": "4"
+   },
+   {
+    "beat": 20,
+    "type": "cue",
+    "label": "1"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "loop-4-beat": {
+  "label": "4 beat loop",
+  "audio": "assets/audio/examples/loop-4-beat.mp3",
+  "caption": "A short piece repeats over and over. The shaded area repeats the same 4 beats four times.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 16,
+    "type": "loop-in",
+    "label": "Loop in"
+   },
+   {
+    "beat": 32,
+    "type": "loop-out",
+    "label": "Loop out"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "loop-sizes-short": {
+  "label": "Short loops: 1/4 to 2 beats",
+  "audio": "assets/audio/examples/loop-sizes-short.mp3",
+  "caption": "The same starting point, with the loop getting longer: 1/4, 1/2, 1 and 2 beats. Short loops sound like a stutter.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "type": "loop-in",
+    "label": "1/4 beat loop"
+   },
+   {
+    "beat": 12,
+    "type": "loop-out",
+    "label": ""
+   },
+   {
+    "beat": 12,
+    "type": "loop-in",
+    "label": "1/2 beat loop"
+   },
+   {
+    "beat": 16,
+    "type": "loop-out",
+    "label": ""
+   },
+   {
+    "beat": 16,
+    "type": "loop-in",
+    "label": "1 beat loop"
+   },
+   {
+    "beat": 20,
+    "type": "loop-out",
+    "label": ""
+   },
+   {
+    "beat": 20,
+    "type": "loop-in",
+    "label": "2 beat loop"
+   },
+   {
+    "beat": 24,
+    "type": "loop-out",
+    "label": ""
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "loop-sizes-long": {
+  "label": "Long loops: 4 to 32 beats",
+  "audio": "assets/audio/examples/loop-sizes-long.mp3",
+  "caption": "Loops of 4, 8, 16 and 32 beats. Longer loops repeat a whole phrase, so you hear the melody step back each time.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 4,
+    "type": "loop-in",
+    "label": "4 beat loop"
+   },
+   {
+    "beat": 12,
+    "type": "loop-out",
+    "label": ""
+   },
+   {
+    "beat": 12,
+    "type": "loop-in",
+    "label": "8 beat loop"
+   },
+   {
+    "beat": 28,
+    "type": "loop-out",
+    "label": ""
+   },
+   {
+    "beat": 28,
+    "type": "loop-in",
+    "label": "16 beat loop"
+   },
+   {
+    "beat": 60,
+    "type": "loop-out",
+    "label": ""
+   },
+   {
+    "beat": 60,
+    "type": "loop-in",
+    "label": "32 beat loop"
+   },
+   {
+    "beat": 100,
+    "type": "loop-out",
+    "label": ""
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "beat-jump": {
+  "label": "Beat jump",
+  "audio": "assets/audio/examples/beat-jump.mp3",
+  "caption": "The song skips forward 16 beats and stays on time. The melody leaps up.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "type": "jump",
+    "label": "Jump +16 beats"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "reverse": {
+  "label": "Reverse",
+  "audio": "assets/audio/examples/reverse.mp3",
+  "caption": "The song plays backward while the button is held. Afterward it carries on from where the reverse stopped, so it is 4 beats behind.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 12,
+    "type": "fx",
+    "label": "Reverse held"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "slip-reverse": {
+  "label": "Slip reverse",
+  "audio": "assets/audio/examples/slip-reverse.mp3",
+  "caption": "The song plays backward, then lands back exactly where it would have been.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 12,
+    "type": "fx",
+    "label": "Reverse held (slip on)"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "quantize": {
+  "label": "Without and with",
+  "audio": "assets/audio/examples/quantize.mp3",
+  "caption": "Early and late taps first, then the same taps snapped to the beat.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": -0.14,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 8.0,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 1.11,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 9.0,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 1.91,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 10.0,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 3.16,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 11.0,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 3.88,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 12.0,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 5.08,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 13.0,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 5.85,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 14.0,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 7.1,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 15.0,
+    "type": "tap",
+    "label": ""
+   },
+   {
+    "beat": 0,
+    "end": 8,
+    "type": "fx",
+    "label": "Quantize off"
+   },
+   {
+    "beat": 8,
+    "end": 16,
+    "type": "fx",
+    "label": "Quantize on"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "tempo-change": {
+  "label": "Slower and faster",
+  "audio": "assets/audio/examples/tempo-change.mp3",
+  "caption": "The slider eases the song down to about 103 BPM, then up to about 112. Keeping changes near 5 BPM lets two songs match without sounding odd.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 16,
+    "type": "fx",
+    "label": "Slower"
+   },
+   {
+    "beat": 20,
+    "end": 28,
+    "type": "fx",
+    "label": "Faster"
+   }
+  ],
+  "beatTimes": [
+   0.0,
+   0.5556,
+   1.1111,
+   1.6667,
+   2.2222,
+   2.7778,
+   3.3333,
+   3.8889,
+   4.4444,
+   5.0016,
+   5.562,
+   6.1257,
+   6.6928,
+   7.2632,
+   7.837,
+   8.4143,
+   8.9951,
+   9.5776,
+   10.1601,
+   10.7426,
+   11.3251,
+   11.9045,
+   12.4777,
+   13.0447,
+   13.6058,
+   14.161,
+   14.7105,
+   15.2545,
+   15.7929,
+   16.3286,
+   16.8643,
+   17.4,
+   17.9357,
+   18.4739,
+   19.0169,
+   19.5648,
+   20.1178
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "nudge": {
+  "label": "Nudge",
+  "audio": "assets/audio/examples/nudge.mp3",
+  "caption": "Small pushes on the outer ring speed the song up or slow it down for a moment.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 10,
+    "type": "fx",
+    "label": "Push forward"
+   },
+   {
+    "beat": 14,
+    "end": 16,
+    "type": "fx",
+    "label": "Pull back"
+   }
+  ],
+  "beatTimes": [
+   0.0,
+   0.5556,
+   1.1111,
+   1.6667,
+   2.2222,
+   2.7778,
+   3.3333,
+   3.8889,
+   4.4444,
+   4.9686,
+   5.4927,
+   6.0482,
+   6.6038,
+   7.1593,
+   7.7149,
+   8.3059,
+   8.8969,
+   9.4525,
+   10.008,
+   10.5636,
+   11.1191,
+   11.6747,
+   12.2303,
+   12.7858,
+   13.3414
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "scratch": {
+  "label": "Scratch",
+  "audio": "assets/audio/examples/scratch.mp3",
+  "caption": "Moving the record back and forth: first a steady baby scratch, then slower strokes with quick crossfader cuts. This is a computer imitation of the sound.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 16,
+    "type": "fx",
+    "label": "Baby scratch"
+   },
+   {
+    "beat": 16,
+    "end": 24,
+    "type": "fx",
+    "label": "Strokes with cuts"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "chirp": {
+  "label": "Chirp",
+  "audio": "assets/audio/examples/chirp.mp3",
+  "caption": "A short forward stroke with the crossfader cutting the end of it, which makes a rising chirp. First one per half beat, then twice as fast. This is a computer imitation of the sound.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 16,
+    "type": "fx",
+    "label": "Chirps"
+   },
+   {
+    "beat": 16,
+    "end": 24,
+    "type": "fx",
+    "label": "Double-time chirps"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "fx-echo-out": {
+  "label": "Echo out",
+  "audio": "assets/audio/examples/fx-echo-out.mp3",
+  "caption": "On the last bar of a phrase, switch on echo and take the song out. The echoes fade by themselves.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 16,
+    "end": 20,
+    "type": "fx",
+    "label": "Echo on"
+   },
+   {
+    "beat": 20,
+    "end": 28,
+    "type": "fx",
+    "label": "Echo tail only"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "fx-reverb-wash": {
+  "label": "Reverb wash",
+  "audio": "assets/audio/examples/fx-reverb-wash.mp3",
+  "caption": "Reverb makes the sound smear into a big room. Used for a short moment, it is a soft way to end a section.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 16,
+    "end": 20,
+    "type": "fx",
+    "label": "Reverb on"
+   },
+   {
+    "beat": 20,
+    "end": 24,
+    "type": "fx",
+    "label": "Reverb tail only"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "fx-build-drop": {
+  "label": "Build and drop",
+  "audio": "assets/audio/examples/fx-build-drop.mp3",
+  "caption": "A filter sweep, a noise riser and a snare roll build tension. One beat of near silence, then the full song crashes back in.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 24,
+    "type": "fx",
+    "label": "Build"
+   },
+   {
+    "beat": 25,
+    "type": "cue",
+    "label": "Drop"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ }
+}
