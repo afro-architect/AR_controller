@@ -154,10 +154,10 @@
    "credit": "Original demo audio made for this project",
    "license": "CC0 (public domain dedication)"
   },
-  "stems-drums": {
-   "label": "Drums only",
-   "audio": "assets/audio/examples/stems-drums.mp3",
-   "caption": "Only the drum layer plays, then everything comes back.",
+  "stems-vocal-out": {
+   "label": "Vocal out",
+   "audio": "assets/audio/examples/stems-vocal-out.mp3",
+   "caption": "The vocal layer switches off, so only the music is left. Then it comes back.",
    "bpm": 108,
    "key": "8A",
    "firstBeat": 0,
@@ -167,16 +167,16 @@
      "beat": 8,
      "end": 20,
      "type": "fx",
-     "label": "Drums only"
+     "label": "Vocal off"
     }
    ],
    "credit": "Original demo audio made for this project",
    "license": "CC0 (public domain dedication)"
   },
-  "stems-vocals-out": {
-   "label": "Vocals out",
-   "audio": "assets/audio/examples/stems-vocals-out.mp3",
-   "caption": "Everything plays except the vocals, so you can sing over it.",
+  "stems-inst-out": {
+   "label": "Instrumental out",
+   "audio": "assets/audio/examples/stems-inst-out.mp3",
+   "caption": "The bass, chords and melody switch off, so only the drums and vocal are left. Then they come back.",
    "bpm": 108,
    "key": "8A",
    "firstBeat": 0,
@@ -184,9 +184,28 @@
    "marks": [
     {
      "beat": 8,
-     "end": 24,
+     "end": 20,
      "type": "fx",
-     "label": "Vocal stem off"
+     "label": "Instrumental off"
+    }
+   ],
+   "credit": "Original demo audio made for this project",
+   "license": "CC0 (public domain dedication)"
+  },
+  "stems-drums-out": {
+   "label": "Drums out",
+   "audio": "assets/audio/examples/stems-drums-out.mp3",
+   "caption": "The drum layer switches off, so only the music and vocal are left. Then it comes back.",
+   "bpm": 108,
+   "key": "8A",
+   "firstBeat": 0,
+   "beatsPerBar": 4,
+   "marks": [
+    {
+     "beat": 8,
+     "end": 20,
+     "type": "fx",
+     "label": "Drums off"
     }
    ],
    "credit": "Original demo audio made for this project",
@@ -452,7 +471,7 @@
   "beat-jump": {
    "label": "Beat jump",
    "audio": "assets/audio/examples/beat-jump.mp3",
-   "caption": "The song skips forward 16 beats and stays on time. The melody leaps up.",
+   "caption": "The song starts with only drums. Jumping forward 16 beats lands on the full sound with the melody and vocal. Jumping back 16 beats returns to the drums, bass and chords.",
    "bpm": 108,
    "key": "8A",
    "firstBeat": 0,
@@ -462,6 +481,11 @@
      "beat": 8,
      "type": "jump",
      "label": "Jump +16 beats"
+    },
+    {
+     "beat": 16,
+     "type": "jump",
+     "label": "Jump -16 beats"
     }
    ],
    "credit": "Original demo audio made for this project",
@@ -1328,8 +1352,9 @@
     -0.8
    ],
    "examples": [
-    "stems-drums",
-    "stems-vocals-out"
+    "stems-vocal-out",
+    "stems-inst-out",
+    "stems-drums-out"
    ]
   },
   {
@@ -1362,8 +1387,9 @@
     -0.8
    ],
    "examples": [
-    "stems-drums",
-    "stems-vocals-out"
+    "stems-vocal-out",
+    "stems-inst-out",
+    "stems-drums-out"
    ]
   },
   {
