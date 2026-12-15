@@ -1,0 +1,49 @@
+# Materials matched to the names inside controller.obj. Textures are in assets/textures/.
+
+newmtl Wood 55
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd textures/wood55-albedo.jpg
+norm textures/wood55-normal.jpg
+
+newmtl Wood 42
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd textures/wood42-albedo.jpg
+norm textures/wood42-normal.jpg
+
+newmtl Wood 58
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.05 0.05 0.05
+Ns 20
+d 1
+illum 2
+map_Kd textures/wood58-albedo.jpg
+norm textures/wood58-normal.jpg
+
+newmtl Marble 01
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.3 0.3 0.3
+Ns 20
+d 1
+illum 2
+map_Kd textures/marble01-albedo.jpg
+
+newmtl Plastic 02
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.3 0.3 0.3
+Ns 20
+d 1
+illum 2
+map_Kd textures/plastic02-albedo.jpg
