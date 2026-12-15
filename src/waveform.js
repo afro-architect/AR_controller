@@ -114,7 +114,21 @@ export function createWaveform(root, audio) {
   }
 
   // Convert a beat number (0 = first beat) into seconds.
-  const sec = (beat) => meta.first + beat * meta.spb;
+  const bt = () => meta.beatTimes;
+  const sec = (beat) => {
+    const a = bt();
+    if (!a) return meta.first + beat * meta.spb;
+    const i = Math.min(Math.max(Math.floor(beat), 0), a.length - 2);
+    return a[i] + (beat - i) * (a[i + 1] - a[i]);
+  };
+  const beatAt = (t) => {
+    const a = bt();
+    if (!a) return (t - meta.first) / meta.spb;
+    let lo = 0, hi = a.length - 2;
+    while (lo < hi) { const m = (lo + hi + 1) >> 1; if (a[m] <= t) lo = m; else hi = m - 1; }
+    return lo + (t - a[lo]) / (a[lo + 1] - a[lo]);
+  };
+  const lastBeat = () => (bt() ? bt().length - 1 : Math.floor((data.dur - meta.first) / meta.spb));
 
   function columns(g, t0, t1, w, h, mid) {
     const { lo, mi, hi, per, sr } = data, cps = sr / per;
@@ -144,8 +158,8 @@ export function createWaveform(root, audio) {
     // beat and bar lines
     g.font = `600 ${10 * dpr}px ui-monospace, Menlo, monospace`; g.textBaseline = 'top';
     if (st.beats || st.bars) {
-      const b0 = Math.floor((t0 - meta.first) / meta.spb), b1 = Math.ceil((t1 - meta.first) / meta.spb);
-      for (let b = Math.max(0, b0); b <= b1; b++) {
+      const b0 = Math.floor(beatAt(t0)), b1 = Math.ceil(beatAt(t1));
+      for (let b = Math.max(0, b0); b <= Math.min(b1, lastBeat()); b++) {
         const x = Math.round(X(sec(b))), isBar = b % meta.bpb === 0;
         if (isBar && st.bars) {
           g.fillStyle = COL.bar; g.fillRect(x, 0, Math.max(1, dpr * 1.5), h);
@@ -156,9 +170,19 @@ export function createWaveform(root, audio) {
         }
       }
     }
-    // marks
+    // marks: regions (effect on/off), loop and jump flags, cue flags, tap ticks
     for (const m of meta.marks || []) {
+      if (m.end != null) {
+        const x0 = X(sec(m.beat)), x1 = X(sec(m.end)); if (x1 < 0 || x0 > w) continue;
+        g.fillStyle = 'rgba(143,63,245,.20)'; g.fillRect(x0, 0, x1 - x0, h);
+        g.fillStyle = '#b98cff'; g.fillRect(x0, 0, dpr * 1.5, h);
+        g.fillStyle = COL.head; g.fillText(m.label, Math.max(x0, 0) + 6 * dpr, h - 17 * dpr);
+        continue;
+      }
       const x = X(sec(m.beat)); if (x < -80 || x > w + 80) continue;
+      if (m.type === 'tap') {
+        g.fillStyle = '#5ad1a8'; g.beginPath(); g.moveTo(x - 5 * dpr, 0); g.lineTo(x + 5 * dpr, 0); g.lineTo(x, 9 * dpr); g.closePath(); g.fill(); continue;
+      }
       const col = m.type === 'jump' ? '#ff7a59' : m.type === 'cue' ? '#5ad1a8' : COL.mid;
       g.fillStyle = col; g.fillRect(x - dpr, 0, 2 * dpr, h);
       g.beginPath(); g.moveTo(x, h - 20 * dpr); g.lineTo(x + 8 * dpr, h - 20 * dpr); g.lineTo(x + 8 * dpr, h - 4 * dpr); g.lineTo(x, h - 4 * dpr); g.closePath(); g.fill();
@@ -171,10 +195,14 @@ export function createWaveform(root, audio) {
     g = over.getContext('2d'); w = over.width; h = over.height;
     g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = COL.bg; g.fillRect(0, 0, w, h);
     columns(g, 0, data.dur, w, h, h / 2);
-    for (const m of meta.marks || []) { g.fillStyle = m.type === 'jump' ? '#ff7a59' : COL.mid; g.fillRect((sec(m.beat) / data.dur) * w, 0, dpr, h); }
+    for (const m of meta.marks || []) {
+      if (m.end != null) { g.fillStyle = 'rgba(143,63,245,.45)'; g.fillRect((sec(m.beat) / data.dur) * w, 0, ((sec(m.end) - sec(m.beat)) / data.dur) * w, h); }
+      else if (m.type !== 'tap') { g.fillStyle = m.type === 'jump' ? '#ff7a59' : COL.mid; g.fillRect((sec(m.beat) / data.dur) * w, 0, dpr, h); }
+    }
     g.fillStyle = COL.head; g.fillRect((t / data.dur) * w, 0, 2 * dpr, h);
     // readout
-    const beat = Math.max(0, (t - meta.first) / meta.spb), bar = Math.floor(beat / meta.bpb) + 1, inBar = Math.floor(beat % meta.bpb) + 1;
+    const beat = Math.max(0, beatAt(t)), bar = Math.floor(beat / meta.bpb) + 1, inBar = Math.floor(beat % meta.bpb) + 1;
+    if (bt()) { const i = Math.min(Math.floor(beat), bt().length - 2); $('bpm').textContent = `${(60 / (bt()[i + 1] - bt()[i])).toFixed(1)} BPM`; }
     $('pos').textContent = st.bars && st.beats ? `Bar ${bar} · Beat ${inBar}` : st.bars ? `Bar ${bar}` : `Beat ${Math.floor(beat) + 1}`;
   }
   function tick() { draw(); raf = requestAnimationFrame(tick); }

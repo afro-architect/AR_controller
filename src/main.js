@@ -9,6 +9,8 @@ import { ARButton } from 'three/addons/webxr/ARButton.js';
 const PICK_MODE = new URLSearchParams(location.search).has('pick');
 
 const data = await (await fetch('src/annotations.json')).json();
+// Examples live once in data.examples; each part lists the ids it uses (an inline object still works).
+for (const h of data.hotspots) h.exampleList = (h.examples || []).map((e) => (typeof e === 'string' ? data.examples[e] : e)).filter(Boolean);
 
 // ---------- scene ----------
 const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
@@ -228,6 +230,7 @@ function openPanel(i, k = 0) {
 }
 function stopAudio() {
   audio.pause();
+  if (typeof exVideo !== 'undefined') { exVideo.pause(); exVideo.hidden = true; }
   if (typeof resetExamples === 'function' && exList) resetExamples();
   speechSynthesis.cancel();
   playBtn.textContent = '▶ Play';
@@ -253,6 +256,7 @@ playBtn.addEventListener('click', playCurrent);
 const exBox = document.getElementById('ex');
 const exList = document.getElementById('ex-list');
 const exCaption = document.getElementById('ex-caption');
+const exVideo = document.getElementById('ex-video');
 const exists = new Map();
 function fileExists(url) {
   if (!exists.has(url)) exists.set(url, fetch(url, { method: 'HEAD' }).then((r) => r.ok && !/text\/html/.test(r.headers.get('content-type') || '')).catch(() => false));
@@ -263,16 +267,26 @@ const wf = createWaveform(document.getElementById('wf'), audio);
 let exToken = 0;
 async function buildExamples(h) {
   const token = ++exToken;
-  exBox.hidden = true; exList.innerHTML = ''; exCaption.textContent = ''; wf.clear();
-  if (!h.examples?.length) return;
-  const ok = await Promise.all(h.examples.map((e) => fileExists(e.audio)));
+  exBox.hidden = true; exVideo.pause(); exVideo.hidden = true; exList.innerHTML = ''; exCaption.textContent = ''; wf.clear();
+  if (!h.exampleList?.length) return;
+  const ok = await Promise.all(h.exampleList.map((e) => fileExists(e.audio || e.video)));
   if (token !== exToken) return;
-  const list = h.examples.filter((_, n) => ok[n]);
+  const list = h.exampleList.filter((_, n) => ok[n]);
   if (!list.length) return;
   for (const e of list) {
     const b = document.createElement('button');
     b.className = 'ex-btn';
     b.textContent = '▶ ' + e.label;
+    if (e.video) {   // diagram video instead of audio
+      b.textContent = '▶ ' + e.label;
+      b.addEventListener('click', () => {
+        const on = b.classList.contains('on'); stopAudio();
+        if (on) return;
+        exVideo.src = e.video; exVideo.hidden = false; exVideo.play().catch(() => {});
+        b.classList.add('on'); b.textContent = '❚❚ ' + e.label; exCaption.textContent = e.caption || '';
+      });
+      exList.append(b); continue;
+    }
     b.addEventListener('click', () => {
       const playing = b.classList.contains('on');
       stopAudio();
@@ -370,7 +384,7 @@ if (PICK_MODE) {
     h.points[idx.value].anchor.position.fromArray(pickedPos);
   };
   readout.querySelector('#pick-copy').onclick = () => {
-    const out = { ...data, hotspots: hotspots.map(({ points, ...rest }) => rest) };
+    const out = { ...data, hotspots: hotspots.map(({ points, exampleList, ...rest }) => rest) };
     navigator.clipboard?.writeText(JSON.stringify(out, null, 1));
     readout.querySelector('#pick-pos').textContent = 'JSON copied';
   };

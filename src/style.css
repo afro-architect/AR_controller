@@ -143,3 +143,5 @@ summary{cursor:pointer;font:600 .8rem var(--mono);letter-spacing:.04em;text-tran
 #panel .wf-note{margin:6px 0 0;font-size:.8rem;line-height:1.35;color:#2c403f}
 .wf-legend{margin:6px 0 0;font:600 .68rem var(--mono);display:flex;gap:6px;align-items:center}
 .wf-legend i{width:10px;height:10px;display:inline-block;margin-left:6px;outline:1px solid var(--ink)}.wf-legend i:first-child{margin-left:0}
+#ex-video{display:block;width:100%;margin-top:10px;background:var(--ink)}
+#ex-video[hidden]{display:none}
