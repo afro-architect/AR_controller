@@ -1,1736 +1,2137 @@
 {
- "model": "assets/controller.obj",
- "material": "assets/controller.mtl",
- "examples": {
-  "high-cut": {
-   "label": "High cut",
-   "audio": "assets/audio/examples/high-cut.mp3",
-   "caption": "Hi-hats and cymbals fade out as the knob turns down.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 24,
-     "type": "fx",
-     "label": "High cut"
+  "model": "assets/controller.obj",
+  "material": "assets/controller.mtl",
+  "examples": {
+    "high-cut": {
+      "label": "High cut",
+      "audio": "assets/audio/examples/high-cut.mp3",
+      "caption": "Hi-hats and cymbals fade out as the knob turns down.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 24,
+          "type": "fx",
+          "label": "High cut"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "high-boost": {
+      "label": "High boost",
+      "audio": "assets/audio/examples/high-boost.mp3",
+      "caption": "Everything gets brighter and sharper as the knob turns up.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 24,
+          "type": "fx",
+          "label": "High boost"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "mid-cut": {
+      "label": "Mid cut",
+      "audio": "assets/audio/examples/mid-cut.mp3",
+      "caption": "The vocals and synths step back and the sound gets hollow.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 24,
+          "type": "fx",
+          "label": "Mid cut"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "mid-boost": {
+      "label": "Mid boost",
+      "audio": "assets/audio/examples/mid-boost.mp3",
+      "caption": "Vocals and synths push forward.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 24,
+          "type": "fx",
+          "label": "Mid boost"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "bass-cut": {
+      "label": "Bass cut",
+      "audio": "assets/audio/examples/bass-cut.mp3",
+      "caption": "The kick and bassline drop out and the sound gets thin.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 24,
+          "type": "fx",
+          "label": "Bass cut"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "bass-boost": {
+      "label": "Bass boost",
+      "audio": "assets/audio/examples/bass-boost.mp3",
+      "caption": "The kick and bassline get bigger and heavier.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 24,
+          "type": "fx",
+          "label": "Bass boost"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "filter-left": {
+      "label": "Sweep left",
+      "audio": "assets/audio/examples/filter-left.mp3",
+      "caption": "High sounds fade away and the song sounds muffled.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 20,
+          "type": "fx",
+          "label": "Filter left"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "filter-right": {
+      "label": "Sweep right",
+      "audio": "assets/audio/examples/filter-right.mp3",
+      "caption": "Bass fades away and only thin, high sounds remain.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 20,
+          "type": "fx",
+          "label": "Filter right"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "stems-vocal-out": {
+      "label": "Vocal out",
+      "audio": "assets/audio/examples/stems-vocal-out.mp3",
+      "caption": "The vocal layer switches off, so only the music is left. Then it comes back.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 20,
+          "type": "fx",
+          "label": "Vocal off"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "stems-inst-out": {
+      "label": "Instrumental out",
+      "audio": "assets/audio/examples/stems-inst-out.mp3",
+      "caption": "The bass, chords and melody switch off, so only the drums and vocal are left. Then they come back.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 20,
+          "type": "fx",
+          "label": "Instrumental off"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "stems-drums-out": {
+      "label": "Drums out",
+      "audio": "assets/audio/examples/stems-drums-out.mp3",
+      "caption": "The drum layer switches off, so only the music and vocal are left. Then it comes back.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 20,
+          "type": "fx",
+          "label": "Drums off"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "crossfade-blend": {
+      "label": "Blend A to B",
+      "audio": "assets/audio/examples/crossfade-blend.mp3",
+      "caption": "Deck A (key 8A) fades out while deck B (key 9A) fades in. Both are at 108 BPM.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 24,
+          "type": "fx",
+          "label": "Crossfader A to B"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "crossfade-cuts": {
+      "label": "Quick cuts",
+      "audio": "assets/audio/examples/crossfade-cuts.mp3",
+      "caption": "Fast crossfader taps chop between the two songs in short bursts.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 4,
+          "end": 12,
+          "type": "fx",
+          "label": "Crossfader cuts"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "fader-fade-in": {
+      "label": "Fade in a song",
+      "audio": "assets/audio/examples/fader-fade-in.mp3",
+      "caption": "The next song comes up slowly under the first.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 24,
+          "type": "fx",
+          "label": "Channel fader up"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "cue-release": {
+      "label": "Cue and release",
+      "audio": "assets/audio/examples/cue-release.mp3",
+      "caption": "Hold to listen, let go to snap back. The last press plays on.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 0,
+          "type": "cue",
+          "label": "Cue"
+        },
+        {
+          "beat": 3,
+          "type": "cue",
+          "label": "Cue"
+        },
+        {
+          "beat": 6,
+          "type": "cue",
+          "label": "Cue"
+        },
+        {
+          "beat": 9,
+          "type": "cue",
+          "label": "Play"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "hot-cue-jumps": {
+      "label": "Hot cue jumps",
+      "audio": "assets/audio/examples/hot-cue-jumps.mp3",
+      "caption": "Pads jump to saved spots in the song. The melody climbs, so you can hear each jump.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 0,
+          "type": "cue",
+          "label": "1"
+        },
+        {
+          "beat": 4,
+          "type": "cue",
+          "label": "3"
+        },
+        {
+          "beat": 8,
+          "type": "cue",
+          "label": "2"
+        },
+        {
+          "beat": 12,
+          "type": "cue",
+          "label": "4"
+        },
+        {
+          "beat": 20,
+          "type": "cue",
+          "label": "1"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "loop-4-beat": {
+      "label": "4 beat loop",
+      "audio": "assets/audio/examples/loop-4-beat.mp3",
+      "caption": "A short piece repeats over and over. The shaded area repeats the same 4 beats four times.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 16,
+          "type": "loop-in",
+          "label": "Loop in"
+        },
+        {
+          "beat": 32,
+          "type": "loop-out",
+          "label": "Loop out"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "loop-sizes-short": {
+      "label": "Short loops: 1/4 to 2 beats",
+      "audio": "assets/audio/examples/loop-sizes-short.mp3",
+      "caption": "The same starting point, with the loop getting longer: 1/4, 1/2, 1 and 2 beats. Short loops sound like a stutter.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "type": "loop-in",
+          "label": "1/4 beat loop"
+        },
+        {
+          "beat": 12,
+          "type": "loop-out",
+          "label": ""
+        },
+        {
+          "beat": 12,
+          "type": "loop-in",
+          "label": "1/2 beat loop"
+        },
+        {
+          "beat": 16,
+          "type": "loop-out",
+          "label": ""
+        },
+        {
+          "beat": 16,
+          "type": "loop-in",
+          "label": "1 beat loop"
+        },
+        {
+          "beat": 20,
+          "type": "loop-out",
+          "label": ""
+        },
+        {
+          "beat": 20,
+          "type": "loop-in",
+          "label": "2 beat loop"
+        },
+        {
+          "beat": 24,
+          "type": "loop-out",
+          "label": ""
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "loop-sizes-long": {
+      "label": "Long loops: 4 to 32 beats",
+      "audio": "assets/audio/examples/loop-sizes-long.mp3",
+      "caption": "Loops of 4, 8, 16 and 32 beats. Longer loops repeat a whole phrase, so you hear the melody step back each time.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 4,
+          "type": "loop-in",
+          "label": "4 beat loop"
+        },
+        {
+          "beat": 12,
+          "type": "loop-out",
+          "label": ""
+        },
+        {
+          "beat": 12,
+          "type": "loop-in",
+          "label": "8 beat loop"
+        },
+        {
+          "beat": 28,
+          "type": "loop-out",
+          "label": ""
+        },
+        {
+          "beat": 28,
+          "type": "loop-in",
+          "label": "16 beat loop"
+        },
+        {
+          "beat": 60,
+          "type": "loop-out",
+          "label": ""
+        },
+        {
+          "beat": 60,
+          "type": "loop-in",
+          "label": "32 beat loop"
+        },
+        {
+          "beat": 100,
+          "type": "loop-out",
+          "label": ""
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "beat-jump": {
+      "label": "Beat jump",
+      "audio": "assets/audio/examples/beat-jump.mp3",
+      "caption": "The song starts with only drums. Jumping forward 16 beats lands on the full sound with the melody and vocal. Jumping back 16 beats returns to the drums, bass and chords.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "type": "jump",
+          "label": "Jump +16 beats"
+        },
+        {
+          "beat": 16,
+          "type": "jump",
+          "label": "Jump -16 beats"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "reverse": {
+      "label": "Reverse",
+      "audio": "assets/audio/examples/reverse.mp3",
+      "caption": "The song plays backward while the button is held. Afterward it carries on from where the reverse stopped, so it is 4 beats behind.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 12,
+          "type": "fx",
+          "label": "Reverse held"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "slip-reverse": {
+      "label": "Slip reverse",
+      "audio": "assets/audio/examples/slip-reverse.mp3",
+      "caption": "The song plays backward, then lands back exactly where it would have been.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 12,
+          "type": "fx",
+          "label": "Reverse held (slip on)"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "quantize": {
+      "label": "Without and with",
+      "audio": "assets/audio/examples/quantize.mp3",
+      "caption": "Early and late taps first, then the same taps snapped to the beat.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": -0.14,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 8.0,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 1.11,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 9.0,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 1.91,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 10.0,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 3.16,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 11.0,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 3.88,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 12.0,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 5.08,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 13.0,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 5.85,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 14.0,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 7.1,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 15.0,
+          "type": "tap",
+          "label": ""
+        },
+        {
+          "beat": 0,
+          "end": 8,
+          "type": "fx",
+          "label": "Quantize off"
+        },
+        {
+          "beat": 8,
+          "end": 16,
+          "type": "fx",
+          "label": "Quantize on"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "tempo-change": {
+      "label": "Slower and faster",
+      "audio": "assets/audio/examples/tempo-change.mp3",
+      "caption": "The slider eases the song down to about 103 BPM, then up to about 112. Keeping changes near 5 BPM lets two songs match without sounding odd.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 16,
+          "type": "fx",
+          "label": "Slower"
+        },
+        {
+          "beat": 20,
+          "end": 28,
+          "type": "fx",
+          "label": "Faster"
+        }
+      ],
+      "beatTimes": [
+        0.0,
+        0.5556,
+        1.1111,
+        1.6667,
+        2.2222,
+        2.7778,
+        3.3333,
+        3.8889,
+        4.4444,
+        5.0016,
+        5.562,
+        6.1257,
+        6.6928,
+        7.2632,
+        7.837,
+        8.4143,
+        8.9951,
+        9.5776,
+        10.1601,
+        10.7426,
+        11.3251,
+        11.9045,
+        12.4777,
+        13.0447,
+        13.6058,
+        14.161,
+        14.7105,
+        15.2545,
+        15.7929,
+        16.3286,
+        16.8643,
+        17.4,
+        17.9357,
+        18.4739,
+        19.0169,
+        19.5648,
+        20.1178
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "nudge": {
+      "label": "Nudge",
+      "audio": "assets/audio/examples/nudge.mp3",
+      "caption": "Small pushes on the outer ring speed the song up or slow it down for a moment.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 10,
+          "type": "fx",
+          "label": "Push forward"
+        },
+        {
+          "beat": 14,
+          "end": 16,
+          "type": "fx",
+          "label": "Pull back"
+        }
+      ],
+      "beatTimes": [
+        0.0,
+        0.5556,
+        1.1111,
+        1.6667,
+        2.2222,
+        2.7778,
+        3.3333,
+        3.8889,
+        4.4444,
+        4.9686,
+        5.4927,
+        6.0482,
+        6.6038,
+        7.1593,
+        7.7149,
+        8.3059,
+        8.8969,
+        9.4525,
+        10.008,
+        10.5636,
+        11.1191,
+        11.6747,
+        12.2303,
+        12.7858,
+        13.3414
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "scratch": {
+      "label": "Scratch",
+      "audio": "assets/audio/examples/scratch.mp3",
+      "caption": "Moving the record back and forth: first a steady baby scratch, then slower strokes with quick crossfader cuts. This is a computer imitation of the sound.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 16,
+          "type": "fx",
+          "label": "Baby scratch"
+        },
+        {
+          "beat": 16,
+          "end": 24,
+          "type": "fx",
+          "label": "Strokes with cuts"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "chirp": {
+      "label": "Chirp",
+      "audio": "assets/audio/examples/chirp.mp3",
+      "caption": "A short forward stroke with the crossfader cutting the end of it, which makes a rising chirp. First one per half beat, then twice as fast. This is a computer imitation of the sound.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 16,
+          "type": "fx",
+          "label": "Chirps"
+        },
+        {
+          "beat": 16,
+          "end": 24,
+          "type": "fx",
+          "label": "Double-time chirps"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "fx-echo-out": {
+      "label": "Echo out",
+      "audio": "assets/audio/examples/fx-echo-out.mp3",
+      "caption": "On the last bar of a phrase, switch on echo and take the song out. The echoes fade by themselves.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 16,
+          "end": 20,
+          "type": "fx",
+          "label": "Echo on"
+        },
+        {
+          "beat": 20,
+          "end": 28,
+          "type": "fx",
+          "label": "Echo tail only"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "fx-reverb-wash": {
+      "label": "Reverb wash",
+      "audio": "assets/audio/examples/fx-reverb-wash.mp3",
+      "caption": "Reverb makes the sound smear into a big room. Used for a short moment, it is a soft way to end a section.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 16,
+          "end": 20,
+          "type": "fx",
+          "label": "Reverb on"
+        },
+        {
+          "beat": 20,
+          "end": 24,
+          "type": "fx",
+          "label": "Reverb tail only"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "fx-build-drop": {
+      "label": "Build and drop",
+      "audio": "assets/audio/examples/fx-build-drop.mp3",
+      "caption": "A filter sweep, a noise riser and a snare roll build tension. One beat of near silence, then the full song crashes back in.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 8,
+          "end": 24,
+          "type": "fx",
+          "label": "Build"
+        },
+        {
+          "beat": 25,
+          "type": "cue",
+          "label": "Drop"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)"
+    },
+    "beatmatch": {
+      "label": "Beatmatch two songs",
+      "audio": "assets/audio/examples/beatmatch.mp3",
+      "caption": "Deck B starts at 112 BPM, a little behind deck A, so the kicks drift apart and flam. Move the tempo slider to 108 BPM to match deck A. Then nudge the jog wheel until the beats line up and the playhead turns green. Keep tempo changes within about 5 BPM.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "marks": [
+        {
+          "beat": 0,
+          "end": 8,
+          "type": "fx",
+          "label": "B at 112 BPM"
+        },
+        {
+          "beat": 8,
+          "end": 12,
+          "type": "fx",
+          "label": "Slider"
+        },
+        {
+          "beat": 16,
+          "end": 20,
+          "type": "fx",
+          "label": "Nudge"
+        },
+        {
+          "beat": 20,
+          "end": 36,
+          "type": "fx",
+          "label": "Locked"
+        }
+      ],
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)",
+      "lanes": [
+        {
+          "audio": "assets/audio/examples/lanes/beatmatch-a.mp3",
+          "label": "DECK A",
+          "short": "A",
+          "bpm": 108,
+          "key": "8A"
+        },
+        {
+          "audio": "assets/audio/examples/lanes/beatmatch-b.mp3",
+          "label": "DECK B",
+          "short": "B",
+          "bpm": 112,
+          "key": "9A",
+          "beatTimes": [
+            -0.1875,
+            0.3482,
+            0.8839,
+            1.4197,
+            1.9554,
+            2.4911,
+            3.0269,
+            3.5626,
+            4.0983,
+            4.6344,
+            5.1741,
+            5.7186,
+            6.268,
+            6.8222,
+            7.3778,
+            7.9333,
+            8.4889,
+            9.0426,
+            9.5669,
+            10.0701,
+            10.5767,
+            11.1111,
+            11.6666,
+            12.2222,
+            12.7778,
+            13.3333,
+            13.8889,
+            14.4444,
+            15.0,
+            15.5555,
+            16.1111,
+            16.6666,
+            17.2222,
+            17.7778,
+            18.3333,
+            18.8889,
+            19.4444
+          ]
+        }
+      ]
+    },
+    "wordplay": {
+      "label": "Wordplay with two vocals",
+      "audio": "assets/audio/examples/wordplay.mp3",
+      "caption": "One steady beat, two vocals. The crossfader picks the words: \"Let's get\" from deck A, then \"hips back\" from deck B, so the two songs make a new phrase. The purple ON areas show which deck you hear.",
+      "bpm": 108,
+      "key": "8A",
+      "firstBeat": 0,
+      "beatsPerBar": 4,
+      "credit": "Original demo audio made for this project",
+      "license": "CC0 (public domain dedication)",
+      "lanes": [
+        {
+          "audio": "assets/audio/examples/lanes/wordplay-a.mp3",
+          "label": "DECK A",
+          "short": "A",
+          "bpm": 108,
+          "key": "8A",
+          "marks": [
+            {
+              "beat": 0.5,
+              "type": "word",
+              "label": "Let's"
+            },
+            {
+              "beat": 1.5,
+              "type": "word",
+              "label": "get"
+            },
+            {
+              "beat": 2.0,
+              "type": "word",
+              "label": "loud"
+            },
+            {
+              "beat": 0,
+              "end": 4,
+              "type": "fx",
+              "label": "ON"
+            },
+            {
+              "beat": 4.5,
+              "type": "word",
+              "label": "Let's"
+            },
+            {
+              "beat": 5.5,
+              "type": "word",
+              "label": "get"
+            },
+            {
+              "beat": 6.0,
+              "type": "word",
+              "label": "loud"
+            },
+            {
+              "beat": 8.5,
+              "type": "word",
+              "label": "Let's"
+            },
+            {
+              "beat": 9.5,
+              "type": "word",
+              "label": "get"
+            },
+            {
+              "beat": 10.0,
+              "type": "word",
+              "label": "loud"
+            },
+            {
+              "beat": 8,
+              "end": 10,
+              "type": "fx",
+              "label": "ON"
+            },
+            {
+              "beat": 12.5,
+              "type": "word",
+              "label": "Let's"
+            },
+            {
+              "beat": 13.5,
+              "type": "word",
+              "label": "get"
+            },
+            {
+              "beat": 14.0,
+              "type": "word",
+              "label": "loud"
+            },
+            {
+              "beat": 14,
+              "end": 16,
+              "type": "fx",
+              "label": "ON"
+            },
+            {
+              "beat": 16.5,
+              "type": "word",
+              "label": "Let's"
+            },
+            {
+              "beat": 17.5,
+              "type": "word",
+              "label": "get"
+            },
+            {
+              "beat": 18.0,
+              "type": "word",
+              "label": "loud"
+            },
+            {
+              "beat": 16,
+              "end": 18,
+              "type": "fx",
+              "label": "ON"
+            },
+            {
+              "beat": 20.5,
+              "type": "word",
+              "label": "Let's"
+            },
+            {
+              "beat": 21.5,
+              "type": "word",
+              "label": "get"
+            },
+            {
+              "beat": 22.0,
+              "type": "word",
+              "label": "loud"
+            },
+            {
+              "beat": 22,
+              "end": 24,
+              "type": "fx",
+              "label": "ON"
+            }
+          ]
+        },
+        {
+          "audio": "assets/audio/examples/lanes/wordplay-b.mp3",
+          "label": "DECK B",
+          "short": "B",
+          "bpm": 108,
+          "key": "8A",
+          "marks": [
+            {
+              "beat": 0.5,
+              "type": "word",
+              "label": "Throw"
+            },
+            {
+              "beat": 1.5,
+              "type": "word",
+              "label": "your"
+            },
+            {
+              "beat": 2.0,
+              "type": "word",
+              "label": "hips"
+            },
+            {
+              "beat": 2.75,
+              "type": "word",
+              "label": "back"
+            },
+            {
+              "beat": 4.5,
+              "type": "word",
+              "label": "Throw"
+            },
+            {
+              "beat": 5.5,
+              "type": "word",
+              "label": "your"
+            },
+            {
+              "beat": 6.0,
+              "type": "word",
+              "label": "hips"
+            },
+            {
+              "beat": 6.75,
+              "type": "word",
+              "label": "back"
+            },
+            {
+              "beat": 4,
+              "end": 8,
+              "type": "fx",
+              "label": "ON"
+            },
+            {
+              "beat": 8.5,
+              "type": "word",
+              "label": "Throw"
+            },
+            {
+              "beat": 9.5,
+              "type": "word",
+              "label": "your"
+            },
+            {
+              "beat": 10.0,
+              "type": "word",
+              "label": "hips"
+            },
+            {
+              "beat": 10.75,
+              "type": "word",
+              "label": "back"
+            },
+            {
+              "beat": 10,
+              "end": 12,
+              "type": "fx",
+              "label": "ON"
+            },
+            {
+              "beat": 12.5,
+              "type": "word",
+              "label": "Throw"
+            },
+            {
+              "beat": 13.5,
+              "type": "word",
+              "label": "your"
+            },
+            {
+              "beat": 14.0,
+              "type": "word",
+              "label": "hips"
+            },
+            {
+              "beat": 14.75,
+              "type": "word",
+              "label": "back"
+            },
+            {
+              "beat": 12,
+              "end": 14,
+              "type": "fx",
+              "label": "ON"
+            },
+            {
+              "beat": 16.5,
+              "type": "word",
+              "label": "Throw"
+            },
+            {
+              "beat": 17.5,
+              "type": "word",
+              "label": "your"
+            },
+            {
+              "beat": 18.0,
+              "type": "word",
+              "label": "hips"
+            },
+            {
+              "beat": 18.75,
+              "type": "word",
+              "label": "back"
+            },
+            {
+              "beat": 18,
+              "end": 20,
+              "type": "fx",
+              "label": "ON"
+            },
+            {
+              "beat": 20.5,
+              "type": "word",
+              "label": "Throw"
+            },
+            {
+              "beat": 21.5,
+              "type": "word",
+              "label": "your"
+            },
+            {
+              "beat": 22.0,
+              "type": "word",
+              "label": "hips"
+            },
+            {
+              "beat": 22.75,
+              "type": "word",
+              "label": "back"
+            },
+            {
+              "beat": 20,
+              "end": 22,
+              "type": "fx",
+              "label": "ON"
+            }
+          ]
+        }
+      ],
+      "nosync": true
+    },
+    "load-track": {
+      "label": "Show me how",
+      "video": "assets/video/load-track.mp4",
+      "caption": "Turn the dial to scroll, press it to load, and the song appears on the deck with its BPM, key and waveform. Load onto the deck that is not playing."
     }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
   },
-  "high-boost": {
-   "label": "High boost",
-   "audio": "assets/audio/examples/high-boost.mp3",
-   "caption": "Everything gets brighter and sharper as the knob turns up.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
+  "hotspots": [
     {
-     "beat": 8,
-     "end": 24,
-     "type": "fx",
-     "label": "High boost"
+      "id": "jog-wheel-left",
+      "title": "Left Jog Wheel",
+      "positions": [
+        [
+          -20.06,
+          1.2,
+          7.4
+        ]
+      ],
+      "text": "Touch the top to scratch. Turn the outer ring to nudge the song.",
+      "audio": "assets/audio/jog-wheel-left.mp3",
+      "transcript": "The jog wheel is the big spinning platter. Touch the top and turn it, and you scratch the song like a record. Turn only the outer ring, and the song speeds up or slows down for a moment so you can line up the beat with the other deck. The left wheel controls the left deck.",
+      "label": "JOG WHEEL",
+      "labelScale": 1.3,
+      "labelOffset": [
+        0,
+        -1.4
+      ],
+      "examples": [
+        "scratch",
+        "nudge",
+        "chirp",
+        "beatmatch"
+      ]
+    },
+    {
+      "id": "jog-wheel-right",
+      "title": "Right Jog Wheel",
+      "positions": [
+        [
+          -1.44,
+          1.2,
+          7.4
+        ]
+      ],
+      "text": "Touch the top to scratch. Turn the outer ring to nudge the song.",
+      "audio": "assets/audio/jog-wheel-right.mp3",
+      "transcript": "The jog wheel is the big spinning platter. Touch the top and turn it, and you scratch the song like a record. Turn only the outer ring, and the song speeds up or slows down for a moment so you can line up the beat with the other deck. The right wheel controls the right deck.",
+      "label": "JOG WHEEL",
+      "labelScale": 1.3,
+      "labelOffset": [
+        0,
+        -1.4
+      ],
+      "examples": [
+        "scratch",
+        "nudge",
+        "chirp",
+        "beatmatch"
+      ]
+    },
+    {
+      "id": "tempo-slider-left",
+      "title": "Left Tempo Slider",
+      "positions": [
+        [
+          -24.08,
+          1.2,
+          13.1
+        ]
+      ],
+      "text": "Slide to make the song faster or slower.",
+      "audio": "assets/audio/tempo-slider-left.mp3",
+      "transcript": "The tempo slider changes how fast the song plays, measured in beats per minute. Slide it up to slow down and down to speed up on most controllers. DJs use it to make two songs run at the same speed so the beats stay together when they mix. This is the left deck's slider.",
+      "label": "TEMPO",
+      "labelScale": 1.1,
+      "labelOffset": [
+        0,
+        -3.4
+      ],
+      "examples": [
+        "tempo-change",
+        "beatmatch"
+      ]
+    },
+    {
+      "id": "tempo-slider-right",
+      "title": "Right Tempo Slider",
+      "positions": [
+        [
+          2.6,
+          1.2,
+          13.1
+        ]
+      ],
+      "text": "Slide to make the song faster or slower.",
+      "audio": "assets/audio/tempo-slider-right.mp3",
+      "transcript": "The tempo slider changes how fast the song plays, measured in beats per minute. Slide it up to slow down and down to speed up on most controllers. DJs use it to make two songs run at the same speed so the beats stay together when they mix. This is the right deck's slider.",
+      "label": "TEMPO",
+      "labelScale": 1.1,
+      "labelOffset": [
+        0,
+        -3.4
+      ],
+      "examples": [
+        "tempo-change",
+        "beatmatch"
+      ]
+    },
+    {
+      "id": "crossfader",
+      "title": "Crossfader",
+      "positions": [
+        [
+          -10.72,
+          1.2,
+          15.0
+        ]
+      ],
+      "text": "Slide left or right to blend between the two decks.",
+      "audio": "assets/audio/crossfader.mp3",
+      "transcript": "The crossfader is the sideways slider closest to you. All the way left, you hear only the left deck. All the way right, you hear only the right deck. In the middle you hear both. It is the main tool for moving from one song to the next, and for fast cuts when scratching.",
+      "label": "CROSSFADER",
+      "labelTone": "heading",
+      "labelOffset": [
+        0,
+        -0.75
+      ],
+      "examples": [
+        "crossfade-blend",
+        "crossfade-cuts",
+        "chirp",
+        "wordplay"
+      ]
+    },
+    {
+      "id": "channel-faders",
+      "title": "Channel Faders (Volume)",
+      "positions": [
+        [
+          -12.84,
+          1.2,
+          11.5
+        ],
+        [
+          -11.4,
+          1.2,
+          11.5
+        ],
+        [
+          -10.0,
+          1.2,
+          11.5
+        ],
+        [
+          -8.6,
+          1.2,
+          11.5
+        ]
+      ],
+      "text": "Each up-and-down slider sets the volume for one channel.",
+      "audio": "assets/audio/channel-faders.mp3",
+      "transcript": "Yes, the channel fader is the volume slider. There is one for each channel, and they slide up and down. Push it up for louder and pull it down for quieter. Bringing a fader up slowly is a smooth way to bring in the next song. The sideways crossfader is different, because it blends between two decks instead of setting one volume.",
+      "label": "VOLUME FADERS",
+      "labelTone": "heading",
+      "labelOffset": [
+        2.1,
+        -1.55
+      ],
+      "examples": [
+        "fader-fade-in"
+      ]
+    },
+    {
+      "id": "eq-high",
+      "title": "EQ High (Treble)",
+      "positions": [
+        [
+          -12.84,
+          1.2,
+          4.2
+        ],
+        [
+          -11.4,
+          1.2,
+          4.2
+        ],
+        [
+          -10.0,
+          1.2,
+          4.2
+        ],
+        [
+          -8.6,
+          1.2,
+          4.2
+        ]
+      ],
+      "text": "Turn to boost or cut the high sounds like hi-hats.",
+      "audio": "assets/audio/eq-high.mp3",
+      "transcript": "The high knob controls treble, the bright sounds such as cymbals, hi-hats, and the sharp parts of a voice. Turn it up for more sparkle and down to soften the song. There is one knob for each channel.",
+      "label": "HIGH",
+      "labelTone": "heading",
+      "labelOffset": [
+        1.44,
+        -0.55
+      ],
+      "examples": [
+        "high-cut",
+        "high-boost"
+      ]
+    },
+    {
+      "id": "eq-mid",
+      "title": "EQ Mid",
+      "positions": [
+        [
+          -12.84,
+          1.2,
+          5.3
+        ],
+        [
+          -11.4,
+          1.2,
+          5.3
+        ],
+        [
+          -10.0,
+          1.2,
+          5.3
+        ],
+        [
+          -8.6,
+          1.2,
+          5.3
+        ]
+      ],
+      "text": "Turn to boost or cut the middle sounds like vocals and synths.",
+      "audio": "assets/audio/eq-mid.mp3",
+      "transcript": "The mid knob controls the middle of the sound, where most singing, guitars, and synths live. Turning it down makes room for another song's vocals. There is one knob for each channel.",
+      "label": "MID",
+      "labelTone": "heading",
+      "labelOffset": [
+        1.44,
+        -0.55
+      ],
+      "examples": [
+        "mid-cut",
+        "mid-boost"
+      ]
+    },
+    {
+      "id": "eq-low",
+      "title": "EQ Low (Bass)",
+      "positions": [
+        [
+          -12.84,
+          1.2,
+          6.5
+        ],
+        [
+          -11.4,
+          1.2,
+          6.5
+        ],
+        [
+          -10.0,
+          1.2,
+          6.5
+        ],
+        [
+          -8.6,
+          1.2,
+          6.5
+        ]
+      ],
+      "text": "Turn to boost or cut the deep bass and kick drum.",
+      "audio": "assets/audio/eq-low.mp3",
+      "transcript": "The low knob controls bass, the deep thump of the kick drum and bassline. When you mix two songs, DJs usually cut the bass on one so the two basslines do not fight and make the sound muddy. There is one knob for each channel.",
+      "label": "LOW",
+      "labelTone": "heading",
+      "labelOffset": [
+        1.44,
+        -0.55
+      ],
+      "examples": [
+        "bass-cut",
+        "bass-boost"
+      ]
+    },
+    {
+      "id": "filter",
+      "title": "Filter (Color)",
+      "positions": [
+        [
+          -12.84,
+          1.2,
+          7.7
+        ],
+        [
+          -11.4,
+          1.2,
+          7.7
+        ],
+        [
+          -10.0,
+          1.2,
+          7.7
+        ],
+        [
+          -8.6,
+          1.2,
+          7.7
+        ]
+      ],
+      "text": "Turn left for a low-pass sweep, right for a high-pass sweep.",
+      "audio": "assets/audio/filter.mp3",
+      "transcript": "The filter knob sweeps the whole channel. Turn it left and the high sounds fade away so the music sounds muffled, like it is playing in the next room. Turn it right and the bass fades away so only thin high sounds remain. Sweeping the filter back to the middle is a classic build-up and transition.",
+      "label": "FILTER",
+      "labelTone": "heading",
+      "labelOffset": [
+        1.44,
+        -0.55
+      ],
+      "examples": [
+        "filter-left",
+        "filter-right"
+      ]
+    },
+    {
+      "id": "play-pause-left",
+      "title": "Left Play / Pause",
+      "positions": [
+        [
+          -16.4,
+          1.2,
+          14.7
+        ]
+      ],
+      "text": "Starts or stops the song on this deck.",
+      "audio": "assets/audio/play-pause-left.mp3",
+      "transcript": "The play and pause button starts and stops the song on the left deck. Press it on the beat to launch a song exactly in time with the one that is already playing.",
+      "label": "PLAY / PAUSE",
+      "labelOffset": [
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "play-pause-right",
+      "title": "Right Play / Pause",
+      "positions": [
+        [
+          -5.1,
+          1.2,
+          14.7
+        ]
+      ],
+      "text": "Starts or stops the song on this deck.",
+      "audio": "assets/audio/play-pause-right.mp3",
+      "transcript": "The play and pause button starts and stops the song on the right deck. Press it on the beat to launch a song exactly in time with the one that is already playing.",
+      "label": "PLAY / PAUSE",
+      "labelOffset": [
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "cue-left",
+      "title": "Left Cue Button",
+      "positions": [
+        [
+          -16.4,
+          1.2,
+          12.9
+        ]
+      ],
+      "text": "Sets a starting point and jumps back to it.",
+      "audio": "assets/audio/cue-left.mp3",
+      "transcript": "The cue button marks the spot where you want a song to start on the left deck. Tap it to jump back to that spot. Hold it to listen from that spot, and let go to snap back. DJs use it to get the next song ready, then press play at the perfect moment.",
+      "label": "CUE",
+      "labelOffset": [
+        0,
+        -1.0
+      ],
+      "examples": [
+        "cue-release"
+      ]
+    },
+    {
+      "id": "cue-right",
+      "title": "Right Cue Button",
+      "positions": [
+        [
+          -5.1,
+          1.2,
+          12.9
+        ]
+      ],
+      "text": "Sets a starting point and jumps back to it.",
+      "audio": "assets/audio/cue-right.mp3",
+      "transcript": "The cue button marks the spot where you want a song to start on the right deck. Tap it to jump back to that spot. Hold it to listen from that spot, and let go to snap back. DJs use it to get the next song ready, then press play at the perfect moment.",
+      "label": "CUE",
+      "labelOffset": [
+        0,
+        -1.0
+      ],
+      "examples": [
+        "cue-release"
+      ]
+    },
+    {
+      "id": "hot-cues-left",
+      "title": "Left Hot Cue Pads",
+      "positions": [
+        [
+          -20.06,
+          1.2,
+          14.2
+        ]
+      ],
+      "text": "Eight pads that jump to saved spots in the song.",
+      "audio": "assets/audio/hot-cues-left.mp3",
+      "transcript": "The left deck has eight rubber pads. In hot cue mode, each pad saves a spot in the song, and tapping it jumps there instantly. The row of buttons above the pads switches what they do, such as effects, beat jumps, or a sampler for sound clips.",
+      "label": "HOT CUES",
+      "labelOffset": [
+        0,
+        -1.3
+      ],
+      "examples": [
+        "hot-cue-jumps"
+      ]
+    },
+    {
+      "id": "hot-cues-right",
+      "title": "Right Hot Cue Pads",
+      "positions": [
+        [
+          -1.44,
+          1.2,
+          14.2
+        ]
+      ],
+      "text": "Eight pads that jump to saved spots in the song.",
+      "audio": "assets/audio/hot-cues-right.mp3",
+      "transcript": "The right deck has eight rubber pads. In hot cue mode, each pad saves a spot in the song, and tapping it jumps there instantly. The row of buttons above the pads switches what they do, such as effects, beat jumps, or a sampler for sound clips.",
+      "label": "HOT CUES",
+      "labelOffset": [
+        0,
+        -1.3
+      ],
+      "examples": [
+        "hot-cue-jumps"
+      ]
+    },
+    {
+      "id": "stems-left",
+      "title": "Left Stems (Drums, Vocal, Inst)",
+      "positions": [
+        [
+          -16.9,
+          1.2,
+          1.5
+        ],
+        [
+          -17.9,
+          1.2,
+          1.5
+        ],
+        [
+          -15.9,
+          1.2,
+          1.5
+        ]
+      ],
+      "text": "Mute or bring back the drums, vocals, or instruments.",
+      "audio": "assets/audio/stems-left.mp3",
+      "transcript": "A stem is one layer of a song, such as the drums, the vocals, or the instruments. These three buttons on the left deck turn each layer off or on. You can drop the vocals out to sing over it, or keep only the drums to build a new mix.",
+      "label": "STEMS",
+      "labelTone": "heading",
+      "labelOffset": [
+        0,
+        -0.8
+      ],
+      "examples": [
+        "stems-vocal-out",
+        "stems-inst-out",
+        "stems-drums-out",
+        "wordplay"
+      ]
+    },
+    {
+      "id": "stems-right",
+      "title": "Right Stems (Drums, Vocal, Inst)",
+      "positions": [
+        [
+          -4.6,
+          1.2,
+          1.5
+        ],
+        [
+          -5.6,
+          1.2,
+          1.5
+        ],
+        [
+          -3.5,
+          1.2,
+          1.5
+        ]
+      ],
+      "text": "Mute or bring back the drums, vocals, or instruments.",
+      "audio": "assets/audio/stems-right.mp3",
+      "transcript": "A stem is one layer of a song, such as the drums, the vocals, or the instruments. These three buttons on the right deck turn each layer off or on. You can drop the vocals out to sing over it, or keep only the drums to build a new mix.",
+      "label": "STEMS",
+      "labelTone": "heading",
+      "labelOffset": [
+        0,
+        -0.8
+      ],
+      "examples": [
+        "stems-vocal-out",
+        "stems-inst-out",
+        "stems-drums-out",
+        "wordplay"
+      ]
+    },
+    {
+      "id": "deck-select-left",
+      "title": "Left Deck Select",
+      "positions": [
+        [
+          -23.3,
+          1.2,
+          4.8
+        ]
+      ],
+      "text": "Chooses which of the four decks this side controls.",
+      "audio": "assets/audio/deck-select-left.mp3",
+      "transcript": "This controller can run four decks, but only two sets of platters. The deck select dial on the left side picks whether those controls run deck one or three on the left, or deck two or four on the right. It lets you hold four songs ready at once.",
+      "label": "DECK SELECT",
+      "labelTone": "heading",
+      "labelOffset": [
+        0,
+        1.25
+      ]
+    },
+    {
+      "id": "deck-select-right",
+      "title": "Right Deck Select",
+      "positions": [
+        [
+          2.7,
+          1.2,
+          4.8
+        ]
+      ],
+      "text": "Chooses which of the four decks this side controls.",
+      "audio": "assets/audio/deck-select-right.mp3",
+      "transcript": "This controller can run four decks, but only two sets of platters. The deck select dial on the right side picks whether those controls run deck one or three on the left, or deck two or four on the right. It lets you hold four songs ready at once.",
+      "label": "DECK SELECT",
+      "labelTone": "heading",
+      "labelOffset": [
+        0,
+        1.25
+      ]
+    },
+    {
+      "id": "jog-feel-left",
+      "title": "Left Jog Feel",
+      "positions": [
+        [
+          -15.9,
+          1.2,
+          4.8
+        ]
+      ],
+      "text": "Sets how heavy or light the jog wheel feels to turn.",
+      "audio": "assets/audio/jog-feel-left.mp3",
+      "transcript": "Jog feel changes how much resistance the left jog wheel has. Turn toward light and it spins freely, which is good for fast scratching. Turn toward heavy and it takes more effort, which is good for careful, slow adjustments.",
+      "label": "JOG FEEL",
+      "labelScale": 0.7,
+      "labelOffset": [
+        0,
+        1.25
+      ]
+    },
+    {
+      "id": "jog-feel-right",
+      "title": "Right Jog Feel",
+      "positions": [
+        [
+          -5.6,
+          1.2,
+          4.8
+        ]
+      ],
+      "text": "Sets how heavy or light the jog wheel feels to turn.",
+      "audio": "assets/audio/jog-feel-right.mp3",
+      "transcript": "Jog feel changes how much resistance the right jog wheel has. Turn toward light and it spins freely, which is good for fast scratching. Turn toward heavy and it takes more effort, which is good for careful, slow adjustments.",
+      "label": "JOG FEEL",
+      "labelScale": 0.7,
+      "labelOffset": [
+        0,
+        1.25
+      ]
+    },
+    {
+      "id": "quantize",
+      "title": "Quantize",
+      "positions": [
+        [
+          1.9,
+          1.2,
+          3.6
+        ]
+      ],
+      "text": "Snaps your button presses to the beat so they land on time.",
+      "audio": "assets/audio/quantize.mp3",
+      "transcript": "Quantize makes the controller fix small timing mistakes. When it is on, a loop or a cue lands exactly on the nearest beat, even if your finger was a little early or late. It is a good safety net while you are learning.",
+      "label": "QUANTIZE",
+      "labelScale": 0.7,
+      "labelOffset": [
+        -0.5,
+        0.8
+      ],
+      "examples": [
+        "quantize"
+      ]
+    },
+    {
+      "id": "slip",
+      "title": "Slip Mode",
+      "positions": [
+        [
+          2.8,
+          1.2,
+          3.6
+        ]
+      ],
+      "text": "Lets you scratch, loop, or reverse without losing your place.",
+      "audio": "assets/audio/slip.mp3",
+      "transcript": "In slip mode, the song keeps playing silently in the background while you scratch, loop, or reverse. When you let go, the song jumps back to where it would have been, so you never fall off the beat.",
+      "label": "SLIP",
+      "labelTone": "heading",
+      "labelOffset": [
+        0.6,
+        -0.6
+      ],
+      "examples": [
+        "slip-reverse"
+      ]
+    },
+    {
+      "id": "reverse-left",
+      "title": "Left Reverse",
+      "positions": [
+        [
+          -15.9,
+          1.2,
+          10.4
+        ]
+      ],
+      "text": "Plays the song backward while you hold it.",
+      "audio": "assets/audio/reverse-left.mp3",
+      "transcript": "Hold the reverse button on the left deck and the song plays backward. Let go and it plays forward again. Pair it with slip mode and the song keeps moving in the background, so you land back on the beat.",
+      "label": "REVERSE",
+      "labelScale": 0.7,
+      "labelOffset": [
+        0,
+        -0.65
+      ],
+      "examples": [
+        "reverse"
+      ]
+    },
+    {
+      "id": "reverse-right",
+      "title": "Right Reverse",
+      "positions": [
+        [
+          -5.5,
+          1.2,
+          10.4
+        ]
+      ],
+      "text": "Plays the song backward while you hold it.",
+      "audio": "assets/audio/reverse-right.mp3",
+      "transcript": "Hold the reverse button on the right deck and the song plays backward. Let go and it plays forward again. Pair it with slip mode and the song keeps moving in the background, so you land back on the beat.",
+      "label": "REVERSE",
+      "labelScale": 0.7,
+      "labelOffset": [
+        0,
+        -0.65
+      ],
+      "examples": [
+        "reverse"
+      ]
+    },
+    {
+      "id": "loop-left",
+      "title": "Left Loop (In, Out, 4 Beat)",
+      "positions": [
+        [
+          -16.9,
+          1.2,
+          2.6
+        ],
+        [
+          -17.9,
+          1.2,
+          2.6
+        ],
+        [
+          -15.9,
+          1.2,
+          2.6
+        ]
+      ],
+      "text": "Repeat a short piece of the song as a loop.",
+      "audio": "assets/audio/loop-left.mp3",
+      "transcript": "A loop repeats one piece of a song over and over. On the left deck, press In to mark where the loop starts and Out to mark where it ends, and the piece between them keeps repeating. The 4 Beat button makes a loop four beats long in one press. Press Out again, or the Exit button, to let the song continue. Loops stretch an exciting part of a song or keep the music going while you get the next song ready.",
+      "label": "LOOP",
+      "labelTone": "heading",
+      "labelOffset": [
+        0,
+        1.2
+      ],
+      "examples": [
+        "loop-4-beat",
+        "loop-sizes-short",
+        "loop-sizes-long"
+      ]
+    },
+    {
+      "id": "loop-right",
+      "title": "Right Loop (In, Out, 4 Beat)",
+      "positions": [
+        [
+          -4.6,
+          1.2,
+          2.6
+        ],
+        [
+          -5.6,
+          1.2,
+          2.6
+        ],
+        [
+          -3.5,
+          1.2,
+          2.6
+        ]
+      ],
+      "text": "Repeat a short piece of the song as a loop.",
+      "audio": "assets/audio/loop-right.mp3",
+      "transcript": "A loop repeats one piece of a song over and over. On the right deck, press In to mark where the loop starts and Out to mark where it ends, and the piece between them keeps repeating. The 4 Beat button makes a loop four beats long in one press. Press Out again, or the Exit button, to let the song continue. Loops stretch an exciting part of a song or keep the music going while you get the next song ready.",
+      "label": "LOOP",
+      "labelTone": "heading",
+      "labelOffset": [
+        0,
+        1.2
+      ],
+      "examples": [
+        "loop-4-beat",
+        "loop-sizes-short",
+        "loop-sizes-long"
+      ]
+    },
+    {
+      "id": "load-left",
+      "title": "Left Load / Browse Dial",
+      "positions": [
+        [
+          -23.9,
+          1.2,
+          1.5
+        ]
+      ],
+      "text": "Turn to scroll your music library. Press to load a song onto this deck.",
+      "audio": "assets/audio/load-left.mp3",
+      "transcript": "This big dial is how a song gets onto the left deck. Turn it to scroll through your music library on screen. Press it down to load the highlighted song onto the deck. Load a song here while the other deck is playing, so it is ready when you want to mix.",
+      "label": "LOAD",
+      "labelTone": "heading",
+      "labelOffset": [
+        0,
+        -0.95
+      ],
+      "examples": [
+        "load-track"
+      ]
+    },
+    {
+      "id": "load-right",
+      "title": "Right Load / Browse Dial",
+      "positions": [
+        [
+          2.5,
+          1.2,
+          1.5
+        ]
+      ],
+      "text": "Turn to scroll your music library. Press to load a song onto this deck.",
+      "audio": "assets/audio/load-right.mp3",
+      "transcript": "This big dial is how a song gets onto the right deck. Turn it to scroll through your music library on screen. Press it down to load the highlighted song onto the deck. Load a song here while the other deck is playing, so it is ready when you want to mix.",
+      "label": "LOAD",
+      "labelTone": "heading",
+      "labelOffset": [
+        0,
+        -0.95
+      ],
+      "examples": [
+        "load-track"
+      ]
+    },
+    {
+      "id": "pad-modes-left",
+      "title": "Left Pad Modes (Hot Cue, FX, Beat Jump, Sampler)",
+      "positions": [
+        [
+          -18.2,
+          1.2,
+          12.4
+        ]
+      ],
+      "text": "Choose what the pads do. Beat Jump skips ahead or back by whole beats.",
+      "audio": "assets/audio/pad-modes-left.mp3",
+      "transcript": "This row of four buttons on the left deck changes what the pads above them do. Hot Cue saves and jumps to spots in the song. Pad FX plays effects. Beat Jump skips the song forward or backward by a set number of beats and always lands on the beat, so you can repeat a great part or skip a boring one without losing time. Sampler plays short sound clips such as drum hits and airhorns.",
+      "label": "PAD MODES / BEAT JUMP",
+      "labelTone": "heading",
+      "labelOffset": [
+        -1.8599999999999994,
+        -0.62
+      ],
+      "examples": [
+        "beat-jump",
+        "fx-echo-out",
+        "fx-reverb-wash",
+        "fx-build-drop"
+      ]
+    },
+    {
+      "id": "pad-modes-right",
+      "title": "Right Pad Modes (Hot Cue, FX, Beat Jump, Sampler)",
+      "positions": [
+        [
+          0.43,
+          1.2,
+          12.4
+        ]
+      ],
+      "text": "Choose what the pads do. Beat Jump skips ahead or back by whole beats.",
+      "audio": "assets/audio/pad-modes-right.mp3",
+      "transcript": "This row of four buttons on the right deck changes what the pads above them do. Hot Cue saves and jumps to spots in the song. Pad FX plays effects. Beat Jump skips the song forward or backward by a set number of beats and always lands on the beat, so you can repeat a great part or skip a boring one without losing time. Sampler plays short sound clips such as drum hits and airhorns.",
+      "label": "PAD MODES / BEAT JUMP",
+      "labelTone": "heading",
+      "labelOffset": [
+        -1.8699999999999999,
+        -0.62
+      ],
+      "examples": [
+        "beat-jump",
+        "fx-echo-out",
+        "fx-reverb-wash",
+        "fx-build-drop"
+      ]
     }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "mid-cut": {
-   "label": "Mid cut",
-   "audio": "assets/audio/examples/mid-cut.mp3",
-   "caption": "The vocals and synths step back and the sound gets hollow.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 24,
-     "type": "fx",
-     "label": "Mid cut"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "mid-boost": {
-   "label": "Mid boost",
-   "audio": "assets/audio/examples/mid-boost.mp3",
-   "caption": "Vocals and synths push forward.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 24,
-     "type": "fx",
-     "label": "Mid boost"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "bass-cut": {
-   "label": "Bass cut",
-   "audio": "assets/audio/examples/bass-cut.mp3",
-   "caption": "The kick and bassline drop out and the sound gets thin.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 24,
-     "type": "fx",
-     "label": "Bass cut"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "bass-boost": {
-   "label": "Bass boost",
-   "audio": "assets/audio/examples/bass-boost.mp3",
-   "caption": "The kick and bassline get bigger and heavier.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 24,
-     "type": "fx",
-     "label": "Bass boost"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "filter-left": {
-   "label": "Sweep left",
-   "audio": "assets/audio/examples/filter-left.mp3",
-   "caption": "High sounds fade away and the song sounds muffled.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 20,
-     "type": "fx",
-     "label": "Filter left"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "filter-right": {
-   "label": "Sweep right",
-   "audio": "assets/audio/examples/filter-right.mp3",
-   "caption": "Bass fades away and only thin, high sounds remain.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 20,
-     "type": "fx",
-     "label": "Filter right"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "stems-vocal-out": {
-   "label": "Vocal out",
-   "audio": "assets/audio/examples/stems-vocal-out.mp3",
-   "caption": "The vocal layer switches off, so only the music is left. Then it comes back.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 20,
-     "type": "fx",
-     "label": "Vocal off"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "stems-inst-out": {
-   "label": "Instrumental out",
-   "audio": "assets/audio/examples/stems-inst-out.mp3",
-   "caption": "The bass, chords and melody switch off, so only the drums and vocal are left. Then they come back.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 20,
-     "type": "fx",
-     "label": "Instrumental off"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "stems-drums-out": {
-   "label": "Drums out",
-   "audio": "assets/audio/examples/stems-drums-out.mp3",
-   "caption": "The drum layer switches off, so only the music and vocal are left. Then it comes back.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 20,
-     "type": "fx",
-     "label": "Drums off"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "crossfade-blend": {
-   "label": "Blend A to B",
-   "audio": "assets/audio/examples/crossfade-blend.mp3",
-   "caption": "Deck A (key 8A) fades out while deck B (key 9A) fades in. Both are at 108 BPM.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 24,
-     "type": "fx",
-     "label": "Crossfader A to B"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "crossfade-cuts": {
-   "label": "Quick cuts",
-   "audio": "assets/audio/examples/crossfade-cuts.mp3",
-   "caption": "Fast crossfader taps chop between the two songs in short bursts.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 4,
-     "end": 12,
-     "type": "fx",
-     "label": "Crossfader cuts"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "fader-fade-in": {
-   "label": "Fade in a song",
-   "audio": "assets/audio/examples/fader-fade-in.mp3",
-   "caption": "The next song comes up slowly under the first.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 24,
-     "type": "fx",
-     "label": "Channel fader up"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "cue-release": {
-   "label": "Cue and release",
-   "audio": "assets/audio/examples/cue-release.mp3",
-   "caption": "Hold to listen, let go to snap back. The last press plays on.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 0,
-     "type": "cue",
-     "label": "Cue"
-    },
-    {
-     "beat": 3,
-     "type": "cue",
-     "label": "Cue"
-    },
-    {
-     "beat": 6,
-     "type": "cue",
-     "label": "Cue"
-    },
-    {
-     "beat": 9,
-     "type": "cue",
-     "label": "Play"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "hot-cue-jumps": {
-   "label": "Hot cue jumps",
-   "audio": "assets/audio/examples/hot-cue-jumps.mp3",
-   "caption": "Pads jump to saved spots in the song. The melody climbs, so you can hear each jump.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 0,
-     "type": "cue",
-     "label": "1"
-    },
-    {
-     "beat": 4,
-     "type": "cue",
-     "label": "3"
-    },
-    {
-     "beat": 8,
-     "type": "cue",
-     "label": "2"
-    },
-    {
-     "beat": 12,
-     "type": "cue",
-     "label": "4"
-    },
-    {
-     "beat": 20,
-     "type": "cue",
-     "label": "1"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "loop-4-beat": {
-   "label": "4 beat loop",
-   "audio": "assets/audio/examples/loop-4-beat.mp3",
-   "caption": "A short piece repeats over and over. The shaded area repeats the same 4 beats four times.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 16,
-     "type": "loop-in",
-     "label": "Loop in"
-    },
-    {
-     "beat": 32,
-     "type": "loop-out",
-     "label": "Loop out"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "loop-sizes-short": {
-   "label": "Short loops: 1/4 to 2 beats",
-   "audio": "assets/audio/examples/loop-sizes-short.mp3",
-   "caption": "The same starting point, with the loop getting longer: 1/4, 1/2, 1 and 2 beats. Short loops sound like a stutter.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "type": "loop-in",
-     "label": "1/4 beat loop"
-    },
-    {
-     "beat": 12,
-     "type": "loop-out",
-     "label": ""
-    },
-    {
-     "beat": 12,
-     "type": "loop-in",
-     "label": "1/2 beat loop"
-    },
-    {
-     "beat": 16,
-     "type": "loop-out",
-     "label": ""
-    },
-    {
-     "beat": 16,
-     "type": "loop-in",
-     "label": "1 beat loop"
-    },
-    {
-     "beat": 20,
-     "type": "loop-out",
-     "label": ""
-    },
-    {
-     "beat": 20,
-     "type": "loop-in",
-     "label": "2 beat loop"
-    },
-    {
-     "beat": 24,
-     "type": "loop-out",
-     "label": ""
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "loop-sizes-long": {
-   "label": "Long loops: 4 to 32 beats",
-   "audio": "assets/audio/examples/loop-sizes-long.mp3",
-   "caption": "Loops of 4, 8, 16 and 32 beats. Longer loops repeat a whole phrase, so you hear the melody step back each time.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 4,
-     "type": "loop-in",
-     "label": "4 beat loop"
-    },
-    {
-     "beat": 12,
-     "type": "loop-out",
-     "label": ""
-    },
-    {
-     "beat": 12,
-     "type": "loop-in",
-     "label": "8 beat loop"
-    },
-    {
-     "beat": 28,
-     "type": "loop-out",
-     "label": ""
-    },
-    {
-     "beat": 28,
-     "type": "loop-in",
-     "label": "16 beat loop"
-    },
-    {
-     "beat": 60,
-     "type": "loop-out",
-     "label": ""
-    },
-    {
-     "beat": 60,
-     "type": "loop-in",
-     "label": "32 beat loop"
-    },
-    {
-     "beat": 100,
-     "type": "loop-out",
-     "label": ""
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "beat-jump": {
-   "label": "Beat jump",
-   "audio": "assets/audio/examples/beat-jump.mp3",
-   "caption": "The song starts with only drums. Jumping forward 16 beats lands on the full sound with the melody and vocal. Jumping back 16 beats returns to the drums, bass and chords.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "type": "jump",
-     "label": "Jump +16 beats"
-    },
-    {
-     "beat": 16,
-     "type": "jump",
-     "label": "Jump -16 beats"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "reverse": {
-   "label": "Reverse",
-   "audio": "assets/audio/examples/reverse.mp3",
-   "caption": "The song plays backward while the button is held. Afterward it carries on from where the reverse stopped, so it is 4 beats behind.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 12,
-     "type": "fx",
-     "label": "Reverse held"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "slip-reverse": {
-   "label": "Slip reverse",
-   "audio": "assets/audio/examples/slip-reverse.mp3",
-   "caption": "The song plays backward, then lands back exactly where it would have been.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 12,
-     "type": "fx",
-     "label": "Reverse held (slip on)"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "quantize": {
-   "label": "Without and with",
-   "audio": "assets/audio/examples/quantize.mp3",
-   "caption": "Early and late taps first, then the same taps snapped to the beat.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": -0.14,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 8.0,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 1.11,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 9.0,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 1.91,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 10.0,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 3.16,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 11.0,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 3.88,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 12.0,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 5.08,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 13.0,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 5.85,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 14.0,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 7.1,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 15.0,
-     "type": "tap",
-     "label": ""
-    },
-    {
-     "beat": 0,
-     "end": 8,
-     "type": "fx",
-     "label": "Quantize off"
-    },
-    {
-     "beat": 8,
-     "end": 16,
-     "type": "fx",
-     "label": "Quantize on"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "tempo-change": {
-   "label": "Slower and faster",
-   "audio": "assets/audio/examples/tempo-change.mp3",
-   "caption": "The slider eases the song down to about 103 BPM, then up to about 112. Keeping changes near 5 BPM lets two songs match without sounding odd.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 16,
-     "type": "fx",
-     "label": "Slower"
-    },
-    {
-     "beat": 20,
-     "end": 28,
-     "type": "fx",
-     "label": "Faster"
-    }
-   ],
-   "beatTimes": [
-    0.0,
-    0.5556,
-    1.1111,
-    1.6667,
-    2.2222,
-    2.7778,
-    3.3333,
-    3.8889,
-    4.4444,
-    5.0016,
-    5.562,
-    6.1257,
-    6.6928,
-    7.2632,
-    7.837,
-    8.4143,
-    8.9951,
-    9.5776,
-    10.1601,
-    10.7426,
-    11.3251,
-    11.9045,
-    12.4777,
-    13.0447,
-    13.6058,
-    14.161,
-    14.7105,
-    15.2545,
-    15.7929,
-    16.3286,
-    16.8643,
-    17.4,
-    17.9357,
-    18.4739,
-    19.0169,
-    19.5648,
-    20.1178
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "nudge": {
-   "label": "Nudge",
-   "audio": "assets/audio/examples/nudge.mp3",
-   "caption": "Small pushes on the outer ring speed the song up or slow it down for a moment.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 10,
-     "type": "fx",
-     "label": "Push forward"
-    },
-    {
-     "beat": 14,
-     "end": 16,
-     "type": "fx",
-     "label": "Pull back"
-    }
-   ],
-   "beatTimes": [
-    0.0,
-    0.5556,
-    1.1111,
-    1.6667,
-    2.2222,
-    2.7778,
-    3.3333,
-    3.8889,
-    4.4444,
-    4.9686,
-    5.4927,
-    6.0482,
-    6.6038,
-    7.1593,
-    7.7149,
-    8.3059,
-    8.8969,
-    9.4525,
-    10.008,
-    10.5636,
-    11.1191,
-    11.6747,
-    12.2303,
-    12.7858,
-    13.3414
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "scratch": {
-   "label": "Scratch",
-   "audio": "assets/audio/examples/scratch.mp3",
-   "caption": "Moving the record back and forth: first a steady baby scratch, then slower strokes with quick crossfader cuts. This is a computer imitation of the sound.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 16,
-     "type": "fx",
-     "label": "Baby scratch"
-    },
-    {
-     "beat": 16,
-     "end": 24,
-     "type": "fx",
-     "label": "Strokes with cuts"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "chirp": {
-   "label": "Chirp",
-   "audio": "assets/audio/examples/chirp.mp3",
-   "caption": "A short forward stroke with the crossfader cutting the end of it, which makes a rising chirp. First one per half beat, then twice as fast. This is a computer imitation of the sound.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 16,
-     "type": "fx",
-     "label": "Chirps"
-    },
-    {
-     "beat": 16,
-     "end": 24,
-     "type": "fx",
-     "label": "Double-time chirps"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "fx-echo-out": {
-   "label": "Echo out",
-   "audio": "assets/audio/examples/fx-echo-out.mp3",
-   "caption": "On the last bar of a phrase, switch on echo and take the song out. The echoes fade by themselves.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 16,
-     "end": 20,
-     "type": "fx",
-     "label": "Echo on"
-    },
-    {
-     "beat": 20,
-     "end": 28,
-     "type": "fx",
-     "label": "Echo tail only"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "fx-reverb-wash": {
-   "label": "Reverb wash",
-   "audio": "assets/audio/examples/fx-reverb-wash.mp3",
-   "caption": "Reverb makes the sound smear into a big room. Used for a short moment, it is a soft way to end a section.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 16,
-     "end": 20,
-     "type": "fx",
-     "label": "Reverb on"
-    },
-    {
-     "beat": 20,
-     "end": 24,
-     "type": "fx",
-     "label": "Reverb tail only"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "fx-build-drop": {
-   "label": "Build and drop",
-   "audio": "assets/audio/examples/fx-build-drop.mp3",
-   "caption": "A filter sweep, a noise riser and a snare roll build tension. One beat of near silence, then the full song crashes back in.",
-   "bpm": 108,
-   "key": "8A",
-   "firstBeat": 0,
-   "beatsPerBar": 4,
-   "marks": [
-    {
-     "beat": 8,
-     "end": 24,
-     "type": "fx",
-     "label": "Build"
-    },
-    {
-     "beat": 25,
-     "type": "cue",
-     "label": "Drop"
-    }
-   ],
-   "credit": "Original demo audio made for this project",
-   "license": "CC0 (public domain dedication)"
-  },
-  "load-track": {
-   "label": "Show me how",
-   "video": "assets/video/load-track.mp4",
-   "caption": "Turn the dial to scroll, press it to load, and the song appears on the deck with its BPM, key and waveform. Load onto the deck that is not playing."
-  }
- },
- "hotspots": [
-  {
-   "id": "jog-wheel-left",
-   "title": "Left Jog Wheel",
-   "positions": [
-    [
-     -20.06,
-     1.2,
-     7.4
-    ]
-   ],
-   "text": "Touch the top to scratch. Turn the outer ring to nudge the song.",
-   "audio": "assets/audio/jog-wheel-left.mp3",
-   "transcript": "The jog wheel is the big spinning platter. Touch the top and turn it, and you scratch the song like a record. Turn only the outer ring, and the song speeds up or slows down for a moment so you can line up the beat with the other deck. The left wheel controls the left deck.",
-   "label": "JOG WHEEL",
-   "labelScale": 1.3,
-   "labelOffset": [
-    0,
-    -1.4
-   ],
-   "examples": [
-    "scratch",
-    "nudge",
-    "chirp"
-   ]
-  },
-  {
-   "id": "jog-wheel-right",
-   "title": "Right Jog Wheel",
-   "positions": [
-    [
-     -1.44,
-     1.2,
-     7.4
-    ]
-   ],
-   "text": "Touch the top to scratch. Turn the outer ring to nudge the song.",
-   "audio": "assets/audio/jog-wheel-right.mp3",
-   "transcript": "The jog wheel is the big spinning platter. Touch the top and turn it, and you scratch the song like a record. Turn only the outer ring, and the song speeds up or slows down for a moment so you can line up the beat with the other deck. The right wheel controls the right deck.",
-   "label": "JOG WHEEL",
-   "labelScale": 1.3,
-   "labelOffset": [
-    0,
-    -1.4
-   ],
-   "examples": [
-    "scratch",
-    "nudge",
-    "chirp"
-   ]
-  },
-  {
-   "id": "tempo-slider-left",
-   "title": "Left Tempo Slider",
-   "positions": [
-    [
-     -24.08,
-     1.2,
-     13.1
-    ]
-   ],
-   "text": "Slide to make the song faster or slower.",
-   "audio": "assets/audio/tempo-slider-left.mp3",
-   "transcript": "The tempo slider changes how fast the song plays, measured in beats per minute. Slide it up to slow down and down to speed up on most controllers. DJs use it to make two songs run at the same speed so the beats stay together when they mix. This is the left deck's slider.",
-   "label": "TEMPO",
-   "labelScale": 1.1,
-   "labelOffset": [
-    0,
-    -3.4
-   ],
-   "examples": [
-    "tempo-change"
-   ]
-  },
-  {
-   "id": "tempo-slider-right",
-   "title": "Right Tempo Slider",
-   "positions": [
-    [
-     2.6,
-     1.2,
-     13.1
-    ]
-   ],
-   "text": "Slide to make the song faster or slower.",
-   "audio": "assets/audio/tempo-slider-right.mp3",
-   "transcript": "The tempo slider changes how fast the song plays, measured in beats per minute. Slide it up to slow down and down to speed up on most controllers. DJs use it to make two songs run at the same speed so the beats stay together when they mix. This is the right deck's slider.",
-   "label": "TEMPO",
-   "labelScale": 1.1,
-   "labelOffset": [
-    0,
-    -3.4
-   ],
-   "examples": [
-    "tempo-change"
-   ]
-  },
-  {
-   "id": "crossfader",
-   "title": "Crossfader",
-   "positions": [
-    [
-     -10.72,
-     1.2,
-     15.0
-    ]
-   ],
-   "text": "Slide left or right to blend between the two decks.",
-   "audio": "assets/audio/crossfader.mp3",
-   "transcript": "The crossfader is the sideways slider closest to you. All the way left, you hear only the left deck. All the way right, you hear only the right deck. In the middle you hear both. It is the main tool for moving from one song to the next, and for fast cuts when scratching.",
-   "label": "CROSSFADER",
-   "labelTone": "heading",
-   "labelOffset": [
-    0,
-    -0.75
-   ],
-   "examples": [
-    "crossfade-blend",
-    "crossfade-cuts",
-    "chirp"
-   ]
-  },
-  {
-   "id": "channel-faders",
-   "title": "Channel Faders (Volume)",
-   "positions": [
-    [
-     -12.84,
-     1.2,
-     11.5
-    ],
-    [
-     -11.4,
-     1.2,
-     11.5
-    ],
-    [
-     -10.0,
-     1.2,
-     11.5
-    ],
-    [
-     -8.6,
-     1.2,
-     11.5
-    ]
-   ],
-   "text": "Each up-and-down slider sets the volume for one channel.",
-   "audio": "assets/audio/channel-faders.mp3",
-   "transcript": "Yes, the channel fader is the volume slider. There is one for each channel, and they slide up and down. Push it up for louder and pull it down for quieter. Bringing a fader up slowly is a smooth way to bring in the next song. The sideways crossfader is different, because it blends between two decks instead of setting one volume.",
-   "label": "VOLUME FADERS",
-   "labelTone": "heading",
-   "labelOffset": [
-    2.1,
-    -1.55
-   ],
-   "examples": [
-    "fader-fade-in"
-   ]
-  },
-  {
-   "id": "eq-high",
-   "title": "EQ High (Treble)",
-   "positions": [
-    [
-     -12.84,
-     1.2,
-     4.2
-    ],
-    [
-     -11.4,
-     1.2,
-     4.2
-    ],
-    [
-     -10.0,
-     1.2,
-     4.2
-    ],
-    [
-     -8.6,
-     1.2,
-     4.2
-    ]
-   ],
-   "text": "Turn to boost or cut the high sounds like hi-hats.",
-   "audio": "assets/audio/eq-high.mp3",
-   "transcript": "The high knob controls treble, the bright sounds such as cymbals, hi-hats, and the sharp parts of a voice. Turn it up for more sparkle and down to soften the song. There is one knob for each channel.",
-   "label": "HIGH",
-   "labelTone": "heading",
-   "labelOffset": [
-    1.44,
-    -0.55
-   ],
-   "examples": [
-    "high-cut",
-    "high-boost"
-   ]
-  },
-  {
-   "id": "eq-mid",
-   "title": "EQ Mid",
-   "positions": [
-    [
-     -12.84,
-     1.2,
-     5.3
-    ],
-    [
-     -11.4,
-     1.2,
-     5.3
-    ],
-    [
-     -10.0,
-     1.2,
-     5.3
-    ],
-    [
-     -8.6,
-     1.2,
-     5.3
-    ]
-   ],
-   "text": "Turn to boost or cut the middle sounds like vocals and synths.",
-   "audio": "assets/audio/eq-mid.mp3",
-   "transcript": "The mid knob controls the middle of the sound, where most singing, guitars, and synths live. Turning it down makes room for another song's vocals. There is one knob for each channel.",
-   "label": "MID",
-   "labelTone": "heading",
-   "labelOffset": [
-    1.44,
-    -0.55
-   ],
-   "examples": [
-    "mid-cut",
-    "mid-boost"
-   ]
-  },
-  {
-   "id": "eq-low",
-   "title": "EQ Low (Bass)",
-   "positions": [
-    [
-     -12.84,
-     1.2,
-     6.5
-    ],
-    [
-     -11.4,
-     1.2,
-     6.5
-    ],
-    [
-     -10.0,
-     1.2,
-     6.5
-    ],
-    [
-     -8.6,
-     1.2,
-     6.5
-    ]
-   ],
-   "text": "Turn to boost or cut the deep bass and kick drum.",
-   "audio": "assets/audio/eq-low.mp3",
-   "transcript": "The low knob controls bass, the deep thump of the kick drum and bassline. When you mix two songs, DJs usually cut the bass on one so the two basslines do not fight and make the sound muddy. There is one knob for each channel.",
-   "label": "LOW",
-   "labelTone": "heading",
-   "labelOffset": [
-    1.44,
-    -0.55
-   ],
-   "examples": [
-    "bass-cut",
-    "bass-boost"
-   ]
-  },
-  {
-   "id": "filter",
-   "title": "Filter (Color)",
-   "positions": [
-    [
-     -12.84,
-     1.2,
-     7.7
-    ],
-    [
-     -11.4,
-     1.2,
-     7.7
-    ],
-    [
-     -10.0,
-     1.2,
-     7.7
-    ],
-    [
-     -8.6,
-     1.2,
-     7.7
-    ]
-   ],
-   "text": "Turn left for a low-pass sweep, right for a high-pass sweep.",
-   "audio": "assets/audio/filter.mp3",
-   "transcript": "The filter knob sweeps the whole channel. Turn it left and the high sounds fade away so the music sounds muffled, like it is playing in the next room. Turn it right and the bass fades away so only thin high sounds remain. Sweeping the filter back to the middle is a classic build-up and transition.",
-   "label": "FILTER",
-   "labelTone": "heading",
-   "labelOffset": [
-    1.44,
-    -0.55
-   ],
-   "examples": [
-    "filter-left",
-    "filter-right"
-   ]
-  },
-  {
-   "id": "play-pause-left",
-   "title": "Left Play / Pause",
-   "positions": [
-    [
-     -16.4,
-     1.2,
-     14.7
-    ]
-   ],
-   "text": "Starts or stops the song on this deck.",
-   "audio": "assets/audio/play-pause-left.mp3",
-   "transcript": "The play and pause button starts and stops the song on the left deck. Press it on the beat to launch a song exactly in time with the one that is already playing.",
-   "label": "PLAY / PAUSE",
-   "labelOffset": [
-    0,
-    1.0
-   ]
-  },
-  {
-   "id": "play-pause-right",
-   "title": "Right Play / Pause",
-   "positions": [
-    [
-     -5.1,
-     1.2,
-     14.7
-    ]
-   ],
-   "text": "Starts or stops the song on this deck.",
-   "audio": "assets/audio/play-pause-right.mp3",
-   "transcript": "The play and pause button starts and stops the song on the right deck. Press it on the beat to launch a song exactly in time with the one that is already playing.",
-   "label": "PLAY / PAUSE",
-   "labelOffset": [
-    0,
-    1.0
-   ]
-  },
-  {
-   "id": "cue-left",
-   "title": "Left Cue Button",
-   "positions": [
-    [
-     -16.4,
-     1.2,
-     12.9
-    ]
-   ],
-   "text": "Sets a starting point and jumps back to it.",
-   "audio": "assets/audio/cue-left.mp3",
-   "transcript": "The cue button marks the spot where you want a song to start on the left deck. Tap it to jump back to that spot. Hold it to listen from that spot, and let go to snap back. DJs use it to get the next song ready, then press play at the perfect moment.",
-   "label": "CUE",
-   "labelOffset": [
-    0,
-    -1.0
-   ],
-   "examples": [
-    "cue-release"
-   ]
-  },
-  {
-   "id": "cue-right",
-   "title": "Right Cue Button",
-   "positions": [
-    [
-     -5.1,
-     1.2,
-     12.9
-    ]
-   ],
-   "text": "Sets a starting point and jumps back to it.",
-   "audio": "assets/audio/cue-right.mp3",
-   "transcript": "The cue button marks the spot where you want a song to start on the right deck. Tap it to jump back to that spot. Hold it to listen from that spot, and let go to snap back. DJs use it to get the next song ready, then press play at the perfect moment.",
-   "label": "CUE",
-   "labelOffset": [
-    0,
-    -1.0
-   ],
-   "examples": [
-    "cue-release"
-   ]
-  },
-  {
-   "id": "hot-cues-left",
-   "title": "Left Hot Cue Pads",
-   "positions": [
-    [
-     -20.06,
-     1.2,
-     14.2
-    ]
-   ],
-   "text": "Eight pads that jump to saved spots in the song.",
-   "audio": "assets/audio/hot-cues-left.mp3",
-   "transcript": "The left deck has eight rubber pads. In hot cue mode, each pad saves a spot in the song, and tapping it jumps there instantly. The row of buttons above the pads switches what they do, such as effects, beat jumps, or a sampler for sound clips.",
-   "label": "HOT CUES",
-   "labelOffset": [
-    0,
-    -1.3
-   ],
-   "examples": [
-    "hot-cue-jumps"
-   ]
-  },
-  {
-   "id": "hot-cues-right",
-   "title": "Right Hot Cue Pads",
-   "positions": [
-    [
-     -1.44,
-     1.2,
-     14.2
-    ]
-   ],
-   "text": "Eight pads that jump to saved spots in the song.",
-   "audio": "assets/audio/hot-cues-right.mp3",
-   "transcript": "The right deck has eight rubber pads. In hot cue mode, each pad saves a spot in the song, and tapping it jumps there instantly. The row of buttons above the pads switches what they do, such as effects, beat jumps, or a sampler for sound clips.",
-   "label": "HOT CUES",
-   "labelOffset": [
-    0,
-    -1.3
-   ],
-   "examples": [
-    "hot-cue-jumps"
-   ]
-  },
-  {
-   "id": "stems-left",
-   "title": "Left Stems (Drums, Vocal, Inst)",
-   "positions": [
-    [
-     -16.9,
-     1.2,
-     1.5
-    ],
-    [
-     -17.9,
-     1.2,
-     1.5
-    ],
-    [
-     -15.9,
-     1.2,
-     1.5
-    ]
-   ],
-   "text": "Mute or bring back the drums, vocals, or instruments.",
-   "audio": "assets/audio/stems-left.mp3",
-   "transcript": "A stem is one layer of a song, such as the drums, the vocals, or the instruments. These three buttons on the left deck turn each layer off or on. You can drop the vocals out to sing over it, or keep only the drums to build a new mix.",
-   "label": "STEMS",
-   "labelTone": "heading",
-   "labelOffset": [
-    0,
-    -0.8
-   ],
-   "examples": [
-    "stems-vocal-out",
-    "stems-inst-out",
-    "stems-drums-out"
-   ]
-  },
-  {
-   "id": "stems-right",
-   "title": "Right Stems (Drums, Vocal, Inst)",
-   "positions": [
-    [
-     -4.6,
-     1.2,
-     1.5
-    ],
-    [
-     -5.6,
-     1.2,
-     1.5
-    ],
-    [
-     -3.5,
-     1.2,
-     1.5
-    ]
-   ],
-   "text": "Mute or bring back the drums, vocals, or instruments.",
-   "audio": "assets/audio/stems-right.mp3",
-   "transcript": "A stem is one layer of a song, such as the drums, the vocals, or the instruments. These three buttons on the right deck turn each layer off or on. You can drop the vocals out to sing over it, or keep only the drums to build a new mix.",
-   "label": "STEMS",
-   "labelTone": "heading",
-   "labelOffset": [
-    0,
-    -0.8
-   ],
-   "examples": [
-    "stems-vocal-out",
-    "stems-inst-out",
-    "stems-drums-out"
-   ]
-  },
-  {
-   "id": "deck-select-left",
-   "title": "Left Deck Select",
-   "positions": [
-    [
-     -23.3,
-     1.2,
-     4.8
-    ]
-   ],
-   "text": "Chooses which of the four decks this side controls.",
-   "audio": "assets/audio/deck-select-left.mp3",
-   "transcript": "This controller can run four decks, but only two sets of platters. The deck select dial on the left side picks whether those controls run deck one or three on the left, or deck two or four on the right. It lets you hold four songs ready at once.",
-   "label": "DECK SELECT",
-   "labelTone": "heading",
-   "labelOffset": [
-    0,
-    1.25
-   ]
-  },
-  {
-   "id": "deck-select-right",
-   "title": "Right Deck Select",
-   "positions": [
-    [
-     2.7,
-     1.2,
-     4.8
-    ]
-   ],
-   "text": "Chooses which of the four decks this side controls.",
-   "audio": "assets/audio/deck-select-right.mp3",
-   "transcript": "This controller can run four decks, but only two sets of platters. The deck select dial on the right side picks whether those controls run deck one or three on the left, or deck two or four on the right. It lets you hold four songs ready at once.",
-   "label": "DECK SELECT",
-   "labelTone": "heading",
-   "labelOffset": [
-    0,
-    1.25
-   ]
-  },
-  {
-   "id": "jog-feel-left",
-   "title": "Left Jog Feel",
-   "positions": [
-    [
-     -15.9,
-     1.2,
-     4.8
-    ]
-   ],
-   "text": "Sets how heavy or light the jog wheel feels to turn.",
-   "audio": "assets/audio/jog-feel-left.mp3",
-   "transcript": "Jog feel changes how much resistance the left jog wheel has. Turn toward light and it spins freely, which is good for fast scratching. Turn toward heavy and it takes more effort, which is good for careful, slow adjustments.",
-   "label": "JOG FEEL",
-   "labelScale": 0.7,
-   "labelOffset": [
-    0,
-    1.25
-   ]
-  },
-  {
-   "id": "jog-feel-right",
-   "title": "Right Jog Feel",
-   "positions": [
-    [
-     -5.6,
-     1.2,
-     4.8
-    ]
-   ],
-   "text": "Sets how heavy or light the jog wheel feels to turn.",
-   "audio": "assets/audio/jog-feel-right.mp3",
-   "transcript": "Jog feel changes how much resistance the right jog wheel has. Turn toward light and it spins freely, which is good for fast scratching. Turn toward heavy and it takes more effort, which is good for careful, slow adjustments.",
-   "label": "JOG FEEL",
-   "labelScale": 0.7,
-   "labelOffset": [
-    0,
-    1.25
-   ]
-  },
-  {
-   "id": "quantize",
-   "title": "Quantize",
-   "positions": [
-    [
-     1.9,
-     1.2,
-     3.6
-    ]
-   ],
-   "text": "Snaps your button presses to the beat so they land on time.",
-   "audio": "assets/audio/quantize.mp3",
-   "transcript": "Quantize makes the controller fix small timing mistakes. When it is on, a loop or a cue lands exactly on the nearest beat, even if your finger was a little early or late. It is a good safety net while you are learning.",
-   "label": "QUANTIZE",
-   "labelScale": 0.7,
-   "labelOffset": [
-    -0.5,
-    0.8
-   ],
-   "examples": [
-    "quantize"
-   ]
-  },
-  {
-   "id": "slip",
-   "title": "Slip Mode",
-   "positions": [
-    [
-     2.8,
-     1.2,
-     3.6
-    ]
-   ],
-   "text": "Lets you scratch, loop, or reverse without losing your place.",
-   "audio": "assets/audio/slip.mp3",
-   "transcript": "In slip mode, the song keeps playing silently in the background while you scratch, loop, or reverse. When you let go, the song jumps back to where it would have been, so you never fall off the beat.",
-   "label": "SLIP",
-   "labelTone": "heading",
-   "labelOffset": [
-    0.6,
-    -0.6
-   ],
-   "examples": [
-    "slip-reverse"
-   ]
-  },
-  {
-   "id": "reverse-left",
-   "title": "Left Reverse",
-   "positions": [
-    [
-     -15.9,
-     1.2,
-     10.4
-    ]
-   ],
-   "text": "Plays the song backward while you hold it.",
-   "audio": "assets/audio/reverse-left.mp3",
-   "transcript": "Hold the reverse button on the left deck and the song plays backward. Let go and it plays forward again. Pair it with slip mode and the song keeps moving in the background, so you land back on the beat.",
-   "label": "REVERSE",
-   "labelScale": 0.7,
-   "labelOffset": [
-    0,
-    -0.65
-   ],
-   "examples": [
-    "reverse"
-   ]
-  },
-  {
-   "id": "reverse-right",
-   "title": "Right Reverse",
-   "positions": [
-    [
-     -5.5,
-     1.2,
-     10.4
-    ]
-   ],
-   "text": "Plays the song backward while you hold it.",
-   "audio": "assets/audio/reverse-right.mp3",
-   "transcript": "Hold the reverse button on the right deck and the song plays backward. Let go and it plays forward again. Pair it with slip mode and the song keeps moving in the background, so you land back on the beat.",
-   "label": "REVERSE",
-   "labelScale": 0.7,
-   "labelOffset": [
-    0,
-    -0.65
-   ],
-   "examples": [
-    "reverse"
-   ]
-  },
-  {
-   "id": "loop-left",
-   "title": "Left Loop (In, Out, 4 Beat)",
-   "positions": [
-    [
-     -16.9,
-     1.2,
-     2.6
-    ],
-    [
-     -17.9,
-     1.2,
-     2.6
-    ],
-    [
-     -15.9,
-     1.2,
-     2.6
-    ]
-   ],
-   "text": "Repeat a short piece of the song as a loop.",
-   "audio": "assets/audio/loop-left.mp3",
-   "transcript": "A loop repeats one piece of a song over and over. On the left deck, press In to mark where the loop starts and Out to mark where it ends, and the piece between them keeps repeating. The 4 Beat button makes a loop four beats long in one press. Press Out again, or the Exit button, to let the song continue. Loops stretch an exciting part of a song or keep the music going while you get the next song ready.",
-   "label": "LOOP",
-   "labelTone": "heading",
-   "labelOffset": [
-    0,
-    1.2
-   ],
-   "examples": [
-    "loop-4-beat",
-    "loop-sizes-short",
-    "loop-sizes-long"
-   ]
-  },
-  {
-   "id": "loop-right",
-   "title": "Right Loop (In, Out, 4 Beat)",
-   "positions": [
-    [
-     -4.6,
-     1.2,
-     2.6
-    ],
-    [
-     -5.6,
-     1.2,
-     2.6
-    ],
-    [
-     -3.5,
-     1.2,
-     2.6
-    ]
-   ],
-   "text": "Repeat a short piece of the song as a loop.",
-   "audio": "assets/audio/loop-right.mp3",
-   "transcript": "A loop repeats one piece of a song over and over. On the right deck, press In to mark where the loop starts and Out to mark where it ends, and the piece between them keeps repeating. The 4 Beat button makes a loop four beats long in one press. Press Out again, or the Exit button, to let the song continue. Loops stretch an exciting part of a song or keep the music going while you get the next song ready.",
-   "label": "LOOP",
-   "labelTone": "heading",
-   "labelOffset": [
-    0,
-    1.2
-   ],
-   "examples": [
-    "loop-4-beat",
-    "loop-sizes-short",
-    "loop-sizes-long"
-   ]
-  },
-  {
-   "id": "load-left",
-   "title": "Left Load / Browse Dial",
-   "positions": [
-    [
-     -23.9,
-     1.2,
-     1.5
-    ]
-   ],
-   "text": "Turn to scroll your music library. Press to load a song onto this deck.",
-   "audio": "assets/audio/load-left.mp3",
-   "transcript": "This big dial is how a song gets onto the left deck. Turn it to scroll through your music library on screen. Press it down to load the highlighted song onto the deck. Load a song here while the other deck is playing, so it is ready when you want to mix.",
-   "label": "LOAD",
-   "labelTone": "heading",
-   "labelOffset": [
-    0,
-    -0.95
-   ],
-   "examples": [
-    "load-track"
-   ]
-  },
-  {
-   "id": "load-right",
-   "title": "Right Load / Browse Dial",
-   "positions": [
-    [
-     2.5,
-     1.2,
-     1.5
-    ]
-   ],
-   "text": "Turn to scroll your music library. Press to load a song onto this deck.",
-   "audio": "assets/audio/load-right.mp3",
-   "transcript": "This big dial is how a song gets onto the right deck. Turn it to scroll through your music library on screen. Press it down to load the highlighted song onto the deck. Load a song here while the other deck is playing, so it is ready when you want to mix.",
-   "label": "LOAD",
-   "labelTone": "heading",
-   "labelOffset": [
-    0,
-    -0.95
-   ],
-   "examples": [
-    "load-track"
-   ]
-  },
-  {
-   "id": "pad-modes-left",
-   "title": "Left Pad Modes (Hot Cue, FX, Beat Jump, Sampler)",
-   "positions": [
-    [
-     -18.2,
-     1.2,
-     12.4
-    ]
-   ],
-   "text": "Choose what the pads do. Beat Jump skips ahead or back by whole beats.",
-   "audio": "assets/audio/pad-modes-left.mp3",
-   "transcript": "This row of four buttons on the left deck changes what the pads above them do. Hot Cue saves and jumps to spots in the song. Pad FX plays effects. Beat Jump skips the song forward or backward by a set number of beats and always lands on the beat, so you can repeat a great part or skip a boring one without losing time. Sampler plays short sound clips such as drum hits and airhorns.",
-   "label": "PAD MODES / BEAT JUMP",
-   "labelTone": "heading",
-   "labelOffset": [
-    -1.8599999999999994,
-    -0.62
-   ],
-   "examples": [
-    "beat-jump",
-    "fx-echo-out",
-    "fx-reverb-wash",
-    "fx-build-drop"
-   ]
-  },
-  {
-   "id": "pad-modes-right",
-   "title": "Right Pad Modes (Hot Cue, FX, Beat Jump, Sampler)",
-   "positions": [
-    [
-     0.43,
-     1.2,
-     12.4
-    ]
-   ],
-   "text": "Choose what the pads do. Beat Jump skips ahead or back by whole beats.",
-   "audio": "assets/audio/pad-modes-right.mp3",
-   "transcript": "This row of four buttons on the right deck changes what the pads above them do. Hot Cue saves and jumps to spots in the song. Pad FX plays effects. Beat Jump skips the song forward or backward by a set number of beats and always lands on the beat, so you can repeat a great part or skip a boring one without losing time. Sampler plays short sound clips such as drum hits and airhorns.",
-   "label": "PAD MODES / BEAT JUMP",
-   "labelTone": "heading",
-   "labelOffset": [
-    -1.8699999999999999,
-    -0.62
-   ],
-   "examples": [
-    "beat-jump",
-    "fx-echo-out",
-    "fx-reverb-wash",
-    "fx-build-drop"
-   ]
-  }
- ]
+  ]
 }

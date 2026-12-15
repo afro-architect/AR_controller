@@ -229,21 +229,27 @@ function openPanel(i, k = 0) {
   showXRLabel(h);
 }
 function stopAudio() {
+  playToken++;
   audio.pause();
   if (typeof exVideo !== 'undefined') { exVideo.pause(); exVideo.hidden = true; }
   if (typeof resetExamples === 'function' && exList) resetExamples();
   speechSynthesis.cancel();
   playBtn.textContent = '▶ Play';
 }
+let playToken = 0;
 function playCurrent() {
   const h = hotspots[current];
   if (!h) return;
   if (!audio.paused || speechSynthesis.speaking) return stopAudio();
+  const my = ++playToken;
   audio.src = h.audio;
   audio.onended = () => (playBtn.textContent = '▶ Play');
-  audio.play().then(() => { playBtn.textContent = '❚❚ Pause'; })
-    .catch(() => {
-      // No MP3 yet: read the transcript aloud so the page still works.
+  audio.play().then(() => { if (my === playToken) playBtn.textContent = '❚❚ Pause'; })
+    .catch((err) => {
+      // Never speak if the clip was only interrupted (new click) or this request is out of date.
+      if (my !== playToken || err?.name === 'AbortError') return;
+      // Optional robot voice, off by default. Turn on with "speechFallback": true in annotations.json.
+      if (!data.speechFallback) return;
       const u = new SpeechSynthesisUtterance(h.transcript || h.text);
       u.onend = () => (playBtn.textContent = '▶ Play');
       speechSynthesis.speak(u);
@@ -298,7 +304,8 @@ async function buildExamples(h) {
     exList.append(b);
   }
   exBox.hidden = false;
-  const first = list.find((e) => e.bpm);
+  const pickEx = _q.get('ex');   // ?ex=beatmatch opens that example's waveform (for screenshots)
+  const first = list.find((e) => e.bpm && (!pickEx || (e.audio || '').includes(pickEx)));
   if (first) wf.load(first);
 }
 function resetExamples() {
