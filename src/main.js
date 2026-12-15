@@ -258,10 +258,12 @@ function fileExists(url) {
   if (!exists.has(url)) exists.set(url, fetch(url, { method: 'HEAD' }).then((r) => r.ok && !/text\/html/.test(r.headers.get('content-type') || '')).catch(() => false));
   return exists.get(url);
 }
+import { createWaveform } from './waveform.js';
+const wf = createWaveform(document.getElementById('wf'), audio);
 let exToken = 0;
 async function buildExamples(h) {
   const token = ++exToken;
-  exBox.hidden = true; exList.innerHTML = ''; exCaption.textContent = '';
+  exBox.hidden = true; exList.innerHTML = ''; exCaption.textContent = ''; wf.clear();
   if (!h.examples?.length) return;
   const ok = await Promise.all(h.examples.map((e) => fileExists(e.audio)));
   if (token !== exToken) return;
@@ -276,12 +278,14 @@ async function buildExamples(h) {
       stopAudio();
       if (playing) return;
       audio.src = e.audio;
-      audio.play().then(() => { b.classList.add('on'); b.textContent = '❚❚ ' + e.label; exCaption.textContent = e.caption || ''; }).catch(() => {});
+      audio.play().then(() => { b.classList.add('on'); b.textContent = '❚❚ ' + e.label; exCaption.textContent = (e.caption || '') + (e.credit ? `  Audio: ${e.credit} (${e.license}).` : ''); wf.load(e); }).catch(() => {});
       audio.onended = () => resetExamples();
     });
     exList.append(b);
   }
   exBox.hidden = false;
+  const first = list.find((e) => e.bpm);
+  if (first) wf.load(first);
 }
 function resetExamples() {
   exList.querySelectorAll('.ex-btn').forEach((b) => { b.classList.remove('on'); b.textContent = '▶ ' + b.textContent.replace(/^[▶❚ ]+/, ''); });
