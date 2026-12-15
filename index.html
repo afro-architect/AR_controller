@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DIY DJ Controller Explorer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="src/style.css" />
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<header>
+  <h1>DIY DJ Controller Explorer</h1>
+  <p>Hover a dot to see its name. Click it to hear the explanation.</p>
+</header>
+<nav id="tools"><button id="toggle-labels">Labels: on hover</button>
+<details id="parts"><summary>All parts</summary><div id="parts-list"></div></details></nav>
+<div id="loading">Loading model… <span id="progress">0%</span></div>
+<svg id="leaders" aria-hidden="true"></svg>
+<div id="labels" aria-label="Controller parts"></div>
+<aside id="panel" hidden role="dialog" aria-live="polite" aria-labelledby="p-title">
+  <button id="close" aria-label="Close">×</button>
+  <h2 id="p-title"></h2>
+  <p id="p-text"></p>
+  <div class="row">
+    <button id="play">▶ Play</button>
+    <button id="more" aria-expanded="false" aria-controls="tx">&gt;&gt; Transcript</button>
+  </div>
+  <div id="ex" hidden><h3>Hear the effect</h3><div id="ex-list"></div><p id="ex-caption" aria-live="polite"></p></div>
+  <div id="tx" hidden><p id="p-transcript"></p></div>
+</aside>
+<div id="xr-buttons"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
