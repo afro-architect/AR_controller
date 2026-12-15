@@ -151,10 +151,10 @@
   "credit": "Original demo audio made for this project",
   "license": "CC0 (public domain dedication)"
  },
- "stems-drums": {
-  "label": "Drums only",
-  "audio": "assets/audio/examples/stems-drums.mp3",
-  "caption": "Only the drum layer plays, then everything comes back.",
+ "stems-vocal-out": {
+  "label": "Vocal out",
+  "audio": "assets/audio/examples/stems-vocal-out.mp3",
+  "caption": "The vocal layer switches off, so only the music is left. Then it comes back.",
   "bpm": 108,
   "key": "8A",
   "firstBeat": 0,
@@ -164,16 +164,16 @@
     "beat": 8,
     "end": 20,
     "type": "fx",
-    "label": "Drums only"
+    "label": "Vocal off"
    }
   ],
   "credit": "Original demo audio made for this project",
   "license": "CC0 (public domain dedication)"
  },
- "stems-vocals-out": {
-  "label": "Vocals out",
-  "audio": "assets/audio/examples/stems-vocals-out.mp3",
-  "caption": "Everything plays except the vocals, so you can sing over it.",
+ "stems-inst-out": {
+  "label": "Instrumental out",
+  "audio": "assets/audio/examples/stems-inst-out.mp3",
+  "caption": "The bass, chords and melody switch off, so only the drums and vocal are left. Then they come back.",
   "bpm": 108,
   "key": "8A",
   "firstBeat": 0,
@@ -181,9 +181,28 @@
   "marks": [
    {
     "beat": 8,
-    "end": 24,
+    "end": 20,
     "type": "fx",
-    "label": "Vocal stem off"
+    "label": "Instrumental off"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)"
+ },
+ "stems-drums-out": {
+  "label": "Drums out",
+  "audio": "assets/audio/examples/stems-drums-out.mp3",
+  "caption": "The drum layer switches off, so only the music and vocal are left. Then it comes back.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 8,
+    "end": 20,
+    "type": "fx",
+    "label": "Drums off"
    }
   ],
   "credit": "Original demo audio made for this project",
@@ -449,7 +468,7 @@
  "beat-jump": {
   "label": "Beat jump",
   "audio": "assets/audio/examples/beat-jump.mp3",
-  "caption": "The song skips forward 16 beats and stays on time. The melody leaps up.",
+  "caption": "The song starts with only drums. Jumping forward 16 beats lands on the full sound with the melody and vocal. Jumping back 16 beats returns to the drums, bass and chords.",
   "bpm": 108,
   "key": "8A",
   "firstBeat": 0,
@@ -459,6 +478,11 @@
     "beat": 8,
     "type": "jump",
     "label": "Jump +16 beats"
+   },
+   {
+    "beat": 16,
+    "type": "jump",
+    "label": "Jump -16 beats"
    }
   ],
   "credit": "Original demo audio made for this project",
@@ -846,5 +870,398 @@
   ],
   "credit": "Original demo audio made for this project",
   "license": "CC0 (public domain dedication)"
+ },
+ "beatmatch": {
+  "label": "Beatmatch two songs",
+  "audio": "assets/audio/examples/beatmatch.mp3",
+  "caption": "Deck B starts at 112 BPM, a little behind deck A, so the kicks drift apart and flam. Move the tempo slider to 108 BPM to match deck A. Then nudge the jog wheel until the beats line up and the playhead turns green. Keep tempo changes within about 5 BPM.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+   {
+    "beat": 0,
+    "end": 8,
+    "type": "fx",
+    "label": "Deck B at 112 BPM: beats drift"
+   },
+   {
+    "beat": 8,
+    "end": 12,
+    "type": "fx",
+    "label": "Slider to 108 BPM"
+   },
+   {
+    "beat": 16,
+    "end": 20,
+    "type": "fx",
+    "label": "Nudge to line up"
+   },
+   {
+    "beat": 20,
+    "end": 36,
+    "type": "fx",
+    "label": "Beats locked"
+   }
+  ],
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)",
+  "lanes": [
+   {
+    "audio": "assets/audio/examples/lanes/beatmatch-a.mp3",
+    "label": "DECK A",
+    "short": "A",
+    "bpm": 108,
+    "key": "8A"
+   },
+   {
+    "audio": "assets/audio/examples/lanes/beatmatch-b.mp3",
+    "label": "DECK B",
+    "short": "B",
+    "bpm": 112,
+    "key": "9A",
+    "beatTimes": [
+     -0.1875,
+     0.3482,
+     0.8839,
+     1.4197,
+     1.9554,
+     2.4911,
+     3.0269,
+     3.5626,
+     4.0983,
+     4.6344,
+     5.1741,
+     5.7186,
+     6.268,
+     6.8222,
+     7.3778,
+     7.9333,
+     8.4889,
+     9.0426,
+     9.5669,
+     10.0701,
+     10.5767,
+     11.1111,
+     11.6666,
+     12.2222,
+     12.7778,
+     13.3333,
+     13.8889,
+     14.4444,
+     15.0,
+     15.5555,
+     16.1111,
+     16.6666,
+     17.2222,
+     17.7778,
+     18.3333,
+     18.8889,
+     19.4444
+    ]
+   }
+  ]
+ },
+ "wordplay": {
+  "label": "Wordplay with two vocals",
+  "audio": "assets/audio/examples/wordplay.mp3",
+  "caption": "One steady beat, two vocals. The crossfader picks the words: \"Let's get\" from deck A, then \"hips back\" from deck B, so the two songs make a new phrase. The purple ON areas show which deck you hear.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "credit": "Original demo audio made for this project",
+  "license": "CC0 (public domain dedication)",
+  "lanes": [
+   {
+    "audio": "assets/audio/examples/lanes/wordplay-a.mp3",
+    "label": "DECK A: LET'S GET LOUD",
+    "short": "A",
+    "bpm": 108,
+    "key": "8A",
+    "marks": [
+     {
+      "beat": 0.5,
+      "type": "word",
+      "label": "Let's"
+     },
+     {
+      "beat": 1.5,
+      "type": "word",
+      "label": "get"
+     },
+     {
+      "beat": 2.0,
+      "type": "word",
+      "label": "loud"
+     },
+     {
+      "beat": 0,
+      "end": 4,
+      "type": "fx",
+      "label": "ON"
+     },
+     {
+      "beat": 4.5,
+      "type": "word",
+      "label": "Let's"
+     },
+     {
+      "beat": 5.5,
+      "type": "word",
+      "label": "get"
+     },
+     {
+      "beat": 6.0,
+      "type": "word",
+      "label": "loud"
+     },
+     {
+      "beat": 8.5,
+      "type": "word",
+      "label": "Let's"
+     },
+     {
+      "beat": 9.5,
+      "type": "word",
+      "label": "get"
+     },
+     {
+      "beat": 10.0,
+      "type": "word",
+      "label": "loud"
+     },
+     {
+      "beat": 8,
+      "end": 10,
+      "type": "fx",
+      "label": "ON"
+     },
+     {
+      "beat": 12.5,
+      "type": "word",
+      "label": "Let's"
+     },
+     {
+      "beat": 13.5,
+      "type": "word",
+      "label": "get"
+     },
+     {
+      "beat": 14.0,
+      "type": "word",
+      "label": "loud"
+     },
+     {
+      "beat": 14,
+      "end": 16,
+      "type": "fx",
+      "label": "ON"
+     },
+     {
+      "beat": 16.5,
+      "type": "word",
+      "label": "Let's"
+     },
+     {
+      "beat": 17.5,
+      "type": "word",
+      "label": "get"
+     },
+     {
+      "beat": 18.0,
+      "type": "word",
+      "label": "loud"
+     },
+     {
+      "beat": 16,
+      "end": 18,
+      "type": "fx",
+      "label": "ON"
+     },
+     {
+      "beat": 20.5,
+      "type": "word",
+      "label": "Let's"
+     },
+     {
+      "beat": 21.5,
+      "type": "word",
+      "label": "get"
+     },
+     {
+      "beat": 22.0,
+      "type": "word",
+      "label": "loud"
+     },
+     {
+      "beat": 22,
+      "end": 24,
+      "type": "fx",
+      "label": "ON"
+     }
+    ]
+   },
+   {
+    "audio": "assets/audio/examples/lanes/wordplay-b.mp3",
+    "label": "DECK B: THROW YOUR HIPS BACK",
+    "short": "B",
+    "bpm": 108,
+    "key": "8A",
+    "marks": [
+     {
+      "beat": 0.5,
+      "type": "word",
+      "label": "Throw"
+     },
+     {
+      "beat": 1.5,
+      "type": "word",
+      "label": "your"
+     },
+     {
+      "beat": 2.0,
+      "type": "word",
+      "label": "hips"
+     },
+     {
+      "beat": 2.75,
+      "type": "word",
+      "label": "back"
+     },
+     {
+      "beat": 4.5,
+      "type": "word",
+      "label": "Throw"
+     },
+     {
+      "beat": 5.5,
+      "type": "word",
+      "label": "your"
+     },
+     {
+      "beat": 6.0,
+      "type": "word",
+      "label": "hips"
+     },
+     {
+      "beat": 6.75,
+      "type": "word",
+      "label": "back"
+     },
+     {
+      "beat": 4,
+      "end": 8,
+      "type": "fx",
+      "label": "ON"
+     },
+     {
+      "beat": 8.5,
+      "type": "word",
+      "label": "Throw"
+     },
+     {
+      "beat": 9.5,
+      "type": "word",
+      "label": "your"
+     },
+     {
+      "beat": 10.0,
+      "type": "word",
+      "label": "hips"
+     },
+     {
+      "beat": 10.75,
+      "type": "word",
+      "label": "back"
+     },
+     {
+      "beat": 10,
+      "end": 12,
+      "type": "fx",
+      "label": "ON"
+     },
+     {
+      "beat": 12.5,
+      "type": "word",
+      "label": "Throw"
+     },
+     {
+      "beat": 13.5,
+      "type": "word",
+      "label": "your"
+     },
+     {
+      "beat": 14.0,
+      "type": "word",
+      "label": "hips"
+     },
+     {
+      "beat": 14.75,
+      "type": "word",
+      "label": "back"
+     },
+     {
+      "beat": 12,
+      "end": 14,
+      "type": "fx",
+      "label": "ON"
+     },
+     {
+      "beat": 16.5,
+      "type": "word",
+      "label": "Throw"
+     },
+     {
+      "beat": 17.5,
+      "type": "word",
+      "label": "your"
+     },
+     {
+      "beat": 18.0,
+      "type": "word",
+      "label": "hips"
+     },
+     {
+      "beat": 18.75,
+      "type": "word",
+      "label": "back"
+     },
+     {
+      "beat": 18,
+      "end": 20,
+      "type": "fx",
+      "label": "ON"
+     },
+     {
+      "beat": 20.5,
+      "type": "word",
+      "label": "Throw"
+     },
+     {
+      "beat": 21.5,
+      "type": "word",
+      "label": "your"
+     },
+     {
+      "beat": 22.0,
+      "type": "word",
+      "label": "hips"
+     },
+     {
+      "beat": 22.75,
+      "type": "word",
+      "label": "back"
+     },
+     {
+      "beat": 20,
+      "end": 22,
+      "type": "fx",
+      "label": "ON"
+     }
+    ]
+   }
+  ]
  }
 }

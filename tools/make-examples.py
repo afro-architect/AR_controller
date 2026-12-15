@@ -43,6 +43,8 @@ class Buf:
     def put(s, beat, snd, g=1.0):
         i = B(beat); snd = snd[:max(0, len(s.x) - i)]; s.x[i:i + len(snd)] += snd * g
 
+import soundfile as sf
+VOCAL_BARS = [sf.read(os.path.join(HERE, 'vocal', n + '.wav'))[0] for n in ('lets-get-loud-a', 'throw-your-hips-back-a', 'lets-get-loud-b', 'throw-your-hips-back-b')]
 BEATS = 96   # 24 bars of source
 SCALE = [220, 261.6, 293.7, 329.6, 392, 440, 523.3, 587.3, 659.3, 784, 880, 1046.5]
 def track_a():
@@ -57,9 +59,7 @@ def track_a():
         ch = [220, 261.6, 329.6] if bar % 2 == 0 else [196, 246.9, 293.7]
         st['inst'].put(b0 + 1.5, stab(ch)); st['inst'].put(b0 + 3.5, stab(ch))
         f = SCALE[bar % 12]; st['lead'].put(b0, lead(f, SPB * 2.2), .22); st['lead'].put(b0 + 2, lead(f, SPB * 1.6), .15)
-        v = ['ah', 'oo', 'ee', 'ah'][bar % 4]
-        st['vocal'].put(b0 + 0.5, voice(SCALE[(bar + 3) % 12] / 2, SPB * 1.2, v), .30)
-        st['vocal'].put(b0 + 2.5, voice(SCALE[(bar + 1) % 12] / 2, SPB * 1.2, v), .26)
+        st['vocal'].put(b0, VOCAL_BARS[bar % 4], 2.0)   # sung bar: "Let's get loud" / "Throw your hips back"
     return {k: v.x for k, v in st.items()}
 def track_b():
     n = Buf(BEATS); K, Cl, O = kick(), clap(), hat(True)
@@ -157,13 +157,13 @@ c = ramp(len(x24), [(0, 18000), (8, 18000), (16, 250), (20, 250), (24, 18000)])
 clip('filter-left', 'Sweep left', 'High sounds fade away and the song sounds muffled.', filt_sweep(x24, 'low', c), [R(8, 20, 'Filter left')])
 c = ramp(len(x24), [(0, 40), (8, 40), (16, 3500), (20, 3500), (24, 40)])
 clip('filter-right', 'Sweep right', 'Bass fades away and only thin, high sounds remain.', filt_sweep(x24, 'high', c), [R(8, 20, 'Filter right')])
-# Stems
-clip('stems-drums', 'Drums only', 'Only the drum layer plays, then everything comes back.',
-     (lambda: (lambda g: sum(A[k][:B(24)] * g[k] for k in A))({k: ramp(B(24), [(0, 1), (8, 1), (8.1, 1 if k == 'drums' else 0), (20, 1 if k == 'drums' else 0), (20.1, 1), (24, 1)]) for k in A}))(),
-     [R(8, 20, 'Drums only')])
-clip('stems-vocals-out', 'Vocals out', 'Everything plays except the vocals, so you can sing over it.',
-     (lambda: (lambda g: sum(A[k][:B(24)] * g[k] for k in A))({k: ramp(B(24), [(0, 1), (8, 1), (8.1, 0 if k == 'vocal' else 1), (24, 0 if k == 'vocal' else 1)]) for k in A}))(),
-     [R(8, 24, 'Vocal stem off')])
+# Stems: each clip plays the full mix, switches one stem off for 12 beats, then brings it back
+def stem_clip(off_keys, beats=24):
+    n = B(beats); env = ramp(n, [(0, 1), (8, 1), (8.05, 0), (20, 0), (20.05, 1), (beats, 1)])
+    return sum(A[k][:n] * (env if k in off_keys else 1) for k in A)
+clip('stems-vocal-out', 'Vocal out', 'The vocal layer switches off, so only the music is left. Then it comes back.', stem_clip(['vocal']), [R(8, 20, 'Vocal off')])
+clip('stems-inst-out', 'Instrumental out', 'The bass, chords and melody switch off, so only the drums and vocal are left. Then they come back.', stem_clip(['bass', 'inst', 'lead']), [R(8, 20, 'Instrumental off')])
+clip('stems-drums-out', 'Drums out', 'The drum layer switches off, so only the music and vocal are left. Then it comes back.', stem_clip(['drums']), [R(8, 20, 'Drums off')])
 # Crossfader
 cf = ramp(B(32), [(0, 0), (8, 0), (24, 1), (32, 1)])
 clip('crossfade-blend', 'Blend A to B', 'Deck A (key 8A) fades out while deck B (key 9A) fades in. Both are at 108 BPM.',
@@ -203,9 +203,20 @@ sg, mk = loops_clip([(.25, 4), (.5, 4), (1, 4), (2, 4)], 16, 8, 8)
 clip('loop-sizes-short', 'Short loops: 1/4 to 2 beats', 'The same starting point, with the loop getting longer: 1/4, 1/2, 1 and 2 beats. Short loops sound like a stutter.', sg, mk)
 sg, mk = loops_clip([(4, 8), (8, 16), (16, 32), (32, 40)], 8, 4, 8)
 clip('loop-sizes-long', 'Long loops: 4 to 32 beats', 'Loops of 4, 8, 16 and 32 beats. Longer loops repeat a whole phrase, so you hear the melody step back each time.', sg, mk)
-# Beat jump
-bj = join(seg(MIXA, 0, 8), seg(MIXA, 24, 40))
-clip('beat-jump', 'Beat jump', 'The song skips forward 16 beats and stays on time. The melody leaps up.', bj, [dict(beat=8, type='jump', label='Jump +16 beats')])
+# Beat jump: a different, layered arrangement so each jump lands on an obviously different sound
+def arrangement():
+    n = len(A['drums']); bar = np.arange(n) / SR / SPB / 4
+    def gate(first_bar):   # layer enters at first_bar (in bars)
+        return ramp(n, [(first_bar * 4 - .02, 0), (first_bar * 4, 1)]) if first_bar else np.ones(n)
+    y = A['drums'] + A['bass'] * gate(2) + A['inst'] * gate(4) + (A['lead'] + A['vocal']) * gate(6)
+    crash = hp(rng.standard_normal(int(1.6 * SR)), 5000) * np.exp(-t_(1.6 * SR) * 2.2) * .5
+    for bb in (2, 4, 6):    # a crash on every new layer so the sections are easy to tell apart
+        i0 = B(bb * 4); y[i0:i0 + len(crash)] += crash[:len(y) - i0]
+    return y
+ARR = arrangement()
+bj = join(seg(ARR, 0, 8), seg(ARR, 24, 32), seg(ARR, 16, 32))
+clip('beat-jump', 'Beat jump', 'The song starts with only drums. Jumping forward 16 beats lands on the full sound with the melody and vocal. Jumping back 16 beats returns to the drums, bass and chords.', bj,
+     [dict(beat=8, type='jump', label='Jump +16 beats'), dict(beat=16, type='jump', label='Jump -16 beats')])
 # Reverse and slip
 rev = seg(MIXA, 4, 8)[::-1]
 clip('reverse', 'Reverse', 'The song plays backward while the button is held. Afterward it carries on from where the reverse stopped, so it is 4 beats behind.',
@@ -267,11 +278,59 @@ for k in range(16):    # snare roll speeding up over the last 4 beats of the bui
 drop = np.zeros(len(d)); i0 = B(25); m = MIXA[B(24):B(31)]; y[i0:i0 + len(m)] = m[:len(y) - i0] * 1.0
 clip('fx-build-drop', 'Build and drop', 'A filter sweep, a noise riser and a snare roll build tension. One beat of near silence, then the full song crashes back in.', y[:B(32)], [R(8, 24, 'Build'), dict(beat=25, type='cue', label='Drop')])
 
+# ---------------------------------------------------------------- two-deck examples (waveform shows one lane per deck)
+LANEFILES = {}
+LD = 'assets/audio/examples/lanes/'
+# Beatmatching: deck B starts at 112 BPM and 0.35 beat late. Slider to 108, then a nudge to line the beats up.
+NB = 36; P0 = .35
+tb = np.arange(B(NB)) / SR / SPB
+def spdB(tb):
+    s = np.where(tb < 8, 1.037, np.where(tb < 12, np.interp(tb, [8, 12], [1.037, 1.0]), 1.0)); return s
+sB = spdB(tb); dtb = 1 / (SR * SPB)
+p16 = P0 + np.sum(sB[tb < 16]) * dtb - 16; delta = round(p16) - p16
+nud = np.where((tb >= 16) & (tb < 20), delta * np.pi / 8 * np.sin(np.pi * (tb - 16) / 4), 0.0); sB = sB + nud
+pB = P0 + np.cumsum(sB) * dtb
+Bw = np.interp(pB * SPB * SR, np.arange(len(TB)), TB)
+btB = [-P0 * SPB / 1.037] + [float(np.interp(b, pB, np.arange(len(pB)) / SR)) for b in range(1, int(pB[-1]) + 1)]
+Aout = (A['drums'] + A['bass'] + A['inst'])[:B(NB)]
+print('beatmatch final offset (beats):', round(float(pB[-1] - NB - round(float(pB[-1] - NB))), 3))
+LANEFILES[LD + 'beatmatch-a.mp3'] = Aout; LANEFILES[LD + 'beatmatch-b.mp3'] = Bw
+clip('beatmatch', 'Beatmatch two songs', 'Deck B starts at 112 BPM, a little behind deck A, so the kicks drift apart and flam. Move the tempo slider to 108 BPM to match deck A. Then nudge the jog wheel until the beats line up and the playhead turns green. Keep tempo changes within about 5 BPM.',
+     Aout + Bw * .9, [R(0, 8, 'B at 112 BPM'), R(8, 12, 'Slider'), R(16, 20, 'Nudge'), R(20, 36, 'Locked')],
+     extra=dict(lanes=[dict(audio=LD + 'beatmatch-a.mp3', label='DECK A', short='A', bpm=108, key='8A'),
+                       dict(audio=LD + 'beatmatch-b.mp3', label='DECK B', short='B', bpm=112, key='9A', beatTimes=[round(v, 4) for v in btB])]))
+# Wordplay: one steady beat, two vocals, and the crossfader chooses which word you hear
+backing = (A['drums'] + A['bass'] + A['inst'])
+VA, VB = VOCAL_BARS[0], VOCAL_BARS[1]            # "Let's get loud" / "Throw your hips back"
+def half(v, a, b):  # keep beats a..b of a vocal bar, with tiny fades
+    o = np.zeros(len(v)); i, j = B(a), B(b); o[i:j] = v[i:j]; f = int(.012 * SR)
+    o[i:i + f] *= np.linspace(0, 1, f); o[j - f:j] *= np.linspace(1, 0, f); return o
+plan = ['A', 'B', 'AB', 'BA', 'AB', 'BA']; NW = len(plan) * 4
+wp = backing[:B(NW)].copy(); VAfull = np.zeros(B(NW) + SR); VBfull = np.zeros(B(NW) + SR)
+marksA, marksB = [], []; WA = [("Let's", .5), ('get', 1.5), ('loud', 2.0)]; WB = [('Throw', .5), ('your', 1.5), ('hips', 2.0), ('back', 2.75)]
+for i, pl in enumerate(plan):
+    b0 = i * 4; i0 = B(b0)
+    segA = {'A': (0, 4), 'B': None, 'AB': (0, 2), 'BA': (2, 4)}[pl]; segB = {'A': None, 'B': (0, 4), 'AB': (2, 4), 'BA': (0, 2)}[pl]
+    if segA: wp[i0:i0 + len(VA)] += half(VA, *segA)[:len(wp) - i0] * 1.0
+    if segB: wp[i0:i0 + len(VB)] += half(VB, *segB)[:len(wp) - i0] * 1.0
+    VAfull[i0:i0 + len(VA)] += VA; VBfull[i0:i0 + len(VB)] += VB
+    marksA += [dict(beat=b0 + wb, type='word', label=w) for w, wb in WA]; marksB += [dict(beat=b0 + wb, type='word', label=w) for w, wb in WB]
+    if segA: marksA.append(dict(beat=b0 + segA[0], end=b0 + segA[1], type='fx', label='ON'))
+    if segB: marksB.append(dict(beat=b0 + segB[0], end=b0 + segB[1], type='fx', label='ON'))
+LANEFILES[LD + 'wordplay-a.mp3'] = VAfull[:B(NW)] + backing[:B(NW)] * .0; LANEFILES[LD + 'wordplay-b.mp3'] = VBfull[:B(NW)]
+clip('wordplay', 'Wordplay with two vocals', 'One steady beat, two vocals. The crossfader picks the words: "Let\'s get" from deck A, then "hips back" from deck B, so the two songs make a new phrase. The purple ON areas show which deck you hear.',
+     wp, None,
+     extra=dict(nosync=True, lanes=[dict(audio=LD + 'wordplay-a.mp3', label='DECK A', short='A', bpm=108, key='8A', marks=marksA),
+                       dict(audio=LD + 'wordplay-b.mp3', label='DECK B', short='B', bpm=108, key='8A', marks=marksB)]))
 # ---------------------------------------------------------------- write
-os.makedirs(OUT, exist_ok=True); lib = {}
+os.makedirs(os.path.join(OUT, 'lanes'), exist_ok=True); lib = {}
 for name, (sig, e) in CLIPS.items():
     sig = np.asarray(sig, float); sig = sig / (np.max(np.abs(sig)) * 1.12 + 1e-9); f = int(.01 * SR); sig[-f:] *= np.linspace(1, 0, f)
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '96k', os.path.join(OUT, name + '.mp3')], stdin=subprocess.PIPE)
     p.communicate(sig.astype('<f4').tobytes()); lib[name] = e
+for rel, sig in LANEFILES.items():
+    sig = np.asarray(sig, float); sig = sig / (np.max(np.abs(sig)) * 1.12 + 1e-9)
+    p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '64k', os.path.join(HERE, '..', rel)], stdin=subprocess.PIPE)
+    p.communicate(sig.astype('<f4').tobytes())
 json.dump(lib, open(os.path.join(HERE, 'examples.json'), 'w'), indent=1, ensure_ascii=False)
 print(len(lib), 'clips')
