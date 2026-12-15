@@ -74,3 +74,10 @@ Then open `http://localhost:8000`. VR/AR needs HTTPS, so test those on the GitHu
 
 ## Waveform display
 Examples with a `bpm` field show a Waveform button in the callout. It draws a scrolling waveform from the MP3 with toggles for Beats, Bars, BPM and Camelot key, plus markers for loops and beat jumps. See JSON-GUIDE.md. 29 demo clips and one diagram video are included; credits are in CREDITS.md. Waveforms need the page served over http(s), such as GitHub Pages, not opened as a local file.
+
+## Browser voice (off by default)
+If a narration MP3 is missing, the page used to read the transcript in the browser's built-in robot voice. That is now off, so it can never talk over your recorded voice. To bring it back for testing, add `"speechFallback": true` at the top level of `src/annotations.json`.
+
+## Beatmatching and wordplay
+
+Two new examples use a two-deck waveform: "Beatmatch two songs" (tempo slider, jog wheel) and "Wordplay with two vocals" (crossfader, stems). See JSON-GUIDE.md. Regenerate with `python3 tools/make-examples.py`.

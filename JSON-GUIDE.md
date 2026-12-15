@@ -138,3 +138,11 @@ Change the caption, BPM, key, marks or credit once and every part that uses the 
 - `beatTimes` is a list of seconds, one for each beat, for clips where the tempo changes (tempo slider, nudge). The grid then bends with the audio and the BPM readout follows it.
 - A video example has `video` instead of `audio`: `{ "label": "Show me how", "video": "assets/video/load-track.mp4", "caption": "..." }`. Use H.264 MP4.
 - All 30 current examples are written by `tools/make-examples.py` (audio) and `tools/make-load-diagram.py` (video). Re-run them to change the demo audio. They need Python with numpy, scipy and Pillow, plus ffmpeg.
+
+## Two-deck examples (beatmatching and wordplay)
+
+An example can show two waveforms, one per deck, by adding a `lanes` list. Each lane has `audio` (a display-only MP3 in `assets/audio/examples/lanes/`), `label`, `short` (A or B), `bpm`, `key`, and optionally `beatTimes` (exact beat times in seconds, for a deck whose tempo changes) and `marks`.
+
+- Lane marks of type `word` print a word on the lane where it is sung. A mark with `end` draws a shaded area, for example "ON" where that deck is heard.
+- The Sync button shows how many milliseconds apart the two decks' beats are, and turns the playhead green at "In sync". Add `"nosync": true` to an example to hide it (wordplay does).
+- The example's main `audio` is what plays. The lane files are only drawn.
