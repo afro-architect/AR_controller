@@ -1,0 +1,942 @@
+{
+ "model": "assets/controller.obj",
+ "material": "assets/controller.mtl",
+ "hotspots": [
+  {
+   "id": "jog-wheel-left",
+   "title": "Left Jog Wheel",
+   "positions": [
+    [
+     -20.06,
+     1.2,
+     7.4
+    ]
+   ],
+   "text": "Touch the top to scratch. Turn the outer ring to nudge the song.",
+   "audio": "assets/audio/jog-wheel-left.mp3",
+   "transcript": "The jog wheel is the big spinning platter. Touch the top and turn it, and you scratch the song like a record. Turn only the outer ring, and the song speeds up or slows down for a moment so you can line up the beat with the other deck. The left wheel controls the left deck.",
+   "label": "JOG WHEEL", "labelScale": 1.3,
+   "labelOffset": [
+    0,
+    -1.4
+   ],
+   "examples": [
+    {
+     "label": "Scratch",
+     "audio": "assets/audio/examples/scratch.mp3",
+     "caption": "Touching the top and moving it back and forth."
+    },
+    {
+     "label": "Nudge",
+     "audio": "assets/audio/examples/nudge.mp3",
+     "caption": "Small pushes on the outer ring to line up the beat."
+    }
+   ]
+  },
+  {
+   "id": "jog-wheel-right",
+   "title": "Right Jog Wheel",
+   "positions": [
+    [
+     -1.44,
+     1.2,
+     7.4
+    ]
+   ],
+   "text": "Touch the top to scratch. Turn the outer ring to nudge the song.",
+   "audio": "assets/audio/jog-wheel-right.mp3",
+   "transcript": "The jog wheel is the big spinning platter. Touch the top and turn it, and you scratch the song like a record. Turn only the outer ring, and the song speeds up or slows down for a moment so you can line up the beat with the other deck. The right wheel controls the right deck.",
+   "label": "JOG WHEEL", "labelScale": 1.3,
+   "labelOffset": [
+    0,
+    -1.4
+   ],
+   "examples": [
+    {
+     "label": "Scratch",
+     "audio": "assets/audio/examples/scratch.mp3",
+     "caption": "Touching the top and moving it back and forth."
+    },
+    {
+     "label": "Nudge",
+     "audio": "assets/audio/examples/nudge.mp3",
+     "caption": "Small pushes on the outer ring to line up the beat."
+    }
+   ]
+  },
+  {
+   "id": "tempo-slider-left",
+   "title": "Left Tempo Slider",
+   "positions": [
+    [
+     -24.08,
+     1.2,
+     13.1
+    ]
+   ],
+   "text": "Slide to make the song faster or slower.",
+   "audio": "assets/audio/tempo-slider-left.mp3",
+   "transcript": "The tempo slider changes how fast the song plays, measured in beats per minute. Slide it up to slow down and down to speed up on most controllers. DJs use it to make two songs run at the same speed so the beats stay together when they mix. This is the left deck's slider.",
+   "label": "TEMPO", "labelScale": 1.1,
+   "labelOffset": [
+    0,
+    -3.4
+   ],
+   "examples": [
+    {
+     "label": "Slower and faster",
+     "audio": "assets/audio/examples/tempo-change.mp3",
+     "caption": "The song slows down, then speeds up."
+    }
+   ]
+  },
+  {
+   "id": "tempo-slider-right",
+   "title": "Right Tempo Slider",
+   "positions": [
+    [
+     2.6,
+     1.2,
+     13.1
+    ]
+   ],
+   "text": "Slide to make the song faster or slower.",
+   "audio": "assets/audio/tempo-slider-right.mp3",
+   "transcript": "The tempo slider changes how fast the song plays, measured in beats per minute. Slide it up to slow down and down to speed up on most controllers. DJs use it to make two songs run at the same speed so the beats stay together when they mix. This is the right deck's slider.",
+   "label": "TEMPO", "labelScale": 1.1,
+   "labelOffset": [
+    0,
+    -3.4
+   ],
+   "examples": [
+    {
+     "label": "Slower and faster",
+     "audio": "assets/audio/examples/tempo-change.mp3",
+     "caption": "The song slows down, then speeds up."
+    }
+   ]
+  },
+  {
+   "id": "crossfader",
+   "title": "Crossfader",
+   "positions": [
+    [
+     -10.72,
+     1.2,
+     15.0
+    ]
+   ],
+   "text": "Slide left or right to blend between the two decks.",
+   "audio": "assets/audio/crossfader.mp3",
+   "transcript": "The crossfader is the sideways slider closest to you. All the way left, you hear only the left deck. All the way right, you hear only the right deck. In the middle you hear both. It is the main tool for moving from one song to the next, and for fast cuts when scratching.",
+   "label": "CROSSFADER", "labelTone": "heading",
+   "labelOffset": [
+    0,
+    -0.75
+   ],
+   "examples": [
+    {
+     "label": "Blend A to B",
+     "audio": "assets/audio/examples/crossfade-blend.mp3",
+     "caption": "Deck A fades out while deck B fades in."
+    },
+    {
+     "label": "Quick cuts",
+     "audio": "assets/audio/examples/crossfade-cuts.mp3",
+     "caption": "Fast crossfader taps chop the song into short bursts."
+    }
+   ]
+  },
+  {
+   "id": "channel-faders",
+   "title": "Channel Faders (Volume)",
+   "positions": [
+    [
+     -12.84,
+     1.2,
+     11.5
+    ],
+    [
+     -11.4,
+     1.2,
+     11.5
+    ],
+    [
+     -10.0,
+     1.2,
+     11.5
+    ],
+    [
+     -8.6,
+     1.2,
+     11.5
+    ]
+   ],
+   "text": "Each up-and-down slider sets the volume for one channel.",
+   "audio": "assets/audio/channel-faders.mp3",
+   "transcript": "Yes, the channel fader is the volume slider. There is one for each channel, and they slide up and down. Push it up for louder and pull it down for quieter. Bringing a fader up slowly is a smooth way to bring in the next song. The sideways crossfader is different, because it blends between two decks instead of setting one volume.",
+   "label": "VOLUME FADERS", "labelTone": "heading",
+   "labelOffset": [
+    2.1,
+    -1.55
+   ],
+   "examples": [
+    {
+     "label": "Fade in a song",
+     "audio": "assets/audio/examples/fader-fade-in.mp3",
+     "caption": "The next song comes up slowly under the first."
+    }
+   ]
+  },
+  {
+   "id": "eq-high",
+   "title": "EQ High (Treble)",
+   "positions": [
+    [
+     -12.84,
+     1.2,
+     4.2
+    ],
+    [
+     -11.4,
+     1.2,
+     4.2
+    ],
+    [
+     -10.0,
+     1.2,
+     4.2
+    ],
+    [
+     -8.6,
+     1.2,
+     4.2
+    ]
+   ],
+   "text": "Turn to boost or cut the high sounds like hi-hats.",
+   "audio": "assets/audio/eq-high.mp3",
+   "transcript": "The high knob controls treble, the bright sounds such as cymbals, hi-hats, and the sharp parts of a voice. Turn it up for more sparkle and down to soften the song. There is one knob for each channel.",
+   "label": "HIGH", "labelTone": "heading", "labelScale": 1.0,
+   "labelOffset": [
+    1.44,
+    -0.55
+   ],
+   "examples": [
+    {
+     "label": "High cut",
+     "audio": "assets/audio/examples/high-cut.mp3",
+     "caption": "Hi-hats and cymbals fade out as the knob turns down."
+    },
+    {
+     "label": "High boost",
+     "audio": "assets/audio/examples/high-boost.mp3",
+     "caption": "Everything gets brighter and sharper as the knob turns up."
+    }
+   ]
+  },
+  {
+   "id": "eq-mid",
+   "title": "EQ Mid",
+   "positions": [
+    [
+     -12.84,
+     1.2,
+     5.3
+    ],
+    [
+     -11.4,
+     1.2,
+     5.3
+    ],
+    [
+     -10.0,
+     1.2,
+     5.3
+    ],
+    [
+     -8.6,
+     1.2,
+     5.3
+    ]
+   ],
+   "text": "Turn to boost or cut the middle sounds like vocals and synths.",
+   "audio": "assets/audio/eq-mid.mp3",
+   "transcript": "The mid knob controls the middle of the sound, where most singing, guitars, and synths live. Turning it down makes room for another song's vocals. There is one knob for each channel.",
+   "label": "MID", "labelTone": "heading", "labelScale": 1.0,
+   "labelOffset": [
+    1.44,
+    -0.55
+   ],
+   "examples": [
+    {
+     "label": "Mid cut",
+     "audio": "assets/audio/examples/mid-cut.mp3",
+     "caption": "The vocals and synths step back and the sound gets hollow."
+    },
+    {
+     "label": "Mid boost",
+     "audio": "assets/audio/examples/mid-boost.mp3",
+     "caption": "Vocals and synths push forward."
+    }
+   ]
+  },
+  {
+   "id": "eq-low",
+   "title": "EQ Low (Bass)",
+   "positions": [
+    [
+     -12.84,
+     1.2,
+     6.5
+    ],
+    [
+     -11.4,
+     1.2,
+     6.5
+    ],
+    [
+     -10.0,
+     1.2,
+     6.5
+    ],
+    [
+     -8.6,
+     1.2,
+     6.5
+    ]
+   ],
+   "text": "Turn to boost or cut the deep bass and kick drum.",
+   "audio": "assets/audio/eq-low.mp3",
+   "transcript": "The low knob controls bass, the deep thump of the kick drum and bassline. When you mix two songs, DJs usually cut the bass on one so the two basslines do not fight and make the sound muddy. There is one knob for each channel.",
+   "label": "LOW", "labelTone": "heading", "labelScale": 1.0,
+   "labelOffset": [
+    1.44,
+    -0.55
+   ],
+   "examples": [
+    {
+     "label": "Bass cut",
+     "audio": "assets/audio/examples/bass-cut.mp3",
+     "caption": "The kick and bassline drop out and the sound gets thin."
+    },
+    {
+     "label": "Bass boost",
+     "audio": "assets/audio/examples/bass-boost.mp3",
+     "caption": "The kick and bassline get bigger and heavier."
+    }
+   ]
+  },
+  {
+   "id": "filter",
+   "title": "Filter (Color)",
+   "positions": [
+    [
+     -12.84,
+     1.2,
+     7.7
+    ],
+    [
+     -11.4,
+     1.2,
+     7.7
+    ],
+    [
+     -10.0,
+     1.2,
+     7.7
+    ],
+    [
+     -8.6,
+     1.2,
+     7.7
+    ]
+   ],
+   "text": "Turn left for a low-pass sweep, right for a high-pass sweep.",
+   "audio": "assets/audio/filter.mp3",
+   "transcript": "The filter knob sweeps the whole channel. Turn it left and the high sounds fade away so the music sounds muffled, like it is playing in the next room. Turn it right and the bass fades away so only thin high sounds remain. Sweeping the filter back to the middle is a classic build-up and transition.",
+   "label": "FILTER", "labelTone": "heading", "labelScale": 1.0,
+   "labelOffset": [
+    1.44,
+    -0.55
+   ],
+   "examples": [
+    {
+     "label": "Sweep left",
+     "audio": "assets/audio/examples/filter-left.mp3",
+     "caption": "High sounds fade away and the song sounds muffled."
+    },
+    {
+     "label": "Sweep right",
+     "audio": "assets/audio/examples/filter-right.mp3",
+     "caption": "Bass fades away and only thin, high sounds remain."
+    }
+   ]
+  },
+  {
+   "id": "play-pause-left",
+   "title": "Left Play / Pause",
+   "positions": [
+    [
+     -16.4,
+     1.2,
+     14.7
+    ]
+   ],
+   "text": "Starts or stops the song on this deck.",
+   "audio": "assets/audio/play-pause-left.mp3",
+   "transcript": "The play and pause button starts and stops the song on the left deck. Press it on the beat to launch a song exactly in time with the one that is already playing.",
+   "label": "PLAY / PAUSE", "labelScale": 1.0,
+   "labelOffset": [
+    0,
+    1.0
+   ]
+  },
+  {
+   "id": "play-pause-right",
+   "title": "Right Play / Pause",
+   "positions": [
+    [
+     -5.1,
+     1.2,
+     14.7
+    ]
+   ],
+   "text": "Starts or stops the song on this deck.",
+   "audio": "assets/audio/play-pause-right.mp3",
+   "transcript": "The play and pause button starts and stops the song on the right deck. Press it on the beat to launch a song exactly in time with the one that is already playing.",
+   "label": "PLAY / PAUSE", "labelScale": 1.0,
+   "labelOffset": [
+    0,
+    1.0
+   ]
+  },
+  {
+   "id": "cue-left",
+   "title": "Left Cue Button",
+   "positions": [
+    [
+     -16.4,
+     1.2,
+     12.9
+    ]
+   ],
+   "text": "Sets a starting point and jumps back to it.",
+   "audio": "assets/audio/cue-left.mp3",
+   "transcript": "The cue button marks the spot where you want a song to start on the left deck. Tap it to jump back to that spot. Hold it to listen from that spot, and let go to snap back. DJs use it to get the next song ready, then press play at the perfect moment.",
+   "label": "CUE", "labelScale": 1.0,
+   "labelOffset": [
+    0,
+    -1.0
+   ],
+   "examples": [
+    {
+     "label": "Cue and release",
+     "audio": "assets/audio/examples/cue-release.mp3",
+     "caption": "Hold to listen, let go to snap back."
+    }
+   ]
+  },
+  {
+   "id": "cue-right",
+   "title": "Right Cue Button",
+   "positions": [
+    [
+     -5.1,
+     1.2,
+     12.9
+    ]
+   ],
+   "text": "Sets a starting point and jumps back to it.",
+   "audio": "assets/audio/cue-right.mp3",
+   "transcript": "The cue button marks the spot where you want a song to start on the right deck. Tap it to jump back to that spot. Hold it to listen from that spot, and let go to snap back. DJs use it to get the next song ready, then press play at the perfect moment.",
+   "label": "CUE", "labelScale": 1.0,
+   "labelOffset": [
+    0,
+    -1.0
+   ],
+   "examples": [
+    {
+     "label": "Cue and release",
+     "audio": "assets/audio/examples/cue-release.mp3",
+     "caption": "Hold to listen, let go to snap back."
+    }
+   ]
+  },
+  {
+   "id": "hot-cues-left",
+   "title": "Left Hot Cue Pads",
+   "positions": [
+    [
+     -20.06,
+     1.2,
+     14.2
+    ]
+   ],
+   "text": "Eight pads that jump to saved spots in the song.",
+   "audio": "assets/audio/hot-cues-left.mp3",
+   "transcript": "The left deck has eight rubber pads. In hot cue mode, each pad saves a spot in the song, and tapping it jumps there instantly. The row of buttons above the pads switches what they do, such as effects, beat jumps, or a sampler for sound clips.",
+   "label": "HOT CUES", "labelScale": 1.0,
+   "labelOffset": [
+    0,
+    -1.3
+   ],
+   "examples": [
+    {
+     "label": "Hot cue jumps",
+     "audio": "assets/audio/examples/hot-cue-jumps.mp3",
+     "caption": "Pads jump to saved spots in the song."
+    }
+   ]
+  },
+  {
+   "id": "hot-cues-right",
+   "title": "Right Hot Cue Pads",
+   "positions": [
+    [
+     -1.44,
+     1.2,
+     14.2
+    ]
+   ],
+   "text": "Eight pads that jump to saved spots in the song.",
+   "audio": "assets/audio/hot-cues-right.mp3",
+   "transcript": "The right deck has eight rubber pads. In hot cue mode, each pad saves a spot in the song, and tapping it jumps there instantly. The row of buttons above the pads switches what they do, such as effects, beat jumps, or a sampler for sound clips.",
+   "label": "HOT CUES", "labelScale": 1.0,
+   "labelOffset": [
+    0,
+    -1.3
+   ],
+   "examples": [
+    {
+     "label": "Hot cue jumps",
+     "audio": "assets/audio/examples/hot-cue-jumps.mp3",
+     "caption": "Pads jump to saved spots in the song."
+    }
+   ]
+  },
+  {
+   "id": "stems-left",
+   "title": "Left Stems (Drums, Vocal, Inst)",
+   "positions": [
+    [
+     -16.9,
+     1.2,
+     1.5
+    ],
+    [
+     -17.9,
+     1.2,
+     1.5
+    ],
+    [
+     -15.9,
+     1.2,
+     1.5
+    ]
+   ],
+   "text": "Mute or bring back the drums, vocals, or instruments.",
+   "audio": "assets/audio/stems-left.mp3",
+   "transcript": "A stem is one layer of a song, such as the drums, the vocals, or the instruments. These three buttons on the left deck turn each layer off or on. You can drop the vocals out to sing over it, or keep only the drums to build a new mix.",
+   "label": "STEMS", "labelTone": "heading",
+   "labelOffset": [
+    0,
+    -0.8
+   ],
+   "examples": [
+    {
+     "label": "Drums only",
+     "audio": "assets/audio/examples/stems-drums.mp3",
+     "caption": "Only the drum layer plays."
+    },
+    {
+     "label": "Vocals out",
+     "audio": "assets/audio/examples/stems-vocals-out.mp3",
+     "caption": "Everything plays except the vocals."
+    }
+   ]
+  },
+  {
+   "id": "stems-right",
+   "title": "Right Stems (Drums, Vocal, Inst)",
+   "positions": [
+    [
+     -4.6,
+     1.2,
+     1.5
+    ],
+    [
+     -5.6,
+     1.2,
+     1.5
+    ],
+    [
+     -3.5,
+     1.2,
+     1.5
+    ]
+   ],
+   "text": "Mute or bring back the drums, vocals, or instruments.",
+   "audio": "assets/audio/stems-right.mp3",
+   "transcript": "A stem is one layer of a song, such as the drums, the vocals, or the instruments. These three buttons on the right deck turn each layer off or on. You can drop the vocals out to sing over it, or keep only the drums to build a new mix.",
+   "label": "STEMS", "labelTone": "heading",
+   "labelOffset": [
+    0,
+    -0.8
+   ],
+   "examples": [
+    {
+     "label": "Drums only",
+     "audio": "assets/audio/examples/stems-drums.mp3",
+     "caption": "Only the drum layer plays."
+    },
+    {
+     "label": "Vocals out",
+     "audio": "assets/audio/examples/stems-vocals-out.mp3",
+     "caption": "Everything plays except the vocals."
+    }
+   ]
+  },
+  {
+   "id": "deck-select-left",
+   "title": "Left Deck Select",
+   "positions": [
+    [
+     -23.3,
+     1.2,
+     4.8
+    ]
+   ],
+   "text": "Chooses which of the four decks this side controls.",
+   "audio": "assets/audio/deck-select-left.mp3",
+   "transcript": "This controller can run four decks, but only two sets of platters. The deck select dial on the left side picks whether those controls run deck one or three on the left, or deck two or four on the right. It lets you hold four songs ready at once.",
+   "label": "DECK SELECT", "labelTone": "heading",
+   "labelOffset": [
+    0,
+    1.25
+   ]
+  },
+  {
+   "id": "deck-select-right",
+   "title": "Right Deck Select",
+   "positions": [
+    [
+     2.7,
+     1.2,
+     4.8
+    ]
+   ],
+   "text": "Chooses which of the four decks this side controls.",
+   "audio": "assets/audio/deck-select-right.mp3",
+   "transcript": "This controller can run four decks, but only two sets of platters. The deck select dial on the right side picks whether those controls run deck one or three on the left, or deck two or four on the right. It lets you hold four songs ready at once.",
+   "label": "DECK SELECT", "labelTone": "heading",
+   "labelOffset": [
+    0,
+    1.25
+   ]
+  },
+  {
+   "id": "jog-feel-left",
+   "title": "Left Jog Feel",
+   "positions": [
+    [
+     -15.9,
+     1.2,
+     4.8
+    ]
+   ],
+   "text": "Sets how heavy or light the jog wheel feels to turn.",
+   "audio": "assets/audio/jog-feel-left.mp3",
+   "transcript": "Jog feel changes how much resistance the left jog wheel has. Turn toward light and it spins freely, which is good for fast scratching. Turn toward heavy and it takes more effort, which is good for careful, slow adjustments.",
+   "label": "JOG FEEL", "labelScale": 0.7,
+   "labelOffset": [
+    0,
+    1.25
+   ]
+  },
+  {
+   "id": "jog-feel-right",
+   "title": "Right Jog Feel",
+   "positions": [
+    [
+     -5.6,
+     1.2,
+     4.8
+    ]
+   ],
+   "text": "Sets how heavy or light the jog wheel feels to turn.",
+   "audio": "assets/audio/jog-feel-right.mp3",
+   "transcript": "Jog feel changes how much resistance the right jog wheel has. Turn toward light and it spins freely, which is good for fast scratching. Turn toward heavy and it takes more effort, which is good for careful, slow adjustments.",
+   "label": "JOG FEEL", "labelScale": 0.7,
+   "labelOffset": [
+    0,
+    1.25
+   ]
+  },
+  {
+   "id": "quantize",
+   "title": "Quantize",
+   "positions": [
+    [
+     1.9,
+     1.2,
+     3.6
+    ]
+   ],
+   "text": "Snaps your button presses to the beat so they land on time.",
+   "audio": "assets/audio/quantize.mp3",
+   "transcript": "Quantize makes the controller fix small timing mistakes. When it is on, a loop or a cue lands exactly on the nearest beat, even if your finger was a little early or late. It is a good safety net while you are learning.",
+   "label": "QUANTIZE", "labelScale": 0.7,
+   "labelOffset": [
+    -0.5,
+    0.8
+   ],
+   "examples": [
+    {
+     "label": "Without and with",
+     "audio": "assets/audio/examples/quantize.mp3",
+     "caption": "Early taps first, then the same taps snapped to the beat."
+    }
+   ]
+  },
+  {
+   "id": "slip",
+   "title": "Slip Mode",
+   "positions": [
+    [
+     2.8,
+     1.2,
+     3.6
+    ]
+   ],
+   "text": "Lets you scratch, loop, or reverse without losing your place.",
+   "audio": "assets/audio/slip.mp3",
+   "transcript": "In slip mode, the song keeps playing silently in the background while you scratch, loop, or reverse. When you let go, the song jumps back to where it would have been, so you never fall off the beat.",
+   "label": "SLIP", "labelTone": "heading", "labelScale": 1.0,
+   "labelOffset": [
+    0.6,
+    -0.6
+   ],
+   "examples": [
+    {
+     "label": "Slip reverse",
+     "audio": "assets/audio/examples/slip-reverse.mp3",
+     "caption": "The song plays backward, then lands back on the beat."
+    }
+   ]
+  },
+  {
+   "id": "reverse-left",
+   "title": "Left Reverse",
+   "positions": [
+    [
+     -15.9,
+     1.2,
+     10.4
+    ]
+   ],
+   "text": "Plays the song backward while you hold it.",
+   "audio": "assets/audio/reverse-left.mp3",
+   "transcript": "Hold the reverse button on the left deck and the song plays backward. Let go and it plays forward again. Pair it with slip mode and the song keeps moving in the background, so you land back on the beat.",
+   "label": "REVERSE", "labelScale": 0.7,
+   "labelOffset": [
+    0,
+    -0.65
+   ],
+   "examples": [
+    {
+     "label": "Reverse",
+     "audio": "assets/audio/examples/reverse.mp3",
+     "caption": "The song plays backward while the button is held."
+    }
+   ]
+  },
+  {
+   "id": "reverse-right",
+   "title": "Right Reverse",
+   "positions": [
+    [
+     -5.5,
+     1.2,
+     10.4
+    ]
+   ],
+   "text": "Plays the song backward while you hold it.",
+   "audio": "assets/audio/reverse-right.mp3",
+   "transcript": "Hold the reverse button on the right deck and the song plays backward. Let go and it plays forward again. Pair it with slip mode and the song keeps moving in the background, so you land back on the beat.",
+   "label": "REVERSE", "labelScale": 0.7,
+   "labelOffset": [
+    0,
+    -0.65
+   ],
+   "examples": [
+    {
+     "label": "Reverse",
+     "audio": "assets/audio/examples/reverse.mp3",
+     "caption": "The song plays backward while the button is held."
+    }
+   ]
+  },
+  {
+   "id": "loop-left",
+   "title": "Left Loop (In, Out, 4 Beat)",
+   "positions": [
+    [
+     -16.9,
+     1.2,
+     2.6
+    ],
+    [
+     -17.9,
+     1.2,
+     2.6
+    ],
+    [
+     -15.9,
+     1.2,
+     2.6
+    ]
+   ],
+   "text": "Repeat a short piece of the song as a loop.",
+   "audio": "assets/audio/loop-left.mp3",
+   "transcript": "A loop repeats one piece of a song over and over. On the left deck, press In to mark where the loop starts and Out to mark where it ends, and the piece between them keeps repeating. The 4 Beat button makes a loop four beats long in one press. Press Out again, or the Exit button, to let the song continue. Loops stretch an exciting part of a song or keep the music going while you get the next song ready.",
+   "label": "LOOP", "labelTone": "heading",
+   "labelOffset": [
+    0,
+    1.2
+   ],
+   "examples": [
+    {
+     "label": "4 beat loop",
+     "audio": "assets/audio/examples/loop-4-beat.mp3",
+     "caption": "A short piece repeats over and over."
+    }
+   ]
+  },
+  {
+   "id": "loop-right",
+   "title": "Right Loop (In, Out, 4 Beat)",
+   "positions": [
+    [
+     -4.6,
+     1.2,
+     2.6
+    ],
+    [
+     -5.6,
+     1.2,
+     2.6
+    ],
+    [
+     -3.5,
+     1.2,
+     2.6
+    ]
+   ],
+   "text": "Repeat a short piece of the song as a loop.",
+   "audio": "assets/audio/loop-right.mp3",
+   "transcript": "A loop repeats one piece of a song over and over. On the right deck, press In to mark where the loop starts and Out to mark where it ends, and the piece between them keeps repeating. The 4 Beat button makes a loop four beats long in one press. Press Out again, or the Exit button, to let the song continue. Loops stretch an exciting part of a song or keep the music going while you get the next song ready.",
+   "label": "LOOP", "labelTone": "heading",
+   "labelOffset": [
+    0,
+    1.2
+   ],
+   "examples": [
+    {
+     "label": "4 beat loop",
+     "audio": "assets/audio/examples/loop-4-beat.mp3",
+     "caption": "A short piece repeats over and over."
+    }
+   ]
+  },
+  {
+   "id": "load-left",
+   "title": "Left Load / Browse Dial",
+   "positions": [
+    [
+     -23.9,
+     1.2,
+     1.5
+    ]
+   ],
+   "text": "Turn to scroll your music library. Press to load a song onto this deck.",
+   "audio": "assets/audio/load-left.mp3",
+   "transcript": "This big dial is how a song gets onto the left deck. Turn it to scroll through your music library on screen. Press it down to load the highlighted song onto the deck. Load a song here while the other deck is playing, so it is ready when you want to mix.",
+   "label": "LOAD", "labelTone": "heading",
+   "labelOffset": [
+    0,
+    -0.95
+   ]
+  },
+  {
+   "id": "load-right",
+   "title": "Right Load / Browse Dial",
+   "positions": [
+    [
+     2.5,
+     1.2,
+     1.5
+    ]
+   ],
+   "text": "Turn to scroll your music library. Press to load a song onto this deck.",
+   "audio": "assets/audio/load-right.mp3",
+   "transcript": "This big dial is how a song gets onto the right deck. Turn it to scroll through your music library on screen. Press it down to load the highlighted song onto the deck. Load a song here while the other deck is playing, so it is ready when you want to mix.",
+   "label": "LOAD", "labelTone": "heading",
+   "labelOffset": [
+    0,
+    -0.95
+   ]
+  },
+  {
+   "id": "pad-modes-left",
+   "title": "Left Pad Modes (Hot Cue, FX, Beat Jump, Sampler)",
+   "positions": [
+    [
+     -18.2,
+     1.2,
+     12.4
+    ]
+   ],
+   "text": "Choose what the pads do. Beat Jump skips ahead or back by whole beats.",
+   "audio": "assets/audio/pad-modes-left.mp3",
+   "transcript": "This row of four buttons on the left deck changes what the pads above them do. Hot Cue saves and jumps to spots in the song. Pad FX plays effects. Beat Jump skips the song forward or backward by a set number of beats and always lands on the beat, so you can repeat a great part or skip a boring one without losing time. Sampler plays short sound clips such as drum hits and airhorns.",
+   "label": "PAD MODES / BEAT JUMP", "labelTone": "heading",
+   "labelOffset": [
+    -1.8599999999999994,
+    -0.62
+   ],
+   "examples": [
+    {
+     "label": "Beat jump",
+     "audio": "assets/audio/examples/beat-jump.mp3",
+     "caption": "The song skips forward four beats and stays on time."
+    }
+   ]
+  },
+  {
+   "id": "pad-modes-right",
+   "title": "Right Pad Modes (Hot Cue, FX, Beat Jump, Sampler)",
+   "positions": [
+    [
+     0.43,
+     1.2,
+     12.4
+    ]
+   ],
+   "text": "Choose what the pads do. Beat Jump skips ahead or back by whole beats.",
+   "audio": "assets/audio/pad-modes-right.mp3",
+   "transcript": "This row of four buttons on the right deck changes what the pads above them do. Hot Cue saves and jumps to spots in the song. Pad FX plays effects. Beat Jump skips the song forward or backward by a set number of beats and always lands on the beat, so you can repeat a great part or skip a boring one without losing time. Sampler plays short sound clips such as drum hits and airhorns.",
+   "label": "PAD MODES / BEAT JUMP", "labelTone": "heading",
+   "labelOffset": [
+    -1.8699999999999999,
+    -0.62
+   ],
+   "examples": [
+    {
+     "label": "Beat jump",
+     "audio": "assets/audio/examples/beat-jump.mp3",
+     "caption": "The song skips forward four beats and stays on time."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+:root{
+  --ink:#16302f;        /* deep teal-black: markers, buttons */
+  --ink-2:#234846;
+  --cream:#f4ecdc;      /* paper: panel, labels */
+  --cream-2:#e6dcc6;
+  --brass:#c8993f;      /* active / hover accent */
+  --night:#1c1a17;      /* warm charcoal page */
+  --serif:Nunito,"Avenir Next","Segoe UI",system-ui,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;font-family:system-ui,sans-serif;color:var(--cream);
+  background:radial-gradient(ellipse at 50% 40%,#2b2823 0%,var(--night) 70%)}
+canvas{display:block}
+header{position:fixed;top:0;left:0;right:0;padding:16px 22px;pointer-events:none;z-index:2}
+header h1{margin:0;font:600 1.25rem var(--serif);letter-spacing:.02em}
+header p{margin:5px 0 0;font-size:.85rem;color:var(--cream-2);opacity:.8}
+#loading{position:fixed;inset:0;display:grid;place-items:center;font:1.1rem var(--serif);z-index:5;background:var(--night)}
+#labels{position:fixed;inset:0;pointer-events:none;z-index:3}
+
+/* markers: small ink discs with a cream hairline ring, like survey points on a drawing */
+.hotspot{padding:0;position:absolute;transform:translate(-50%,-50%);pointer-events:auto;width:22px;height:22px;border-radius:50%;
+  border:1.5px solid var(--cream);background:var(--ink);color:var(--cream);font:600 11px var(--mono);cursor:pointer;
+  box-shadow:0 0 0 3px rgba(22,48,47,.28),0 2px 6px rgba(0,0,0,.35);transition:background .15s,color .15s,transform .15s}
+.hotspot:hover,.hotspot:focus-visible,.hotspot.hover{background:var(--brass);color:var(--ink);border-color:var(--ink);outline:none;z-index:2}
+.hotspot.active{background:var(--cream);color:var(--ink);border-color:var(--ink);box-shadow:0 0 0 3px var(--brass),0 2px 6px rgba(0,0,0,.35)}
+.hotspot.hidden{opacity:.2}
+.hotspot.echo{width:11px;height:11px;border-width:1.5px;box-shadow:0 0 0 2px rgba(22,48,47,.25)}
+.hotspot.echo.hover,.hotspot.echo.active{background:var(--brass)}
+
+/* hover labels: paper tags with a hairline border */
+.tip{position:absolute;left:34px;top:50%;transform:translateY(-50%);white-space:nowrap;background:var(--cream);color:var(--ink);
+  padding:4px 10px;border:1px solid var(--ink);border-radius:2px;font:500 12.5px var(--serif);letter-spacing:.01em;display:none;
+  box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.tip::before{content:"";position:absolute;left:-9px;top:50%;width:8px;border-top:1px solid var(--ink)}
+.hotspot:hover .tip,.hotspot:focus-visible .tip,.show-labels .hotspot:not(.echo) .tip{display:block}
+
+/* panel: cream card, ink text */
+#panel{position:fixed;right:20px;bottom:20px;width:min(380px,calc(100% - 40px));background:var(--cream);color:var(--ink);
+  border:1px solid var(--ink);border-radius:3px;padding:20px 22px;z-index:4;box-shadow:0 12px 36px rgba(0,0,0,.45),6px 6px 0 var(--brass)}
+#panel h2{margin:0 28px 4px 0;font:600 1.2rem var(--serif);line-height:1.25}
+#panel h2::after{content:"";display:block;width:36px;border-top:2px solid var(--brass);margin-top:8px}
+#panel p{line-height:1.5;font-size:.95rem;margin:10px 0 14px}
+#close{position:absolute;top:8px;right:12px;background:none;border:0;color:var(--ink);font-size:1.6rem;cursor:pointer;line-height:1}
+#play{background:var(--ink);color:var(--cream);border:0;border-radius:2px;padding:9px 16px;font:600 .85rem var(--mono);letter-spacing:.04em;cursor:pointer}
+#play:hover{background:var(--ink-2)}
+#play:focus-visible,#close:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+details{margin-top:12px;font-size:.88rem}
+summary{cursor:pointer;font:600 .8rem var(--mono);letter-spacing:.04em;text-transform:uppercase}
+#panel details p{border-left:2px solid var(--brass);padding-left:12px;margin:10px 0 0;color:#2c403f}
+
+/* toolbar */
+#xr-buttons{position:fixed;left:20px;bottom:20px;z-index:4;display:flex;gap:8px}
+#xr-buttons button{position:static!important;left:auto!important;bottom:auto!important}
+#tools{position:fixed;top:14px;right:18px;z-index:6;display:flex;gap:8px;align-items:flex-start}
+#tools button,#tools summary{background:var(--cream);color:var(--ink);border:1px solid var(--ink);border-radius:2px;padding:6px 12px;
+  font:600 .75rem var(--mono);letter-spacing:.04em;text-transform:uppercase;cursor:pointer}
+#tools button[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
+#parts{position:relative}#parts summary{list-style:none}
+#parts-list{position:absolute;right:0;top:38px;width:290px;max-height:70vh;overflow:auto;background:var(--cream);border:1px solid var(--ink);
+  border-radius:2px;padding:4px;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+#parts-list button{display:block;width:100%;text-align:left;border:0;background:none;padding:7px 10px;font:500 .88rem var(--serif);text-transform:none;letter-spacing:0}
+#parts-list button:hover,#parts-list button:focus-visible{background:var(--brass);outline:none}
+.pick-readout{position:fixed;left:20px;bottom:80px;background:var(--cream);color:var(--ink);padding:10px 12px;border:1px solid var(--ink);
+  font:12px var(--mono);z-index:4;line-height:1.7;pointer-events:auto;width:240px}
+.pick-readout select{max-width:150px}
+
+/* speaker icon marker, like the 8th Wall hotspots */
+.hotspot.speaker{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f4ecdc' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4z' fill='%23f4ecdc'/%3E%3Cpath d='M16.5 8.5a5 5 0 0 1 0 7'/%3E%3Cpath d='M19 6a8.5 8.5 0 0 1 0 12'/%3E%3C/svg%3E");background-size:15px;background-repeat:no-repeat;background-position:center;font-size:0}
+.hotspot.speaker:hover,.hotspot.speaker.hover{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2316302f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4z' fill='%2316302f'/%3E%3Cpath d='M16.5 8.5a5 5 0 0 1 0 7'/%3E%3Cpath d='M19 6a8.5 8.5 0 0 1 0 12'/%3E%3C/svg%3E")}
+.hotspot.speaker.active{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2316302f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4z' fill='%2316302f'/%3E%3Cpath d='M16.5 8.5a5 5 0 0 1 0 7'/%3E%3Cpath d='M19 6a8.5 8.5 0 0 1 0 12'/%3E%3C/svg%3E")}
+#panel h2,header h1{font-family:var(--serif);font-weight:700;letter-spacing:.03em}
+
+/* every audio trigger is a plain dot: hover shows the name, click plays the audio */
+.hotspot,.hotspot.echo{width:16px;height:16px;border-width:2px;background-image:none!important;font-size:0}
+.hotspot:hover,.hotspot:focus-visible,.hotspot.hover{transform:translate(-50%,-50%) scale(1.35)}
+.hotspot.active{background:var(--brass);border-color:var(--cream);box-shadow:0 0 0 3px rgba(200,153,63,.45),0 2px 6px rgba(0,0,0,.35)}
+.tip{display:none!important}
+
+/* callout: a paper card that sits beside the clicked dot */
+#panel{right:auto;bottom:auto;width:min(340px,calc(100vw - 32px));padding:16px 18px;box-shadow:0 10px 28px rgba(0,0,0,.45),4px 4px 0 var(--brass)}
+#panel::before{content:"";position:absolute;left:-9px;top:var(--notch,24px);width:16px;height:16px;background:var(--cream);
+  border-left:1px solid var(--ink);border-bottom:1px solid var(--ink);transform:translateY(-50%) rotate(45deg)}
+#panel.flip::before{left:auto;right:-9px;transform:translateY(-50%) rotate(225deg)}
+#panel h2{font-size:1.05rem}
+#panel p{margin:8px 0 12px}
+#panel .row{display:flex;gap:14px;align-items:center}
+#more{background:none;border:0;color:var(--ink);font:700 .8rem var(--mono);letter-spacing:.03em;cursor:pointer;padding:6px 2px;text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:4px}
+#more:hover{color:var(--ink-2);text-decoration-thickness:2px}
+#more:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+#tx{margin-top:10px;max-height:34vh;overflow:auto}
+#tx p{border-left:2px solid var(--brass);padding-left:12px;margin:0;font-size:.9rem;line-height:1.55;color:#2c403f}
+@media (max-width:700px){
+  #panel{left:12px!important;right:12px;top:auto!important;bottom:12px;width:auto}
+  #panel::before{display:none}
+}
+
+/* location-pin markers: small head floating above the control on a thin stem */
+#leaders{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;overflow:visible}
+#leaders .stem{stroke:var(--cream);stroke-width:.75;opacity:.4;filter:drop-shadow(0 0 1px rgba(22,48,47,.9))}
+#leaders .base{fill:var(--ink);stroke:var(--cream);stroke-width:.75;opacity:.5}
+#leaders .stem.hover,#leaders .stem.active{stroke:var(--brass);stroke-width:2}
+#leaders .base.hover,#leaders .base.active{fill:var(--brass)}
+#leaders .hidden{opacity:.15}#leaders .off{display:none}
+.hotspot,.hotspot.echo{width:8px;height:8px;border-width:1px;box-shadow:none;opacity:.7}
+.hotspot:hover,.hotspot.hover,.hotspot.active{opacity:1}
+.hotspot:hover,.hotspot:focus-visible,.hotspot.hover{transform:translate(-50%,-50%) scale(1.9)}
+.hotspot.active{box-shadow:0 0 0 3px rgba(200,153,63,.5),0 1px 4px rgba(0,0,0,.45)}
+#panel::before{top:var(--notch,24px)}
+
+#ex{margin-top:12px;padding-top:10px;border-top:1px solid rgba(22,48,47,.25)}
+#ex h3{margin:0 0 8px;font:700 .72rem var(--mono);letter-spacing:.06em;text-transform:uppercase}
+#ex-list{display:flex;flex-wrap:wrap;gap:6px}
+.ex-btn{background:none;color:var(--ink);border:1px solid var(--ink);border-radius:2px;padding:5px 10px;font:600 .78rem var(--mono);cursor:pointer}
+.ex-btn:hover{background:var(--cream-2)}
+.ex-btn.on{background:var(--brass);border-color:var(--ink)}
+.ex-btn:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+#panel #ex-caption{margin:8px 0 0;font-size:.85rem;line-height:1.4;color:#2c403f;min-height:0}
+#panel #ex-caption:empty{display:none}
+.hotspot::after{content:"";position:absolute;inset:-8px;border-radius:50%} /* invisible larger click area for the small dots */
+
+/* audio-shaped pin heads: a small speaker icon, same footprint as the old dot */
+.hotspot,.hotspot.echo,.hotspot:hover,.hotspot:focus-visible,.hotspot.hover,.hotspot.active{background:none;border:0;border-radius:0;box-shadow:none;width:14px;height:11.2px;
+  filter:none}
+.hotspot::before{content:"";position:absolute;inset:0;background:var(--ink);transition:background .15s;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 9v6h4.5l5.5 4.5v-15L6.5 9z'/%3E%3Cpath d='M15.5 8.3a5 5 0 010 7.4M18.6 5.4a9 9 0 010 13.2' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 9v6h4.5l5.5 4.5v-15L6.5 9z'/%3E%3Cpath d='M15.5 8.3a5 5 0 010 7.4M18.6 5.4a9 9 0 010 13.2' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.hotspot:hover::before,.hotspot:focus-visible::before,.hotspot.hover::before,.hotspot.active::before{background:var(--brass)}
+.hotspot,.hotspot.echo{opacity:1}
