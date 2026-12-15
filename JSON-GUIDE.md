@@ -114,3 +114,27 @@ An example can show a scrolling waveform like Serato or rekordbox. Add these fie
 - `marks` use a beat number, counting from 0 at the first beat. Types: `loop-in`, `loop-out` (shaded between them), `jump` (orange), `cue` (green).
 - `credit` and `license` appear under the example. Fill them in for every track.
 - The learner can switch Beats, Bars, BPM and Key on and off. Preview in the page with `?wave&t=14` (opens the waveform at 14 seconds).
+
+## Shared examples (write each example once)
+
+Examples now live in one place, the top-level `"examples"` list in `annotations.json`, keyed by a short name. A part only lists the names it uses:
+
+```json
+"examples": {
+  "scratch": { "label": "Scratch", "audio": "assets/audio/examples/scratch.mp3", "caption": "..." }
+},
+"hotspots": [
+  { "id": "jog-wheel-left",  "examples": ["scratch", "nudge"] },
+  { "id": "jog-wheel-right", "examples": ["scratch", "nudge"] }
+]
+```
+
+Change the caption, BPM, key, marks or credit once and every part that uses the example updates. Writing a full example object inside a part still works. The waveform fields described above go inside the shared entry.
+
+## More waveform options
+
+- Region marks: `{ "beat": 8, "end": 24, "type": "fx", "label": "Bass cut" }` shades a stretch of the waveform and labels it. Use it for effects that are held on, such as an EQ cut or a filter sweep.
+- Mark types: `loop-in` and `loop-out`, `jump`, `cue`, `tap` (a small tick for a button press), and `fx` with an `end`.
+- `beatTimes` is a list of seconds, one for each beat, for clips where the tempo changes (tempo slider, nudge). The grid then bends with the audio and the BPM readout follows it.
+- A video example has `video` instead of `audio`: `{ "label": "Show me how", "video": "assets/video/load-track.mp4", "caption": "..." }`. Use H.264 MP4.
+- All 30 current examples are written by `tools/make-examples.py` (audio) and `tools/make-load-diagram.py` (video). Re-run them to change the demo audio. They need Python with numpy, scipy and Pillow, plus ffmpeg.

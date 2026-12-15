@@ -73,4 +73,4 @@ Then open `http://localhost:8000`. VR/AR needs HTTPS, so test those on the GitHu
 - The model is ~9.6 MB. For faster loading on phones, you can later convert it to a compressed `.glb`.
 
 ## Waveform display
-Examples with a `bpm` field show a Waveform button in the callout. It draws a scrolling waveform from the MP3 with toggles for Beats, Bars, BPM and Camelot key, plus markers for loops and beat jumps. See JSON-GUIDE.md. Two demo files are included (loop and beat jump); credits are in CREDITS.md. Waveforms need the page served over http(s), such as GitHub Pages, not opened as a local file.
+Examples with a `bpm` field show a Waveform button in the callout. It draws a scrolling waveform from the MP3 with toggles for Beats, Bars, BPM and Camelot key, plus markers for loops and beat jumps. See JSON-GUIDE.md. 29 demo clips and one diagram video are included; credits are in CREDITS.md. Waveforms need the page served over http(s), such as GitHub Pages, not opened as a local file.
