@@ -1,6 +1,154 @@
 {
  "model": "assets/controller.obj",
  "material": "assets/controller.mtl",
+ "examples": {
+  "scratch": {
+   "label": "Scratch",
+   "audio": "assets/audio/examples/scratch.mp3",
+   "caption": "Touching the top and moving it back and forth."
+  },
+  "nudge": {
+   "label": "Nudge",
+   "audio": "assets/audio/examples/nudge.mp3",
+   "caption": "Small pushes on the outer ring to line up the beat."
+  },
+  "tempo-change": {
+   "label": "Slower and faster",
+   "audio": "assets/audio/examples/tempo-change.mp3",
+   "caption": "The song slows down, then speeds up."
+  },
+  "crossfade-blend": {
+   "label": "Blend A to B",
+   "audio": "assets/audio/examples/crossfade-blend.mp3",
+   "caption": "Deck A fades out while deck B fades in."
+  },
+  "crossfade-cuts": {
+   "label": "Quick cuts",
+   "audio": "assets/audio/examples/crossfade-cuts.mp3",
+   "caption": "Fast crossfader taps chop the song into short bursts."
+  },
+  "fader-fade-in": {
+   "label": "Fade in a song",
+   "audio": "assets/audio/examples/fader-fade-in.mp3",
+   "caption": "The next song comes up slowly under the first."
+  },
+  "high-cut": {
+   "label": "High cut",
+   "audio": "assets/audio/examples/high-cut.mp3",
+   "caption": "Hi-hats and cymbals fade out as the knob turns down."
+  },
+  "high-boost": {
+   "label": "High boost",
+   "audio": "assets/audio/examples/high-boost.mp3",
+   "caption": "Everything gets brighter and sharper as the knob turns up."
+  },
+  "mid-cut": {
+   "label": "Mid cut",
+   "audio": "assets/audio/examples/mid-cut.mp3",
+   "caption": "The vocals and synths step back and the sound gets hollow."
+  },
+  "mid-boost": {
+   "label": "Mid boost",
+   "audio": "assets/audio/examples/mid-boost.mp3",
+   "caption": "Vocals and synths push forward."
+  },
+  "bass-cut": {
+   "label": "Bass cut",
+   "audio": "assets/audio/examples/bass-cut.mp3",
+   "caption": "The kick and bassline drop out and the sound gets thin."
+  },
+  "bass-boost": {
+   "label": "Bass boost",
+   "audio": "assets/audio/examples/bass-boost.mp3",
+   "caption": "The kick and bassline get bigger and heavier."
+  },
+  "filter-left": {
+   "label": "Sweep left",
+   "audio": "assets/audio/examples/filter-left.mp3",
+   "caption": "High sounds fade away and the song sounds muffled."
+  },
+  "filter-right": {
+   "label": "Sweep right",
+   "audio": "assets/audio/examples/filter-right.mp3",
+   "caption": "Bass fades away and only thin, high sounds remain."
+  },
+  "cue-release": {
+   "label": "Cue and release",
+   "audio": "assets/audio/examples/cue-release.mp3",
+   "caption": "Hold to listen, let go to snap back."
+  },
+  "hot-cue-jumps": {
+   "label": "Hot cue jumps",
+   "audio": "assets/audio/examples/hot-cue-jumps.mp3",
+   "caption": "Pads jump to saved spots in the song."
+  },
+  "stems-drums": {
+   "label": "Drums only",
+   "audio": "assets/audio/examples/stems-drums.mp3",
+   "caption": "Only the drum layer plays."
+  },
+  "stems-vocals-out": {
+   "label": "Vocals out",
+   "audio": "assets/audio/examples/stems-vocals-out.mp3",
+   "caption": "Everything plays except the vocals."
+  },
+  "quantize": {
+   "label": "Without and with",
+   "audio": "assets/audio/examples/quantize.mp3",
+   "caption": "Early taps first, then the same taps snapped to the beat."
+  },
+  "slip-reverse": {
+   "label": "Slip reverse",
+   "audio": "assets/audio/examples/slip-reverse.mp3",
+   "caption": "The song plays backward, then lands back on the beat."
+  },
+  "reverse": {
+   "label": "Reverse",
+   "audio": "assets/audio/examples/reverse.mp3",
+   "caption": "The song plays backward while the button is held."
+  },
+  "loop-4-beat": {
+   "label": "4 beat loop",
+   "audio": "assets/audio/examples/loop-4-beat.mp3",
+   "caption": "A short piece repeats over and over. The shaded area repeats the same 4 beats four times.",
+   "bpm": 108,
+   "key": "8A",
+   "firstBeat": 0,
+   "beatsPerBar": 4,
+   "credit": "Original demo loop made for this project",
+   "license": "CC0 (public domain dedication)",
+   "marks": [
+    {
+     "beat": 16,
+     "type": "loop-in",
+     "label": "Loop in"
+    },
+    {
+     "beat": 32,
+     "type": "loop-out",
+     "label": "Loop out"
+    }
+   ]
+  },
+  "beat-jump": {
+   "label": "Beat jump",
+   "audio": "assets/audio/examples/beat-jump.mp3",
+   "caption": "The song skips forward 16 beats (four bars) and stays on time.",
+   "bpm": 108,
+   "key": "8A",
+   "firstBeat": 0,
+   "beatsPerBar": 4,
+   "credit": "Original demo loop made for this project",
+   "license": "CC0 (public domain dedication)",
+   "marks": [
+    {
+     "beat": 8,
+     "type": "jump",
+     "label": "Jump +16 beats"
+    }
+   ]
+  }
+ },
  "hotspots": [
   {
    "id": "jog-wheel-left",
@@ -22,16 +170,8 @@
     -1.4
    ],
    "examples": [
-    {
-     "label": "Scratch",
-     "audio": "assets/audio/examples/scratch.mp3",
-     "caption": "Touching the top and moving it back and forth."
-    },
-    {
-     "label": "Nudge",
-     "audio": "assets/audio/examples/nudge.mp3",
-     "caption": "Small pushes on the outer ring to line up the beat."
-    }
+    "scratch",
+    "nudge"
    ]
   },
   {
@@ -54,16 +194,8 @@
     -1.4
    ],
    "examples": [
-    {
-     "label": "Scratch",
-     "audio": "assets/audio/examples/scratch.mp3",
-     "caption": "Touching the top and moving it back and forth."
-    },
-    {
-     "label": "Nudge",
-     "audio": "assets/audio/examples/nudge.mp3",
-     "caption": "Small pushes on the outer ring to line up the beat."
-    }
+    "scratch",
+    "nudge"
    ]
   },
   {
@@ -86,11 +218,7 @@
     -3.4
    ],
    "examples": [
-    {
-     "label": "Slower and faster",
-     "audio": "assets/audio/examples/tempo-change.mp3",
-     "caption": "The song slows down, then speeds up."
-    }
+    "tempo-change"
    ]
   },
   {
@@ -113,11 +241,7 @@
     -3.4
    ],
    "examples": [
-    {
-     "label": "Slower and faster",
-     "audio": "assets/audio/examples/tempo-change.mp3",
-     "caption": "The song slows down, then speeds up."
-    }
+    "tempo-change"
    ]
   },
   {
@@ -140,16 +264,8 @@
     -0.75
    ],
    "examples": [
-    {
-     "label": "Blend A to B",
-     "audio": "assets/audio/examples/crossfade-blend.mp3",
-     "caption": "Deck A fades out while deck B fades in."
-    },
-    {
-     "label": "Quick cuts",
-     "audio": "assets/audio/examples/crossfade-cuts.mp3",
-     "caption": "Fast crossfader taps chop the song into short bursts."
-    }
+    "crossfade-blend",
+    "crossfade-cuts"
    ]
   },
   {
@@ -187,11 +303,7 @@
     -1.55
    ],
    "examples": [
-    {
-     "label": "Fade in a song",
-     "audio": "assets/audio/examples/fader-fade-in.mp3",
-     "caption": "The next song comes up slowly under the first."
-    }
+    "fader-fade-in"
    ]
   },
   {
@@ -224,22 +336,13 @@
    "transcript": "The high knob controls treble, the bright sounds such as cymbals, hi-hats, and the sharp parts of a voice. Turn it up for more sparkle and down to soften the song. There is one knob for each channel.",
    "label": "HIGH",
    "labelTone": "heading",
-   "labelScale": 1.0,
    "labelOffset": [
     1.44,
     -0.55
    ],
    "examples": [
-    {
-     "label": "High cut",
-     "audio": "assets/audio/examples/high-cut.mp3",
-     "caption": "Hi-hats and cymbals fade out as the knob turns down."
-    },
-    {
-     "label": "High boost",
-     "audio": "assets/audio/examples/high-boost.mp3",
-     "caption": "Everything gets brighter and sharper as the knob turns up."
-    }
+    "high-cut",
+    "high-boost"
    ]
   },
   {
@@ -272,22 +375,13 @@
    "transcript": "The mid knob controls the middle of the sound, where most singing, guitars, and synths live. Turning it down makes room for another song's vocals. There is one knob for each channel.",
    "label": "MID",
    "labelTone": "heading",
-   "labelScale": 1.0,
    "labelOffset": [
     1.44,
     -0.55
    ],
    "examples": [
-    {
-     "label": "Mid cut",
-     "audio": "assets/audio/examples/mid-cut.mp3",
-     "caption": "The vocals and synths step back and the sound gets hollow."
-    },
-    {
-     "label": "Mid boost",
-     "audio": "assets/audio/examples/mid-boost.mp3",
-     "caption": "Vocals and synths push forward."
-    }
+    "mid-cut",
+    "mid-boost"
    ]
   },
   {
@@ -320,22 +414,13 @@
    "transcript": "The low knob controls bass, the deep thump of the kick drum and bassline. When you mix two songs, DJs usually cut the bass on one so the two basslines do not fight and make the sound muddy. There is one knob for each channel.",
    "label": "LOW",
    "labelTone": "heading",
-   "labelScale": 1.0,
    "labelOffset": [
     1.44,
     -0.55
    ],
    "examples": [
-    {
-     "label": "Bass cut",
-     "audio": "assets/audio/examples/bass-cut.mp3",
-     "caption": "The kick and bassline drop out and the sound gets thin."
-    },
-    {
-     "label": "Bass boost",
-     "audio": "assets/audio/examples/bass-boost.mp3",
-     "caption": "The kick and bassline get bigger and heavier."
-    }
+    "bass-cut",
+    "bass-boost"
    ]
   },
   {
@@ -368,22 +453,13 @@
    "transcript": "The filter knob sweeps the whole channel. Turn it left and the high sounds fade away so the music sounds muffled, like it is playing in the next room. Turn it right and the bass fades away so only thin high sounds remain. Sweeping the filter back to the middle is a classic build-up and transition.",
    "label": "FILTER",
    "labelTone": "heading",
-   "labelScale": 1.0,
    "labelOffset": [
     1.44,
     -0.55
    ],
    "examples": [
-    {
-     "label": "Sweep left",
-     "audio": "assets/audio/examples/filter-left.mp3",
-     "caption": "High sounds fade away and the song sounds muffled."
-    },
-    {
-     "label": "Sweep right",
-     "audio": "assets/audio/examples/filter-right.mp3",
-     "caption": "Bass fades away and only thin, high sounds remain."
-    }
+    "filter-left",
+    "filter-right"
    ]
   },
   {
@@ -400,7 +476,6 @@
    "audio": "assets/audio/play-pause-left.mp3",
    "transcript": "The play and pause button starts and stops the song on the left deck. Press it on the beat to launch a song exactly in time with the one that is already playing.",
    "label": "PLAY / PAUSE",
-   "labelScale": 1.0,
    "labelOffset": [
     0,
     1.0
@@ -420,7 +495,6 @@
    "audio": "assets/audio/play-pause-right.mp3",
    "transcript": "The play and pause button starts and stops the song on the right deck. Press it on the beat to launch a song exactly in time with the one that is already playing.",
    "label": "PLAY / PAUSE",
-   "labelScale": 1.0,
    "labelOffset": [
     0,
     1.0
@@ -440,17 +514,12 @@
    "audio": "assets/audio/cue-left.mp3",
    "transcript": "The cue button marks the spot where you want a song to start on the left deck. Tap it to jump back to that spot. Hold it to listen from that spot, and let go to snap back. DJs use it to get the next song ready, then press play at the perfect moment.",
    "label": "CUE",
-   "labelScale": 1.0,
    "labelOffset": [
     0,
     -1.0
    ],
    "examples": [
-    {
-     "label": "Cue and release",
-     "audio": "assets/audio/examples/cue-release.mp3",
-     "caption": "Hold to listen, let go to snap back."
-    }
+    "cue-release"
    ]
   },
   {
@@ -467,17 +536,12 @@
    "audio": "assets/audio/cue-right.mp3",
    "transcript": "The cue button marks the spot where you want a song to start on the right deck. Tap it to jump back to that spot. Hold it to listen from that spot, and let go to snap back. DJs use it to get the next song ready, then press play at the perfect moment.",
    "label": "CUE",
-   "labelScale": 1.0,
    "labelOffset": [
     0,
     -1.0
    ],
    "examples": [
-    {
-     "label": "Cue and release",
-     "audio": "assets/audio/examples/cue-release.mp3",
-     "caption": "Hold to listen, let go to snap back."
-    }
+    "cue-release"
    ]
   },
   {
@@ -494,17 +558,12 @@
    "audio": "assets/audio/hot-cues-left.mp3",
    "transcript": "The left deck has eight rubber pads. In hot cue mode, each pad saves a spot in the song, and tapping it jumps there instantly. The row of buttons above the pads switches what they do, such as effects, beat jumps, or a sampler for sound clips.",
    "label": "HOT CUES",
-   "labelScale": 1.0,
    "labelOffset": [
     0,
     -1.3
    ],
    "examples": [
-    {
-     "label": "Hot cue jumps",
-     "audio": "assets/audio/examples/hot-cue-jumps.mp3",
-     "caption": "Pads jump to saved spots in the song."
-    }
+    "hot-cue-jumps"
    ]
   },
   {
@@ -521,17 +580,12 @@
    "audio": "assets/audio/hot-cues-right.mp3",
    "transcript": "The right deck has eight rubber pads. In hot cue mode, each pad saves a spot in the song, and tapping it jumps there instantly. The row of buttons above the pads switches what they do, such as effects, beat jumps, or a sampler for sound clips.",
    "label": "HOT CUES",
-   "labelScale": 1.0,
    "labelOffset": [
     0,
     -1.3
    ],
    "examples": [
-    {
-     "label": "Hot cue jumps",
-     "audio": "assets/audio/examples/hot-cue-jumps.mp3",
-     "caption": "Pads jump to saved spots in the song."
-    }
+    "hot-cue-jumps"
    ]
   },
   {
@@ -564,16 +618,8 @@
     -0.8
    ],
    "examples": [
-    {
-     "label": "Drums only",
-     "audio": "assets/audio/examples/stems-drums.mp3",
-     "caption": "Only the drum layer plays."
-    },
-    {
-     "label": "Vocals out",
-     "audio": "assets/audio/examples/stems-vocals-out.mp3",
-     "caption": "Everything plays except the vocals."
-    }
+    "stems-drums",
+    "stems-vocals-out"
    ]
   },
   {
@@ -606,16 +652,8 @@
     -0.8
    ],
    "examples": [
-    {
-     "label": "Drums only",
-     "audio": "assets/audio/examples/stems-drums.mp3",
-     "caption": "Only the drum layer plays."
-    },
-    {
-     "label": "Vocals out",
-     "audio": "assets/audio/examples/stems-vocals-out.mp3",
-     "caption": "Everything plays except the vocals."
-    }
+    "stems-drums",
+    "stems-vocals-out"
    ]
   },
   {
@@ -718,11 +756,7 @@
     0.8
    ],
    "examples": [
-    {
-     "label": "Without and with",
-     "audio": "assets/audio/examples/quantize.mp3",
-     "caption": "Early taps first, then the same taps snapped to the beat."
-    }
+    "quantize"
    ]
   },
   {
@@ -740,17 +774,12 @@
    "transcript": "In slip mode, the song keeps playing silently in the background while you scratch, loop, or reverse. When you let go, the song jumps back to where it would have been, so you never fall off the beat.",
    "label": "SLIP",
    "labelTone": "heading",
-   "labelScale": 1.0,
    "labelOffset": [
     0.6,
     -0.6
    ],
    "examples": [
-    {
-     "label": "Slip reverse",
-     "audio": "assets/audio/examples/slip-reverse.mp3",
-     "caption": "The song plays backward, then lands back on the beat."
-    }
+    "slip-reverse"
    ]
   },
   {
@@ -773,11 +802,7 @@
     -0.65
    ],
    "examples": [
-    {
-     "label": "Reverse",
-     "audio": "assets/audio/examples/reverse.mp3",
-     "caption": "The song plays backward while the button is held."
-    }
+    "reverse"
    ]
   },
   {
@@ -800,11 +825,7 @@
     -0.65
    ],
    "examples": [
-    {
-     "label": "Reverse",
-     "audio": "assets/audio/examples/reverse.mp3",
-     "caption": "The song plays backward while the button is held."
-    }
+    "reverse"
    ]
   },
   {
@@ -837,29 +858,7 @@
     1.2
    ],
    "examples": [
-    {
-     "label": "4 beat loop",
-     "audio": "assets/audio/examples/loop-4-beat.mp3",
-     "caption": "A short piece repeats over and over. The shaded area repeats the same 4 beats four times.",
-     "bpm": 108,
-     "key": "8A",
-     "firstBeat": 0,
-     "beatsPerBar": 4,
-     "credit": "Original demo loop made for this project",
-     "license": "CC0 (public domain dedication)",
-     "marks": [
-      {
-       "beat": 16,
-       "type": "loop-in",
-       "label": "Loop in"
-      },
-      {
-       "beat": 32,
-       "type": "loop-out",
-       "label": "Loop out"
-      }
-     ]
-    }
+    "loop-4-beat"
    ]
   },
   {
@@ -892,29 +891,7 @@
     1.2
    ],
    "examples": [
-    {
-     "label": "4 beat loop",
-     "audio": "assets/audio/examples/loop-4-beat.mp3",
-     "caption": "A short piece repeats over and over. The shaded area repeats the same 4 beats four times.",
-     "bpm": 108,
-     "key": "8A",
-     "firstBeat": 0,
-     "beatsPerBar": 4,
-     "credit": "Original demo loop made for this project",
-     "license": "CC0 (public domain dedication)",
-     "marks": [
-      {
-       "beat": 16,
-       "type": "loop-in",
-       "label": "Loop in"
-      },
-      {
-       "beat": 32,
-       "type": "loop-out",
-       "label": "Loop out"
-      }
-     ]
-    }
+    "loop-4-beat"
    ]
   },
   {
@@ -977,24 +954,7 @@
     -0.62
    ],
    "examples": [
-    {
-     "label": "Beat jump",
-     "audio": "assets/audio/examples/beat-jump.mp3",
-     "caption": "The song skips forward four beats and stays on time.",
-     "bpm": 108,
-     "key": "8A",
-     "firstBeat": 0,
-     "beatsPerBar": 4,
-     "credit": "Original demo loop made for this project",
-     "license": "CC0 (public domain dedication)",
-     "marks": [
-      {
-       "beat": 8,
-       "type": "jump",
-       "label": "Jump +16 beats"
-      }
-     ]
-    }
+    "beat-jump"
    ]
   },
   {
@@ -1017,24 +977,7 @@
     -0.62
    ],
    "examples": [
-    {
-     "label": "Beat jump",
-     "audio": "assets/audio/examples/beat-jump.mp3",
-     "caption": "The song skips forward four beats and stays on time.",
-     "bpm": 108,
-     "key": "8A",
-     "firstBeat": 0,
-     "beatsPerBar": 4,
-     "credit": "Original demo loop made for this project",
-     "license": "CC0 (public domain dedication)",
-     "marks": [
-      {
-       "beat": 8,
-       "type": "jump",
-       "label": "Jump +16 beats"
-      }
-     ]
-    }
+    "beat-jump"
    ]
   }
  ]
