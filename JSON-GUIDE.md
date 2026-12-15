@@ -85,3 +85,32 @@ Some parts have an optional `examples` list. Each item becomes a small play butt
 Add `"labelTone": "heading"` to a part to make its floating label purple, like a section heading. Parts without it get white labels, like the individual control names.
 
 Optional: add `"labelScale": 0.8` to a part to make its label smaller (or 1.3 for larger).
+
+## Waveform, beats, bars, BPM and key
+
+An example can show a scrolling waveform like Serato or rekordbox. Add these fields to an entry in `examples`:
+
+```json
+{
+  "label": "4 beat loop",
+  "audio": "assets/audio/examples/loop-4-beat.mp3",
+  "caption": "The shaded area repeats the same 4 beats.",
+  "bpm": 108,
+  "key": "8A",
+  "firstBeat": 0,
+  "beatsPerBar": 4,
+  "marks": [
+    { "beat": 16, "type": "loop-in",  "label": "Loop in" },
+    { "beat": 32, "type": "loop-out", "label": "Loop out" }
+  ],
+  "credit": "Original demo loop made for this project",
+  "license": "CC0"
+}
+```
+
+- `bpm` turns the waveform on for that example. Leave it out and the example has no waveform.
+- `key` is the Camelot code (1A to 12B). The page shows the musical key and which keys blend with it.
+- `firstBeat` is the second where beat 1 lands. Change it if the grid sits a little early or late.
+- `marks` use a beat number, counting from 0 at the first beat. Types: `loop-in`, `loop-out` (shaded between them), `jump` (orange), `cue` (green).
+- `credit` and `license` appear under the example. Fill them in for every track.
+- The learner can switch Beats, Bars, BPM and Key on and off. Preview in the page with `?wave&t=14` (opens the waveform at 14 seconds).

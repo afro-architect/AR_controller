@@ -62,5 +62,5 @@ Shared by the left and right decks, so each is recorded once.
 - [ ] `quantize.mp3` : Without and with (Early taps first, then the same taps snapped to the beat.)
 - [ ] `slip-reverse.mp3` : Slip reverse (The song plays backward, then lands back on the beat.)
 - [ ] `reverse.mp3` : Reverse (The song plays backward while the button is held.)
-- [ ] `loop-4-beat.mp3` : 4 beat loop (A short piece repeats over and over.)
-- [ ] `beat-jump.mp3` : Beat jump (The song skips forward four beats and stays on time.)
+- [ ] `loop-4-beat.mp3` : 4 beat loop (A short piece repeats over and over.)  (included)
+- [ ] `beat-jump.mp3` : Beat jump (The song skips forward four beats and stays on time.)  (included)
